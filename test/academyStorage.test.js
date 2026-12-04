@@ -46,7 +46,7 @@ test('stateKey ignores key order', () => {
 
 test('a different owner wipes every lesson key, not unrelated ones', () => {
   const s = memory({
-    'ds-academy-owner': 'A', 'ds-l1-done': '{"a":true}', 'ds-l10-qz': '5', 'ds-l12-mode': '"teach"',
+    'ds-academy-owner': 'A', 'ds-l0-done': '{"story":true}', 'ds-l1-done': '{"a":true}', 'ds-l10-qz': '5', 'ds-l12-mode': '"teach"',
     'ds-l13-qz': '1', 'ds-lang': '"en"', 'dispatchsim.token': 'x',
   })
   ensureStorageOwner('B', s)

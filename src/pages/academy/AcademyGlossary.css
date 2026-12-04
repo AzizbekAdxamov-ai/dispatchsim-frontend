@@ -1,0 +1,35 @@
+.gl-toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+.gl-search { flex: 1 1 240px; }
+.gl-lesson { flex: 0 1 200px; }
+.gl-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.gl-chip {
+  background: var(--panel-2); color: var(--text-2);
+  border: 1px solid var(--border); border-radius: 99px;
+  padding: 5px 11px; font: 500 12px var(--font-body); cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+.gl-chip:hover { border-color: var(--accent); color: var(--text); }
+.gl-chip.on { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.gl-count { margin-bottom: 12px; }
+.gl-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 768px) { .gl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1200px) { .gl-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.gl-card {
+  display: flex; flex-direction: column; gap: 6px;
+  background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+  padding: 14px; scroll-margin-top: 80px; min-width: 0;
+}
+.gl-term { margin: 0; font-size: 14px; font-weight: 600; color: var(--text); overflow-wrap: anywhere; }
+.gl-uz { font-size: 13.5px; font-weight: 600; color: var(--accent); }
+.gl-note { margin: 0; font-size: 12.5px; color: var(--text-2); }
+.gl-ex { border-left: 2px solid var(--border); padding-left: 10px; margin-top: 2px; }
+.gl-ex-label { font-size: 10.5px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-3); }
+.gl-ex-en { font-size: 12.5px; color: var(--text); margin-top: 2px; }
+.gl-ex-uz { font-size: 12px; color: var(--text-3); }
+.gl-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
+.gl-badge {
+  font-size: 10.5px; color: var(--text-2); background: var(--panel-2);
+  border: 1px solid var(--border); border-radius: 99px; padding: 2px 8px;
+}
+.gl-empty { text-align: center; padding: 32px 16px; }
+@media (prefers-reduced-motion: reduce) { .gl-chip { transition: none; } }

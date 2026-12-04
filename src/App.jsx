@@ -59,6 +59,7 @@ import AcademySettings from './pages/academy/AcademySettings'
 import AcademyShell from './components/layout/AcademyShell'
 import AcademyHome from './pages/academy/AcademyHome'
 import AcademyLesson from './pages/academy/AcademyLesson'
+import AcademyGlossary from './pages/academy/AcademyGlossary'
 import AcademyClass from './pages/academy/AcademyClass'
 import MentorDashboard from './pages/academy/MentorDashboard'
 import MentorStudent from './pages/academy/MentorStudent'
@@ -177,6 +178,7 @@ export default function App() {
           >
             <Route index element={<AcademyHome />} />
             <Route path="lesson/:no" element={<AcademyLesson />} />
+            <Route path="glossary" element={<AcademyGlossary />} />
             <Route path="settings" element={<AcademySettings />} />
             <Route path="mentor" element={<ProtectedRoute requireMentor><MentorDashboard /></ProtectedRoute>} />
             <Route path="mentor/students/:id" element={<ProtectedRoute requireMentor><MentorStudent /></ProtectedRoute>} />

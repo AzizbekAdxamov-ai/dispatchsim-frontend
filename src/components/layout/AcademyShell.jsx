@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { GraduationCap, UsersThree, SquaresFour, Gear } from '@phosphor-icons/react'
+import { GraduationCap, BookOpenText, UsersThree, SquaresFour, Gear } from '@phosphor-icons/react'
 import Sidebar from './Sidebar'
 import { SidebarProvider } from './SidebarContext'
 import Topbar from './Topbar'
@@ -14,6 +14,7 @@ import { signalAcademyReady } from '../academy/academyIntroSignal'
 // One line per entry: test/railLabels.test.js reads this file as text.
 const STUDENT_NAV = [
   { to: '/academy', icon: GraduationCap, label: 'Darslar', end: true },
+  { to: '/academy/glossary', icon: BookOpenText, label: 'Lug‘at' },
 ]
 const MENTOR_NAV = [
   { to: '/academy/mentor', icon: UsersThree, label: 'Mentor' },
@@ -29,6 +30,7 @@ function titleFor(pathname) {
   if (pathname.startsWith('/academy/lesson/')) return 'Dars'
   if (pathname.startsWith('/academy/mentor/students/')) return 'O‘quvchi'
   if (pathname.startsWith('/academy/mentor')) return 'Mentor'
+  if (pathname === '/academy/glossary') return 'Lug‘at'
   if (pathname === '/academy/settings') return 'Sozlamalar'
   return 'Darslar'
 }

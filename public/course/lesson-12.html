@@ -708,7 +708,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
         <span class="chip">1–11-darslar o‘tilgan</span>
       </div>
       <h1 id="h1">Yakuniy simulyatsiya va imtihon</h1>
-      <p class="lead">Bu kursning oxirgi darsi. Bugun siz bir dispatch kunini boshidan oxirigacha o‘tkazasiz: yuk tanlash, muzokara, rate confirmation, kechikish, detention va keyingi yuk. Keyin ikkita yakuniy test va foyda hisobi sizni kutadi.</p>
+      <p class="lead">Bu kursning oxirgi darsi. Bugun siz bir dispatch kunini boshidan oxirigacha o‘tkazasiz: yuk tanlash, muzokara, rate confirmation, kechikish, detention (kutish uchun to‘lov) va keyingi yuk. Keyin ikkita yakuniy savollar to‘plami va foyda hisobi sizni kutadi.</p><!-- v2:learn --><div class="callout lg-learn"><span class="lbl">Bugun nimani bilib olasiz</span><ul><li>Bir dispatch kunini boshidan oxirigacha o‘tkazasiz</li><li>Bozor, narx, muzokara, HOS va muammolar bo‘yicha o‘rganganingizni tekshirasiz</li><li>Yakuniy foyda hisobini o‘zingiz bajarasiz</li></ul></div><!-- /v2:learn -->
     </div>
     <svg class="scene" id="hs" viewBox="0 0 880 200" aria-hidden="true" data-signs='[["LOAD","$"],["CALL","!"],["DONE","✓"]]'>
       <g data-hs-fallback><rect y="148" width="880" height="52" fill="#0B1020"/><rect y="148" width="880" height="3" fill="rgba(255,255,255,.18)"/><path d="M0 178H880" stroke="#B7FF3C" stroke-width="3" stroke-dasharray="30 26" fill="none"/><circle cx="778" cy="48" r="20" fill="#F6E7A6" opacity=".92"/></g>
@@ -722,28 +722,28 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       <ol class="tl">
         <li><time>07:30</time><div class="c"><p>Madina yangi dispatcher. Truck Atlanta’da bo‘sh, haydovchi dam olgan, CPM $1.60. Load board’da uchta yuk bor.</p></div></li>
         <li><time>09:00</time><div class="c"><p>U bitta yukni tanlaydi va brokerdan narxni so‘raydi. Broker rate confirmation yuboradi, ammo narx kelishilgandan farq qiladi.</p></div></li>
-        <li class="bad"><time>14:00</time><div class="c"><p>Yo‘lda traffic: haydovchi 2,5 soat kechikmoqda. Madina qanday harakat qilishni tanlaydi.</p></div></li>
+        <li class="bad"><time>14:00</time><div class="c"><p>Yo‘lda traffic (tirbandlik): haydovchi 2,5 soat kechikmoqda. Madina qanday harakat qilishni tanlaydi.</p></div></li>
         <li><time>Kechqurun</time><div class="c"><p>Yetkazib berish, kutish (detention) va keyingi yuk. Har bir qaror oldingi darslarda o‘rganganingizga tayanadi.</p></div></li>
       </ol>
       <div class="story-cost"><b>12 dars → 1 kun</b><span>Dispatch kuni ketma-ket qarorlardan iborat: har biri keyingisiga ta’sir qiladi. Hikoya va raqamlar o‘quv misoli.</span></div>
     </div>
-    <div class="callout"><span class="lbl">Qoida</span>Bugun yangi narsa yo‘q: o‘rganganingizni tekshirasiz. Kun simulyatsiyasidan boshlang, keyin ikkita test va foyda hisobi.</div>
+    <div class="callout"><span class="lbl">Qoida</span>Bugun yangi narsa yo‘q: o‘rganganingizni tekshirasiz. Kun amaliyotidan boshlang, keyin ikkita savollar to‘plami va foyda hisobi.</div>
     <div class="ask teach-only"><span class="lbl">Guruhga savol</span><p>Kursdagi qaysi dars sizga eng foydali bo‘ldi? Qaysi qoidani birinchi haftangizda eslab yuradigan bo‘lasiz?</p></div>
   </section>
 
   <section class="sec" id="s-sim" data-sec="sim">
-    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-route"/></svg><div class="st-txt"><div class="exitno">EXIT 2</div><h2>Dispatch kuni simulyatsiyasi</h2></div><div class="time">25 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">Olti qadam: har birida eng yaxshi javob 2 ball, o‘rtacha 1 ball, xavfli 0 ball. Maksimum 12 ball. Har qadam oldingi qadamda eng yaxshi javob bo‘lgan deb hisoblanadi (Atlanta → Chicago yuki, Broker B), shuning uchun javoblaringiz keyingi holatlarni o‘zgartirmaydi. Kamida 7 ball to‘plasangiz va kritik xato (firibgarlik belgisi bor yukni olish, noto‘g‘ri narxli hujjatni imzolash, HOS’ni buzishga undash) qilmasangiz, EXIT o‘tiladi. Xohlasangiz, qayta o‘ynashingiz mumkin.</p>
+    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-route"/></svg><div class="st-txt"><div class="exitno">EXIT 2</div><h2>Dispatch kuni amaliyoti</h2></div><div class="time">25 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
+    <p class="prose">Olti qadam bor. Har birida eng yaxshi javob 2 ball, o‘rtacha 1 ball, xavfli 0 ball. Maksimum 12 ball.<br><br>Har qadam oldingi qadamda eng yaxshi javob bo‘lgan deb hisoblanadi (Atlanta → Chicago yuki, Broker B). Shuning uchun javoblaringiz keyingi holatlarni o‘zgartirmaydi.<br><br>Kamida 7 ball to‘plasangiz va kritik xato qilmasangiz, EXIT o‘tiladi. Kritik xato: firibgarlik belgisi bor yukni olish, noto‘g‘ri narxli hujjatni imzolash yoki HOS’ni buzishga undash. Xohlasangiz, qayta o‘ynashingiz mumkin.</p>
     <div class="card ex" id="simBox"></div>
   </section>
 
   <section class="sec" id="s-exa" data-sec="exa">
-    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-board"/></svg><div class="st-txt"><div class="exitno">EXIT 3</div><h2>Test A: bozor, narx va muzokara</h2></div><div class="time">20 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
+    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-board"/></svg><div class="st-txt"><div class="exitno">EXIT 3</div><h2>Savollar A: bozor, narx va muzokara</h2></div><div class="time">20 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
     <div class="card ex"><div id="exaBox"></div><div class="btn-row"><button type="button" class="btn" id="exaCheck">Natijani ko‘rish</button><span class="result" id="exaRes"></span></div></div>
   </section>
 
   <section class="sec" id="s-exb" data-sec="exb">
-    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-clock"/></svg><div class="st-txt"><div class="exitno">EXIT 4</div><h2>Test B: operatsiya, HOS va muammolar</h2></div><div class="time">20 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
+    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-clock"/></svg><div class="st-txt"><div class="exitno">EXIT 4</div><h2>Savollar B: operatsiya, HOS va muammolar</h2></div><div class="time">20 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
     <div class="card ex"><div id="exbBox"></div><div class="btn-row"><button type="button" class="btn" id="exbCheck">Natijani ko‘rish</button><span class="result" id="exbRes"></span></div></div>
   </section>
 
@@ -790,7 +790,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       <span class="lbl">GrossMasters’da bajaring</span>
       <ol>
         <li>Bitta truck va bitta kun tanlang. Load Board’dan kamida 3 ta yukni solishtiring: haqiqiy $/mil, foyda va kuniga foyda.</li>
-        <li>Brokerga narx bo‘yicha taklif yozing (conditional offer). Rate confirmation’ni tekshiring.</li>
+        <li>Brokerga narx bo‘yicha taklif yozing (conditional offer, ya’ni shartli taklif). Rate confirmation’ni tekshiring.</li>
         <li>HOS bo‘yicha yo‘lni tekshiring. Bitta kutilmagan hodisa tanlang (kechikish, buzilish yoki bekor bo‘lish) va brokerga inglizcha xabar yozing.</li>
         <li>Keyingi yukni rejalang va kun bo‘yicha qisqa xulosa yozing: nima yaxshi bo‘ldi, nimani o‘zgartirasiz.</li>
       </ol>
@@ -801,7 +801,9 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       </div>
     </div>
     <div class="ex-head"><h3>Lug‘at: kartochkani bosing</h3><span class="tag">14 atama</span></div>
-    <div class="gl" id="gloss"></div>
+    <div class="gl" id="gloss"></div><!-- v2:remember --><div class="callout lg-remember"><span class="lbl">Eslab qoling</span><p><a data-gl="rate-con" href="/academy/glossary#term-rate-con" target="_top">Rate con</a> · <a data-gl="deadhead" href="/academy/glossary#term-deadhead" target="_top">Deadhead</a> · <a data-gl="cpm" href="/academy/glossary#term-cpm" target="_top">CPM</a> · <a data-gl="detention" href="/academy/glossary#term-detention" target="_top">Detention</a> · <a data-gl="hos" href="/academy/glossary#term-hos" target="_top">HOS</a></p></div>
+<div class="lg-box" data-lesson="12"></div>
+<link rel="stylesheet" href="/course/shared/glossary.css"><script defer src="/course/shared/glossary-data.js"></script><script defer src="/course/shared/glossary.js"></script><!-- /v2:remember -->
   </section>
 
   <section class="finish" id="finish" aria-live="polite">

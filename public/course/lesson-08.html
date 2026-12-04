@@ -713,7 +713,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
         <span class="chip">1–7-darslar o‘tilgan</span>
       </div>
       <h1 id="h1">Muzokara va broker psixologiyasi</h1>
-      <p class="lead">Birinchi taklifga rozi bo‘lish eng qimmat xato bo‘lishi mumkin. Bugun o‘z minimal narxingizni bilgan holda muzokaraga kirishni, qisqa va hurmatli jumlalar bilan narx so‘rashni va brokerning ham o‘z bosimi borligini hisobga olishni o‘rganasiz.</p>
+      <p class="lead">Birinchi taklifga rozi bo‘lish eng qimmat xato bo‘lishi mumkin. Bozordagi savdogar ham birinchi aytilgan narxga rozi bo‘lmaydi. Bugun o‘z minimal narxingizni bilib muzokaraga (narx kelishish uchun gaplashuvga) kirishni, qisqa va hurmatli jumlalar bilan narx so‘rashni va brokerning ham o‘z bosimi borligini hisobga olishni o‘rganasiz.</p><!-- v2:learn --><div class="callout lg-learn"><span class="lbl">Bugun nimani bilib olasiz</span><ul><li>Narx aytishdan oldin floor, target va anchor raqamlarini belgilaysiz</li><li>Brokerga qisqa va hurmatli jumlalar bilan narx aytishni o‘rganasiz</li><li>Broker bosimini va o‘z pozitsiyangizni baholaysiz</li></ul></div><!-- /v2:learn -->
     </div>
     <svg class="scene" id="hs" viewBox="0 0 880 200" aria-hidden="true" data-signs='[["OCHISH","115%"],["MAQSAD","$1.9K"],["FLOOR","$1.8K"]]'>
       <g data-hs-fallback><rect y="148" width="880" height="52" fill="#0B1020"/><rect y="148" width="880" height="3" fill="rgba(255,255,255,.18)"/><path d="M0 178H880" stroke="#B7FF3C" stroke-width="3" stroke-dasharray="30 26" fill="none"/><circle cx="778" cy="48" r="20" fill="#F6E7A6" opacity=".92"/></g>
@@ -726,14 +726,14 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
     <div class="card story2">
       <ol class="tl">
         <li><time>Du 09:00</time><div class="c"><p>Dispatcher Ali Atlanta → Chicago yukini topadi: ≈ 700 mil yukli + 100 mil bo‘sh. Truck’ning minimal narxi (7-dars usuli bilan) <b>$1 800</b>. Ali buni hisoblamagan.</p></div></li>
-        <li class="bad"><time>09:03</time><div class="c"><p>Broker: “$1 600 all-in.” Ali: “<span class="mono">What's your best rate?</span>”</p></div></li>
-        <li class="bad"><time>09:04</time><div class="c"><p>Broker: “$1 600 is my best.” Ali: “OK, I'll take it.” Yuk <b>$1 600</b> ga band bo‘ladi.</p></div></li>
+        <li class="bad"><time>09:03</time><div class="c"><p>Broker: “$1 600 all-in.” Ali: “<span class="mono">What's your best rate?</span>”<br><i class="tr">Tarjima. Broker: “Hammasi kiritilgan 1 600 dollar.” Ali: “Sizning eng yaxshi narxingiz qancha?”</i></p></div></li>
+        <li class="bad"><time>09:04</time><div class="c"><p>Broker: “$1 600 is my best.” Ali: “OK, I'll take it.”<br><i class="tr">Tarjima. Broker: “1 600 dollar mening eng yaxshi narxim.” Ali: “Mayli, olaman.”</i><br>Yuk <b>$1 600</b> ga band bo‘ladi.</p></div></li>
         <li><time>Se 09:00</time><div class="c"><p>Dispatcher Dina shu yo‘nalishdagi o‘xshash yuk bilan ishlaydi. U oldindan biladi: break-even $1 280, minimal narx <b>$1 800</b>, maqsad $1 900, ochilish narxi <b>$2 050</b>.</p></div></li>
-        <li><time>09:15</time><div class="c"><p>Dina avval o‘z narxini aytadi, savol bilan siljitadi, oxirida shartli taklif beradi. Yuk <b>$1 850</b> ga yopiladi.</p></div></li>
+        <li><time>09:15</time><div class="c"><p>Dina avval o‘z narxini aytadi. Keyin savol bilan brokerni siljitadi, oxirida shartli taklif beradi. Yuk <b>$1 850</b> ga yopiladi.</p></div></li>
       </ol>
       <div class="story-cost"><b>$250</b><span>Ali va Dina yopgan narx orasidagi farq. Ali minimal narxdan past ishladi, Dina esa undan yuqori. O‘quv misoli: real broker har doim ham siljimaydi.</span></div>
     </div>
-    <div class="callout"><span class="lbl">Qoida</span>Muzokara ovoz balandligi emas, tayyorgarlik. Narx aytishdan oldin uch raqamni biling: eng past (floor), maqsad (target) va ochilish (anchor).</div>
+    <div class="callout"><span class="lbl">Qoida</span>Muzokara ovoz balandligi emas, tayyorgarlik. Narx aytishdan oldin uch raqamni biling: eng past (floor), maqsad (target) va ochilish (anchor). Broker narx aytsa, siz <b>counter offer</b>, ya’ni qarshi taklif berasiz: “yo‘q” deb emas, o‘z narxingiz bilan.</div>
     <div class="ask teach-only"><span class="lbl">Guruhga savol</span><p>Ali qaysi jumlada imkonni boy berdi? Dina ayni qaysi uch qadam bilan narxni oshirdi?</p></div>
   </section>
 
@@ -742,9 +742,9 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
     <div class="rules">
       <div class="rule" data-label="FLOOR"><b>Eng past</b><span>Shundan past narxga ishlamaysiz. 7-darsdagi minimal narx shu raqamni beradi.</span></div>
       <div class="rule" data-label="TARGET"><b>Maqsad</b><span>Muzokara oxirida yopilishini umid qilgan narx.</span></div>
-      <div class="rule" data-label="ANCHOR"><b>Ochilish</b><span>Brokerga birinchi aytadigan narx: maqsaddan yuqori, siljish uchun joy bilan.</span></div>
+      <div class="rule" data-label="ANCHOR"><b>Ochilish</b><span>Brokerga birinchi aytadigan narx. U maqsaddan yuqori bo‘ladi, shunda tushish uchun joy qoladi.</span></div>
     </div>
-    <p class="prose">FreightWaves maqolasidagi misolda maqsad $2 000, ochilish esa $2 300 (≈ 115%). Ochilish narxini $2 075 kabi “yumaloq bo‘lmagan” raqam qilish hisoblangan, o‘ylab aytilgan taassurot beradi, deb tavsiya qilinadi. Bu mutaxassis tavsiyasi, qat’iy qoida emas.</p>
+    <p class="prose">FreightWaves maqolasidagi misolda maqsad $2 000, ochilish esa $2 300 (≈ 115%). Ochilish narxini $2 075 kabi “yumaloq bo‘lmagan” raqam qilish tavsiya etiladi. Bunday raqam hisoblangan, o‘ylab aytilgan taassurot beradi. Bu mutaxassis tavsiyasi, qat’iy qoida emas.</p>
     <div class="card pm">
       <div class="ex-head"><h3>Uch raqam kalkulyatori</h3><span class="tag">sliderlarni suring</span></div>
       <div class="pm-ctl calc">
@@ -768,7 +768,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
   <section class="sec" id="s-lang" data-sec="lang">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-quote"/></svg><div class="st-txt"><div class="exitno">EXIT 3</div><h2>Nima deyish kerak, nima yo‘q</h2></div><div class="time">15 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">Tajribali dispatcherlar va mutaxassislar quyidagilarni tavsiya qiladi: to‘g‘ridan-to‘g‘ri va xushmuomala gapirish, o‘z narxingizni birinchi bo‘lib aytish, foydali ma’lumot berish (masalan, pickup’ga yaqinligingiz), “nima o‘zgarsa kelishamiz?” deb so‘rash. Aksincha, “eng yaxshi narx”, “arzon” kabi so‘zlar, boshqa broker narxini ro‘kach qilish va “nega?” deb so‘rash munosabatni buzishi mumkin.</p>
+    <p class="prose">Tajribali dispatcherlar quyidagilarni tavsiya qiladi: to‘g‘ridan-to‘g‘ri va xushmuomala gapiring, o‘z narxingizni birinchi bo‘lib ayting, foydali ma’lumot bering (masalan, pickup’ga, ya’ni yuk olinadigan joyga yaqinligingiz). “Nima o‘zgarsa kelishamiz?” deb so‘rang.<br><br>Aksincha, bular munosabatni buzishi mumkin: “eng yaxshi narx”, “arzon” kabi so‘zlar, boshqa broker narxini ro‘kach qilish va “nega?” deb so‘rash.</p>
     <div class="card ex" id="exLang">
       <div class="ex-head"><h3>Mashq: jumla qanday?</h3><span class="tag">7 jumla</span></div>
       <div id="langList"></div>
@@ -778,7 +778,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
   </section>
 
   <section class="sec" id="s-sim" data-sec="sim">
-    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg><div class="st-txt"><div class="exitno">EXIT 4</div><h2>Muzokara simulyatori</h2></div><div class="time">30 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
+    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg><div class="st-txt"><div class="exitno">EXIT 4</div><h2>Muzokara mashqi</h2></div><div class="time">30 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
     <p class="prose">Brokerga yozing. Har bosqichda javob tanlaysiz, broker esa shunga qarab javob beradi. Maqsad: floor’dan past narxga rozi bo‘lmasdan, yuqori narxda yopish. Turli yo‘llarni sinab ko‘ring.</p>
     <div class="card chatsim">
       <div class="sim-load"><span><b>Atlanta, GA → Chicago, IL</b></span><span>Dry van</span><span>700 mil yukli + 100 mil deadhead</span><span>CPM $1.60 · break-even $1 280</span><span><b>Floor $1 800</b> · target $1 900 · anchor $2 050</span></div>
@@ -793,7 +793,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
   <section class="sec" id="s-pos" data-sec="pos">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-scale"/></svg><div class="st-txt"><div class="exitno">EXIT 5</div><h2>Brokerning bosimi va sizning pozitsiyangiz</h2></div><div class="time">15 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">Broker ham vaqt va narx bosimi ostida: u yukni ishonchli carrier bilan yopishi kerak. Siz kuchli yoki kuchsiz ekaningizni bir nechta narsa belgilaydi: yo‘nalishdagi talab (5-dars: load-to-truck ratio), truck’ning pickup’ga yaqinligi, o‘z raqamlaringizni bilishingiz, broker bilan oldingi ishingiz. Bozor ma’lumotini ishlatish ham tavsiya etiladi, chunki yuk ko‘p yurgan bozor odatda truck yetishmayotganini bildiradi.</p>
+    <p class="prose">Broker ham vaqt va narx bosimi ostida: u yukni ishonchli carrier bilan yopishi kerak. Bu sizga kuch beradi.<br><br>Pozitsiyangiz kuchli yoki kuchsizligini bir nechta narsa belgilaydi: yo‘nalishdagi talab (5-dars: load-to-truck ratio), truck’ning pickup’ga yaqinligi, o‘z raqamlaringizni bilishingiz va broker bilan oldingi ishingiz.<br><br>Bozor ma’lumotini ishlating. Yuk ko‘p yurgan bozor odatda truck yetishmayotganini bildiradi. Shoshilinch yuk (hot load) bo‘lsa, narx ko‘pincha yuqori bo‘ladi.</p>
     <div class="card ex" id="exPos">
       <div class="ex-head"><h3>Mashq: pozitsiyangiz qanday?</h3><span class="tag">6 holat</span></div>
       <div id="posList"></div>
@@ -826,9 +826,9 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       <span class="lbl">GrossMasters’da bajaring</span>
       <ol>
         <li><b>Load Board</b>’dan bitta yuk tanlang. 7-dars usuli bilan <b>break-even</b>, <b>floor</b>, <b>target</b> va <b>anchor</b> narxlarini hisoblab yozing.</li>
-        <li>Broker chatida avval o‘z narxingizni ayting: <span class="mono">“My rate on this one is $2,075 all-in.”</span> (raqamni o‘zingiznikiga almashtiring).</li>
-        <li>Broker pastroq narx aytsa, so‘rang: <span class="mono">“What would it take to get to $1,950?”</span></li>
-        <li>Shartli taklif bering: <span class="mono">“I can do $1,875 if we book it right now.”</span></li>
+        <li>Broker chatida avval o‘z narxingizni ayting: <span class="mono">“My rate on this one is $2,075 all-in.”</span><br><i class="tr">Tarjima: “Bu yuk bo‘yicha mening narxim hammasi kiritilgan 2,075 dollar.”</i><br>(raqamni o‘zingiznikiga almashtiring).</li>
+        <li>Broker pastroq narx aytsa, so‘rang: <span class="mono">“What would it take to get to $1,950?”</span><br><i class="tr">Tarjima: “1,950 dollarga yetish uchun nima qilish kerak?”</i></li>
+        <li>Shartli taklif bering: <span class="mono">“I can do $1,875 if we book it right now.”</span><br><i class="tr">Tarjima: “Hozir band qilsak, 1,875 dollarga kelishaman.”</i></li>
         <li>Yopilgan narxni yozing: u floor’dan yuqorimi? Boshlang‘ich taklifdan necha dollar ortiq? Nima ishladi, nima ishlamadi? 3 jumla yozing.</li>
       </ol>
       <div class="checks" id="appChecks">
@@ -838,7 +838,9 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       </div>
     </div>
     <div class="ex-head"><h3>Lug‘at: kartochkani bosing</h3><span class="tag">14 atama</span></div>
-    <div class="gl" id="gloss"></div>
+    <div class="gl" id="gloss"></div><!-- v2:remember --><div class="callout lg-remember"><span class="lbl">Eslab qoling</span><p><a data-gl="counter-offer" href="/academy/glossary#term-counter-offer" target="_top">Counter offer</a> · <a data-gl="hot-load" href="/academy/glossary#term-hot-load" target="_top">Hot load</a> · <a data-gl="deadhead" href="/academy/glossary#term-deadhead" target="_top">Deadhead</a> · <a data-gl="cpm" href="/academy/glossary#term-cpm" target="_top">CPM</a></p></div>
+<div class="lg-box" data-lesson="8"></div>
+<link rel="stylesheet" href="/course/shared/glossary.css"><script defer src="/course/shared/glossary-data.js"></script><script defer src="/course/shared/glossary.js"></script><!-- /v2:remember -->
   </section>
 
   <section class="finish" id="finish" aria-live="polite">

@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { addMember, createCohort, getCohortStudents, listCohorts } from '../../api/academy'
-import { ACADEMY_LESSONS, EXITS_PER_LESSON } from '../../data/academyLessons'
+import { TRACKED_LESSONS, EXITS_PER_LESSON } from '../../data/academyLessons'
 import '../PageHeader.css'
 import './academy.css'
 
@@ -146,7 +146,7 @@ export default function MentorDashboard() {
             <thead>
               <tr>
                 <th>O‘quvchi</th>
-                {ACADEMY_LESSONS.map((l) => (
+                {TRACKED_LESSONS.map((l) => (
                   <th key={l.no}>
                     <div className="ac-mono">{l.no}</div>
                     <button type="button" className="ac-btn ac-btn-ghost ac-btn-sm" onClick={() => navigate(`/academy/class/${l.no}`)} title={`${l.no}-darsni sinfda ochish`}>Darsda</button>
@@ -161,7 +161,7 @@ export default function MentorDashboard() {
                 return (
                   <tr key={s.id}>
                     <td><Link to={`/academy/mentor/students/${s.id}`}>{s.name}</Link></td>
-                    {ACADEMY_LESSONS.map((l) => {
+                    {TRACKED_LESSONS.map((l) => {
                       const row = byNo.get(l.no)
                       const count = row?.exitsCount ?? 0
                       const qz = row?.quiz?.qz
@@ -178,7 +178,7 @@ export default function MentorDashboard() {
                 )
               })}
               {students.length === 0 && (
-                <tr><td colSpan={ACADEMY_LESSONS.length + 2} className="ac-muted">Bu guruhda hali o‘quvchi yo‘q.</td></tr>
+                <tr><td colSpan={TRACKED_LESSONS.length + 2} className="ac-muted">Bu guruhda hali o‘quvchi yo‘q.</td></tr>
               )}
             </tbody>
           </table>

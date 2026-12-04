@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { addNote, getStudent } from '../../api/academy'
-import { ACADEMY_LESSONS, EXITS_PER_LESSON } from '../../data/academyLessons'
+import { TRACKED_LESSONS, EXITS_PER_LESSON } from '../../data/academyLessons'
 import '../PageHeader.css'
 import './academy.css'
 
@@ -59,7 +59,7 @@ export default function MentorStudent() {
       {error && <div className="ac-error">{error}</div>}
 
       <div className="ac-detail" style={{ marginBottom: 16 }}>
-        {ACADEMY_LESSONS.map((l) => {
+        {TRACKED_LESSONS.map((l) => {
           const row = byNo.get(l.no)
           const count = row?.exitsCount ?? 0
           const quiz = Object.entries(row?.quiz ?? {})
@@ -83,7 +83,7 @@ export default function MentorStudent() {
         <form className="ac-form" onSubmit={onSubmit}>
           <select className="ac-input" value={lessonNo} onChange={(e) => setLessonNo(e.target.value)} aria-label="Dars">
             <option value="">Umumiy izoh</option>
-            {ACADEMY_LESSONS.map((l) => <option key={l.no} value={l.no}>{l.no}-dars</option>)}
+            {TRACKED_LESSONS.map((l) => <option key={l.no} value={l.no}>{l.no}-dars</option>)}
           </select>
           <textarea className="ac-input" value={body} maxLength={2000} onChange={(e) => setBody(e.target.value)} placeholder="Izoh yozing" aria-label="Izoh" />
           <div><button className="ac-btn" type="submit" disabled={busy || !body.trim()}>Saqlash</button></div>

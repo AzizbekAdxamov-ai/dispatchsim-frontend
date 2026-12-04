@@ -671,7 +671,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
         <span class="chip">1–4-darslar o‘tilgan</span>
       </div>
       <h1 id="h1">Bozor va narx</h1>
-      <p class="lead">Yuk narxi tasodif emas: u bozordagi yuk va truck nisbatiga, yo‘nalishga va vaqtga bog‘liq. Bugun spot va contract narxni, broker qancha ishlashini, yoqilg‘i qo‘shimchasini va mavsum ta’sirini o‘rganasiz, shunda “bu narx yaxshimi?” savoliga raqam bilan javob berasiz.</p>
+      <p class="lead">Yuk narxi ham bozordagi meva narxi kabi o‘zgaradi: yuk ko‘p, truck kam bo‘lsa narx ko‘tariladi. Bugun spot va contract narxni (aniq yuk narxi va uzoq muddatli kelishuv), broker qancha ishlashini, yoqilg‘i qo‘shimchasini va mavsum ta’sirini o‘rganasiz. Shunda “bu narx yaxshimi?” savoliga raqam bilan javob berasiz.</p><!-- v2:learn --><div class="callout lg-learn"><span class="lbl">Bugun nimani bilib olasiz</span><ul><li>Spot va contract narx farqini bilib olasiz</li><li>Yuk va truck nisbati narxni qanday o‘zgartirishini ko‘rasiz</li><li>Broker marjasini va yoqilg‘i qo‘shimchasini hisoblashni o‘rganasiz</li></ul></div><!-- /v2:learn -->
     </div>
     <svg class="scene" id="hs" viewBox="0 0 880 200" aria-hidden="true" data-signs='[["$ / MIL","2.4"],["RATIO","3:1"],["MARJA","15%"]]'>
       <g data-hs-fallback><rect y="148" width="880" height="52" fill="#0B1020"/><rect y="148" width="880" height="3" fill="rgba(255,255,255,.18)"/><path d="M0 178H880" stroke="#B7FF3C" stroke-width="3" stroke-dasharray="30 26" fill="none"/><circle cx="778" cy="48" r="20" fill="#F6E7A6" opacity=".92"/></g>
@@ -683,10 +683,10 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-warn"/></svg><div class="st-txt"><div class="exitno">EXIT 1</div><h2>“Narxni bir haftaga qotirdim”</h2></div><div class="time">10 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
     <div class="card story2">
       <ol class="tl">
-        <li><time>Du</time><div class="c"><p>Dispatcher Sam broker bilan haftalik kelishuv qiladi: Dallas → Denver (taxminan 800 mil), haftada 5 ta yuk, har biri <b>$1 900</b> (≈ $2.38 / mil). U “narx barqaror bo‘lsin” deb o‘ylaydi.</p></div></li>
-        <li><time>Se–Ch</time><div class="c"><p>Bozor o‘zgaradi: ob-havo tufayli yo‘nalishda truck kamayadi, yuk esa shu qolgan. Narxlar o‘sa boshlaydi.</p></div></li>
-        <li class="bad"><time>Pa</time><div class="c"><p>Shu yo‘nalishda spot narx <b>$2 440</b> (≈ $3.05 / mil). Sam’ning yuki esa kelishuv bo‘yicha $1 900.</p></div></li>
-        <li class="bad"><time>Ju</time><div class="c"><p>Spot narx <b>$2 640</b> (≈ $3.30 / mil). Sam yana bitta yukni $1 900 ga tashiydi.</p></div></li>
+        <li><time>Du</time><div class="c"><p>Dispatcher Sam broker bilan haftalik kelishuv qiladi, ya’ni narxni oldindan belgilab qo‘yadi. Yo‘nalish: Dallas → Denver (taxminan 800 mil), haftada 5 ta yuk. Har biri <b>$1 900</b> (≈ $2.38 / mil), chunki Sam “narx barqaror bo‘lsin” deb o‘ylaydi.</p></div></li>
+        <li><time>Se–Ch</time><div class="c"><p>Bozor o‘zgaradi. Ob-havo tufayli yo‘nalishda truck kamayadi, yuk esa avvalgidek. Narxlar o‘sa boshlaydi.</p></div></li>
+        <li class="bad"><time>Pa</time><div class="c"><p>Shu yo‘nalishda spot narx (shu kunlik bozor narxi) <b>$2 440</b> (≈ $3.05 / mil). Sam’ning yuki esa kelishuv bo‘yicha $1 900.</p></div></li>
+        <li class="bad"><time>Ju</time><div class="c"><p>Spot narx <b>$2 640</b> (≈ $3.30 / mil). Sam esa yana bitta yukni $1 900 ga tashiydi.</p></div></li>
       </ol>
       <div>
         <div class="chart" role="img" aria-label="Dallas Denver spot narxi har kuni, mil boshiga: 2.38, 2.40, 2.55, 3.05, 3.30, 3.10, 2.70. Kelishuv narxi 2.38">
@@ -695,19 +695,19 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
         </div>
         <div class="note">Spot narx, $/mil. O‘quv misoli, haqiqiy bozor ma’lumoti emas.</div>
       </div>
-      <div class="story-cost"><b>$1 280</b><span>Payshanba va juma yuklaridagi farq: ($2 440 − $1 900) + ($2 640 − $1 900). Bozor tushganda esa shu kelishuv Sam’ni himoya qilgan bo‘lardi.</span></div>
+      <div class="story-cost"><b>$1 280</b><span>Bu payshanba va juma yuklaridagi farq: ($2 440 − $1 900) + ($2 640 − $1 900). Bozor tushganda esa shu kelishuv Sam’ni himoya qilgan bo‘lardi.</span></div>
     </div>
-    <div class="callout"><span class="lbl">Qoida</span>Kelishuv o‘z-o‘zidan xato emas: u barqarorlik beradi, lekin narx ko‘tarilganda foydani chekaydi. Kelishishdan oldin bozor qaysi tomonga ketayotganini tekshiring va narxni haftalik qayta ko‘rish shartini so‘rang.</div>
+    <div class="callout"><span class="lbl">Qoida</span>Kelishuv oylik telefon tarifiga o‘xshaydi: narx doim bir xil, bu barqarorlik beradi. Lekin narx ko‘tarilganda foydani chekaydi. Kelishishdan oldin bozor qaysi tomonga ketayotganini tekshiring va narxni haftalik qayta ko‘rish shartini so‘rang.</div>
     <div class="ask teach-only"><span class="lbl">Guruhga savol</span><p>Bozor tushayotgan bo‘lsa-chi? Sam shu kelishuvdan nima yutgan bo‘lardi? Qaysi holatda siz bunday kelishuvni qilgan bo‘lardingiz?</p></div>
   </section>
 
   <section class="sec" id="s-spot" data-sec="spot">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-scale"/></svg><div class="st-txt"><div class="exitno">EXIT 2</div><h2>Spot va contract narx</h2></div><div class="time">25 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
     <div class="rules">
-      <div class="rule" data-label="SPOT"><b>Hozir</b><span>Aniq yuk uchun qisqa muddatli narx. Load board’larda e‘lon qilinadi va bozor bilan birga o‘zgaradi.</span></div>
-      <div class="rule" data-label="CONTRACT"><b>Oldindan</b><span>Uzoq muddatli kelishuv. Narx ma’lum darajada qat’iy va o‘tgan paytdagi bozorni aks ettiradi.</span></div>
+      <div class="rule" data-label="SPOT"><b>Hozir</b><span>Aniq bitta yuk uchun qisqa muddatli narx, taksi narxi kabi. Load board’larda e‘lon qilinadi va bozor bilan birga o‘zgaradi.</span></div>
+      <div class="rule" data-label="CONTRACT"><b>Oldindan</b><span>Uzoq muddatli kelishuv, oylik abonement kabi. Narx ma’lum darajada qat’iy. U kelishilgan paytdagi bozorni aks ettiradi.</span></div>
     </div>
-    <p class="prose">Odatda contract narx spot’dan biroz past bo‘ladi, lekin carrier barqaror yuk oqimini oladi. Shartnomada ko‘pincha tracking va sug‘urta talablari ham bo‘ladi. Bozor keskin o‘zgarsa, bu munosabat teskari tomonga ham ketishi mumkin.</p>
+    <p class="prose">Odatda contract narx spot’dan biroz past bo‘ladi, lekin carrier barqaror yuk oqimini oladi. Shartnomada ko‘pincha tracking (yukni kuzatish) va sug‘urta talablari ham bo‘ladi. Bozor keskin o‘zgarsa, kelishuv teskari tomonga ham ketishi mumkin.</p>
     <div class="card pm">
       <div class="ex-head"><h3>Bozor simulyatori</h3><span class="tag">o‘quv modeli, haqiqiy formula emas</span></div>
       <div class="pm-ctl calc">
@@ -732,7 +732,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
   <section class="sec" id="s-lane" data-sec="lane">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-route"/></svg><div class="st-txt"><div class="exitno">EXIT 3</div><h2>Talab, taklif va yo‘nalish</h2></div><div class="time">25 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose"><b>Load-to-truck ratio</b> — yo‘nalishda yuk soni, truck soniga bo‘lingan. Ratio oshsa, yuk ko‘p, truck kam: narxlar odatda ko‘tariladi. Ratio past bo‘lsa, truck ko‘p: narxlar tushadi. Bu darsdagi o‘quv chegaralari: 2 dan past — sovuq, 2–3.5 — muvozanatli, 3.5 dan yuqori — issiq (real bozorda chegaralar yo‘nalish va davrga qarab farq qiladi). Shuningdek, <b>headhaul</b> (talab kuchli tomonga ketish) odatda yaxshi to‘laydi, <b>backhaul</b> (qaytish yo‘li) esa ko‘pincha arzon.</p>
+    <p class="prose">Taksi kam, yo‘lovchi ko‘p bo‘lsa, narx oshadi. Yuk bozorida ham shunday. <b>Load-to-truck ratio</b> — yo‘nalishda yuk sonining truck soniga bo‘linishi.<br><br>Ratio oshsa, yuk ko‘p, truck kam: narxlar odatda ko‘tariladi. Ratio past bo‘lsa, truck ko‘p: narxlar tushadi. Bu darsdagi o‘quv chegaralari: 2 dan past — sovuq, 2–3.5 — muvozanatli, 3.5 dan yuqori — issiq.<br><br>Real bozorda chegaralar yo‘nalish va davrga qarab farq qiladi. <b>Headhaul</b> (talab kuchli tomonga ketish) odatda yaxshi to‘laydi. <b>Backhaul</b> (qaytish yo‘li) esa ko‘pincha arzon.</p>
     <div class="card ex" id="exRatio">
       <div class="ex-head"><h3>Mashq: yo‘nalish issiqmi?</h3><span class="tag">ratio = yuk ÷ truck</span></div>
       <p class="note">Chegaralar o‘quv uchun: 2 dan past — sovuq, 2–3.5 — muvozanatli, 3.5 dan yuqori — issiq.</p>
@@ -764,7 +764,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       <g stroke="#4ADE80" stroke-width="4" stroke-linecap="round" fill="none"><path d="M214 65H328"/><path d="M518 65H632"/></g>
       <g fill="#4ADE80"><path d="M328 57l10 8-10 8z"/><path d="M632 57l10 8-10 8z"/></g>
     </svg>
-    <p class="prose">Broker shipper’dan olgan pul bilan carrier’ga to‘laydigan pul orasidagi farqda ishlaydi. Bu farq <b>marja</b>. Marja yuk, yo‘nalish va davrga qarab juda farq qiladi. Ba’zi ochiq manbalarda to‘liq yuk uchun taxminan $200–$500 yoki 12–20% keltiriladi, lekin bu hozirgi bozor ko‘rsatkichi emas: uni o‘quv taxmini sifatida oling (manbalar turlicha hisoblaydi). Misolda $300 marja shipper narxining ≈14.3% ini, carrier narxining esa ≈16.7% ini tashkil qiladi: <b>qaysi asosdan hisoblanganini</b> doim so‘rang.</p>
+    <p class="prose">Broker shipper’dan olgan pul bilan carrier’ga to‘laydigan pul orasidagi farqda ishlaydi. Bu farq <b>marja</b> deyiladi. Do‘kon ham shunday ishlaydi: ulgurji narxda olib, chakana narxda sotadi.<br><br>Marja yuk, yo‘nalish va davrga qarab juda farq qiladi. Ba’zi ochiq manbalarda to‘liq yuk uchun taxminan $200–$500 yoki 12–20% keltiriladi. Bu hozirgi bozor ko‘rsatkichi emas: uni o‘quv taxmini sifatida oling (manbalar turlicha hisoblaydi).<br><br>Misolda $300 marja shipper narxining ≈14.3% ini, carrier narxining esa ≈16.7% ini tashkil qiladi. <b>Qaysi asosdan hisoblanganini</b> doim so‘rang.</p>
     <div class="card pm">
       <div class="ex-head"><h3>Marja kalkulyatori</h3><span class="tag">sliderlarni suring</span></div>
       <div class="pm-ctl calc">
@@ -784,13 +784,13 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
   <section class="sec" id="s-price" data-sec="price">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fuel"/></svg><div class="st-txt"><div class="exitno">EXIT 5</div><h2>Narx tarkibi va mavsum</h2></div><div class="time">20 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">Shipper odatda mil boshiga narx (<b>linehaul</b>) ustiga <b>fuel surcharge (FSC)</b> to‘laydi. <b>All-in</b> narx esa hammasi bitta summada. Ikki taklifni solishtirish uchun ikkalasini ham bitta asosga: umumiy summaga yoki all-in $/mil ga keltiring.</p>
+    <p class="prose">Shipper odatda mil boshiga narx (<b>linehaul</b>, ya’ni yo‘l haqi) ustiga <b>fuel surcharge (FSC)</b>, ya’ni yoqilg‘i qo‘shimchasini to‘laydi. <b>All-in</b> narx esa hammasi bitta summada, ya’ni bir mil uchun hamma narsa kiritilgan narx. Ikki taklifni solishtirish uchun ikkalasini bitta asosga keltiring: umumiy summaga yoki all-in $/mil ga.</p>
     <div class="card ex" id="exFsc">
       <div class="ex-head"><h3>Mashq: qaysi taklif foydaliroq?</h3><span class="tag">3 holat</span></div>
       <div id="fscList"></div>
       <div class="btn-row"><button type="button" class="btn" id="fscCheck">Tekshirish</button><span class="result" id="fscRes"></span></div>
     </div>
-    <p class="prose">Narxga <b>mavsum va bozor tsikli</b> ham ta’sir qiladi: ob-havo, bayramlar, hosil mavsumi, oy yoki chorak oxiri, iqtisodiy holat. Bular umumiy tendensiyalar: har yili va har yo‘nalishda farq qiladi.</p>
+    <p class="prose">Narxga <b>mavsum va bozor tsikli</b> ham ta’sir qiladi. Masalan: ob-havo, bayramlar, hosil mavsumi, oy yoki chorak oxiri, iqtisodiy holat. Bular umumiy tendensiyalar: har yili va har yo‘nalishda farq qiladi.</p>
     <div class="card ex" id="exSeason">
       <div class="ex-head"><h3>Mashq: narx qaysi tomonga ketadi?</h3><span class="tag">umumiy tendensiya, 7 hodisa</span></div>
       <div id="seasonList"></div>
@@ -813,9 +813,9 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
     <div class="card task">
       <span class="lbl">GrossMasters’da bajaring</span>
       <ol>
-        <li><b>Load Board</b>’dan bitta yo‘nalish tanlang va shu yo‘nalishdagi kamida 3 ta yukning narxini mil boshiga hisoblang (narx ÷ mil). Natijani yozib qo‘ying.</li>
+        <li><b>Load Board</b>’dan bitta yo‘nalish tanlang. Shu yo‘nalishdagi kamida 3 ta yukning narxini mil boshiga hisoblang (narx ÷ mil). Natijani yozib qo‘ying.</li>
         <li>Shu yo‘nalishning <b>qaytish</b> tomonidagi yuklarni qidiring. Yetarlimi? Narxi yuqorimi yoki pastmi?</li>
-        <li>Bitta yuk uchun brokerga chatda yozing: <span class="mono">“What's the all-in rate? Does that include fuel?”</span></li>
+        <li>Bitta yuk uchun brokerga chatda yozing: <span class="mono">“What's the all-in rate? Does that include fuel?”</span><br><i class="tr">Tarjima: “All-in narx qancha? Unga yoqilg‘i kiradimi?”</i></li>
         <li>Truck qayerda tugashini hisobga olib, ikkita yukni qaytish yo‘li bilan solishtiring (EXIT 3 dagi kabi).</li>
         <li>Agar load board yangilangan bo‘lsa, shu yo‘nalishda narx o‘zgardimi? Sabab nima bo‘lishi mumkin?</li>
       </ol>
@@ -826,7 +826,9 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       </div>
     </div>
     <div class="ex-head"><h3>Lug‘at: kartochkani bosing</h3><span class="tag">14 atama</span></div>
-    <div class="gl" id="gloss"></div>
+    <div class="gl" id="gloss"></div><!-- v2:remember --><div class="callout lg-remember"><span class="lbl">Eslab qoling</span><p><a data-gl="spot-market" href="/academy/glossary#term-spot-market" target="_top">Spot market</a> · <a data-gl="contract-rate" href="/academy/glossary#term-contract-rate" target="_top">Contract rate</a> · <a data-gl="headhaul-backhaul" href="/academy/glossary#term-headhaul-backhaul" target="_top">Headhaul / Backhaul</a> · <a data-gl="fuel-surcharge" href="/academy/glossary#term-fuel-surcharge" target="_top">Fuel surcharge</a> · <a data-gl="accessorials" href="/academy/glossary#term-accessorials" target="_top">Accessorials</a></p></div>
+<div class="lg-box" data-lesson="5"></div>
+<link rel="stylesheet" href="/course/shared/glossary.css"><script defer src="/course/shared/glossary-data.js"></script><script defer src="/course/shared/glossary.js"></script><!-- /v2:remember -->
   </section>
 
   <section class="finish" id="finish" aria-live="polite">
@@ -842,7 +844,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
   </section>
 
   <footer class="foot">
-    <p><b>Keyingi dars:</b> load board’lar va bozorni o‘rganish: yuk qayerda va qanday qidiriladi, narx tarixi qanday o‘qiladi.</p>
+    <p><b>Keyingi dars:</b> load board’lar (yuk e’lonlari doskasi) va bozorni o‘rganish: yuk qayerda va qanday qidiriladi, narx tarixi qanday o‘qiladi.</p>
     <p>Manbalar: <a href="https://www.fleetowner.com/fleets-explained/article/55133423/how-trucking-rates-work-spot-rates-vs-contract-rates" target="_blank" rel="noopener">FleetOwner — How trucking rates work: spot vs contract</a> (spot/contract, load-to-truck ratio); <a href="https://www.nuvocargo.com/blog-posts/how-freight-brokers-make-money" target="_blank" rel="noopener">Nuvocargo — How freight brokers make money</a> (marja oralig‘i, tijoriy manba, raqamlar manbaga qarab farq qiladi). Darsdagi narxlar, nisbatlar, chegaralar va ismlar o‘quv misollari: haqiqiy bozorda boshqacha bo‘ladi.</p>
   </footer>
 </main>

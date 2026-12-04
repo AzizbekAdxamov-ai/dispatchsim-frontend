@@ -607,7 +607,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
         <span class="chip">1–2-darslar o‘tilgan</span>
       </div>
       <h1 id="h1">Xavfsiz va qonuniy</h1>
-      <p class="lead">Driverning vaqti cheksiz emas. Federal qoidalar u qancha haydashi va qachon dam olishi kerakligini belgilaydi, ELD esa har daqiqani yozib boradi. Bugun HOS soatlarini o‘qishni, reja tuzishni va driverni qoidani buzishga undamaslikni o‘rganasiz.</p>
+      <p class="lead">Driverning vaqti cheksiz emas: federal qoidalar necha soat haydashni va qachon dam olishni belgilaydi. Bu qoidalar <b>HOS</b> (Hours of Service) deyiladi, ya’ni ish va haydash soatlari. Bugun HOS soatlarini o‘qishni, reja tuzishni va driverni qoidani buzishga undamaslikni o‘rganasiz.</p><!-- v2:learn --><div class="callout lg-learn"><span class="lbl">Bugun nimani bilib olasiz</span><ul><li>HOS soat qoidalarining to‘rtta asosiy chegarasini bilib olasiz</li><li>ELD driverning holatini qanday yozib borishini ko‘rasiz</li><li>Dispatcher driverni qoidani buzishga majburlay olmasligini tushunasiz</li></ul></div><!-- /v2:learn -->
     </div>
     <svg class="scene" id="hs" viewBox="0 0 880 200" aria-hidden="true" data-signs='[["HAYDASH","11"],["OYNA","14"],["HAFTA","70"]]'>
       <g data-hs-fallback><rect y="148" width="880" height="52" fill="#0B1020"/><rect y="148" width="880" height="3" fill="rgba(255,255,255,.18)"/><path d="M0 178H880" stroke="#B7FF3C" stroke-width="3" stroke-dasharray="30 26" fill="none"/><circle cx="778" cy="48" r="20" fill="#F6E7A6" opacity=".92"/></g>
@@ -626,27 +626,27 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       </div>
       <div class="daylegend"><span><i style="background:var(--accent)"></i>Haydash</span><span><i style="background:var(--caution)"></i>On duty</span><span><i style="background:var(--muted)"></i>Off duty</span><span><i style="background:#E5392F"></i>Qoidabuzarlik</span></div>
       <ol class="tl">
-        <li><time>05:00</time><div class="c"><p>Driver Daniel Ortiz 10 soat dam olgandan keyin ishni boshlaydi: pre-trip inspection, keyin yo‘lga chiqadi.</p></div></li>
-        <li><time>13:30</time><div class="c"><p>8 soat haydadi. 30 daqiqalik tanaffus qildi, chunki qoida shuni talab qiladi.</p></div></li>
-        <li><time>17:00</time><div class="c"><p>Jami 11 soat haydadi: kunlik limit tugadi. Receiver’gacha yana 90 mil qoldi, u 19:00 da yopiladi.</p></div></li>
-        <li class="bad"><time>17:05</time><div class="c"><div class="bubble"><span class="who">Dispatcher · chat</span><span class="mono">“Receiver closes at 7. Just push through, nobody checks at night.”</span></div></div></li>
+        <li><time>05:00</time><div class="c"><p>Driver Daniel Ortiz 10 soat dam olgan va ishni boshlaydi. Avval pre-trip inspection qiladi, ya’ni yo‘lga chiqishdan oldin tormoz, shina va chiroqni tekshiradi. Keyin yo‘lga chiqadi.</p></div></li>
+        <li><time>13:30</time><div class="c"><p>Driver 8 soat haydadi. Qoida shuni talab qilgani uchun 30 daqiqa tanaffus qildi.</p></div></li>
+        <li><time>17:00</time><div class="c"><p>Driver jami 11 soat haydadi. Kunlik limit tugadi, xuddi bak bo‘shagandek. Receiver’gacha (yukni qabul qiladigan manzilgacha) yana 90 mil qoldi, u esa 19:00 da yopiladi.</p></div></li>
+        <li class="bad"><time>17:05</time><div class="c"><div class="bubble"><span class="who">Dispatcher · chat</span><span class="mono">“Receiver closes at 7. Just push through, nobody checks at night.”</span><i class="tr">Tarjima: “Receiver soat 7 da yopiladi. Shunchaki davom eting, kechasi hech kim tekshirmaydi.”</i></div></div></li>
         <li class="bad"><time>18:20</time><div class="c"><div class="oos"><b>OUT OF SERVICE</b><span>Weigh station’da inspektor driverni chaqiradi. ELD’da <span class="mono">12h 20m</span> haydash. Driver 10 soat joyidan qimirlamaydi.</span></div></div></li>
       </ol>
-      <div class="story-cost"><b>10 soat</b><span>to‘xtab turish, ertasi kunga qolgan delivery, carrier’ning xavfsizlik tarixida HOS buzilishi va jarima xavfi. Dispatcherning xabari esa o‘z-o‘zidan qonunbuzarlik: driverni majburlash (coercion).</span></div>
+      <div class="story-cost"><b>10 soat</b><span>Driver joyida to‘xtab turadi, yuk esa ertasi kunga qoladi. Carrier’ning xavfsizlik tarixiga HOS buzilishi yoziladi va jarima xavfi paydo bo‘ladi. Dispatcherning xabari o‘zi qonunbuzarlik: bu driverni majburlash (coercion), ya’ni bosim qilishdir.</span></div>
     </div>
-    <div class="callout"><span class="lbl">Qoida</span>Soat tugasa, yuk kechikadi. Dispatcherning ishi driverni shoshirish emas: <b>brokerga darhol yangi ETA berish</b> va keyingi kunni rejalash.</div>
-    <div class="ask teach-only"><span class="lbl">Guruhga savol</span><p>17:05 da dispatcher kimga va nima deb yozishi kerak edi? Ikki xabarni yozing: biri driverga, biri brokerga.</p></div>
+    <div class="callout"><span class="lbl">Qoida</span>Soat tugasa, yuk kechikadi. Dispatcherning ishi driverni shoshirish emas. Uning ishi: <b>brokerga darhol yangi ETA berish</b> (ETA: yetib borish vaqti) va keyingi kunni rejalash.</div>
+    <div class="ask teach-only"><span class="lbl">Guruhga savol</span><p>17:05 da dispatcher kimga va nima deb yozishi kerak edi? Ikkita xabar yozing: biri driverga, biri brokerga.</p></div>
   </section>
 
   <section class="sec" id="s-hos" data-sec="hos">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-clock"/></svg><div class="st-txt"><div class="exitno">EXIT 2</div><h2>HOS: to‘rtta soat</h2></div><div class="time">30 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
     <div class="rules">
-      <div class="rule" data-label="HAYDASH"><b>11</b><span>soat haydash. 10 soat ketma-ket dam olgandan keyin.</span></div>
-      <div class="rule" data-label="OYNA"><b>14</b><span>soatlik oyna. Ish boshlangandan 14 soat o‘tgach haydash taqiqlanadi. Tanaffus oynani uzaytirmaydi.</span></div>
-      <div class="rule" data-label="TANAFFUS"><b>30</b><span>daqiqa tanaffus. 8 soat haydashdan keyin, kamida 30 daqiqa haydamaslik.</span></div>
-      <div class="rule" data-label="HAFTA"><b>60/70</b><span>soat 7 yoki 8 kunda. 34 soat ketma-ket dam olish hisobni nolga tushiradi (restart).</span></div>
+      <div class="rule" data-label="HAYDASH"><b>11</b><span>soat haydash mumkin. Faqat 10 soat ketma-ket dam olgandan keyin.</span></div>
+      <div class="rule" data-label="OYNA"><b>14</b><span>soatlik oyna. Ish boshlangach taymer ishga tushadi va to‘xtamaydi. 14 soat o‘tgach haydash taqiqlanadi, tanaffus taymerni to‘xtatmaydi.</span></div>
+      <div class="rule" data-label="TANAFFUS"><b>30</b><span>daqiqa tanaffus. 8 soat haydashdan keyin kamida 30 daqiqa haydamaslik kerak.</span></div>
+      <div class="rule" data-label="HAFTA"><b>60/70</b><span>soat 7 yoki 8 kunda. 34 soat ketma-ket dam olish hisobni nolga tushiradi. Bu restart deyiladi, telefonni qayta yoqqandek.</span></div>
     </div>
-    <p class="prose">Bu qoidalar yuk tashuvchi (property-carrying) driverlar uchun. Sleeper berth bo‘lib dam olish va yomon ob-havo uchun +2 soat kabi istisnolar bor, ularni keyingi darslarda ko‘ramiz.</p>
+    <p class="prose">Bu qoidalar yuk tashiydigan (property-carrying) driverlar uchun. Istisnolar ham bor: sleeper berth’da, ya’ni kabinadagi yotoqda bo‘lib dam olish va yomon ob-havo uchun +2 soat. Ularni keyingi darslarda ko‘ramiz.</p>
 
     <div class="card hos" id="hosTool">
       <div class="ex-head"><h3>HOS simulyatori: driverning kunini yig‘ing</h3><span class="tag">10 soat dam olgandan keyin · 05:00</span></div>
@@ -666,12 +666,12 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       <div class="btn-row"><button type="button" class="btn ghost" id="hosUndo">← Bekor qilish</button><button type="button" class="btn ghost" id="hosReset">Boshidan</button><button type="button" class="btn ghost" id="hosStory">Hikoyadagi kun</button></div>
       <div class="vlog" id="vlog" aria-live="polite"></div>
     </div>
-    <div class="ask teach-only"><span class="lbl">Darsda</span><p>“Hikoyadagi kun”ni bosing va qizil bloklarni ko‘rsating. Keyin “Boshidan” bosib, talabalar bilan qonuniy kunni yig‘ing: 8 soat haydash, 30 daqiqa tanaffus, 3 soat haydash.</p></div>
+    <div class="ask teach-only"><span class="lbl">Darsda</span><p>“Hikoyadagi kun”ni bosing va qizil bloklarni ko‘rsating. Keyin “Boshidan” tugmasini bosing. Talabalar bilan qonuniy kunni yig‘ing: 8 soat haydash, 30 daqiqa tanaffus, 3 soat haydash.</p></div>
   </section>
 
   <section class="sec" id="s-eld" data-sec="eld">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-eld"/></svg><div class="st-txt"><div class="exitno">EXIT 3</div><h2>ELD va to‘rt holat</h2></div><div class="time">15 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">ELD (Electronic Logging Device) truckning dvigateliga ulanadi va driverning holatini yozadi. Truck yura boshlasa, ELD o‘zi <b>Driving</b> holatiga o‘tadi. Driver qolgan holatlarni o‘zi tanlaydi. Dispatcher ELD ma’lumotini ko‘ra oladi. Aniq xatolar (masalan, noto‘g‘ri tanlangan holat) tuzatilishi mumkin: asl yozuv saqlanadi, tuzatishni driver o‘zi ko‘rib tasdiqlaydi. Dispatcher soatni “yaxshiroq ko‘rsatish” uchun yozuvni o‘zgartirishni so‘rashi yoki driverga bosim qilishi esa soxtalashtirish va majburlash, ya’ni qonunbuzarlik.</p>
+    <p class="prose">ELD (Electronic Logging Device) truckning dvigateliga ulanadi va driverning holatini yozadi. Bu samolyotdagi “qora quti”ga o‘xshaydi: yozuvni o‘z xohishingiz bilan o‘zgartirib bo‘lmaydi. Truck yura boshlasa, ELD o‘zi <b>Driving</b> holatiga o‘tadi.<br><br>Qolgan holatlarni driver o‘zi tanlaydi. Dispatcher ELD ma’lumotini ko‘ra oladi. Aniq xato bo‘lsa (masalan, noto‘g‘ri holat tanlangan), uni tuzatish mumkin: asl yozuv saqlanadi, tuzatishni driver o‘zi ko‘rib tasdiqlaydi.<br><br>Dispatcher soatni “yaxshiroq ko‘rsatish” uchun yozuvni o‘zgartirishni so‘rasa, bu soxtalashtirish. Driverga bosim qilsa, bu majburlash. Ikkalasi ham qonunbuzarlik.</p>
     <div class="eld-grid">
       <svg class="eld-dev" viewBox="0 0 300 220" role="img" aria-label="ELD qurilmasi ekrani">
         <rect x="20" y="8" width="260" height="176" rx="20" fill="#0B1020" stroke="#2A3350" stroke-width="3"/>
@@ -701,7 +701,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
   <section class="sec" id="s-plan" data-sec="plan">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-route"/></svg><div class="st-txt"><div class="exitno">EXIT 4</div><h2>Yetib boradimi?</h2></div><div class="time">20 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">Har holatda driverning soatlariga qarang va qaror qiling. O‘rtacha tezlikni hisobga oling: yo‘l, svetofor va trafik bilan amalda 50–55 mph.</p>
+    <p class="prose">Har holatda avval driverning qolgan soatlariga qarang. Keyin qaror qiling: yetib boradimi? Hisoblashda o‘rtacha tezlikni oling: svetofor va trafik bilan amalda 50–55 mph (soatiga mil).</p>
     <svg class="spot" viewBox="0 0 848 130" role="img" aria-label="Marshrut: pickup, tanaffus, yoqilg‘i, oyna yopilishi, receiver">
       <rect width="848" height="130" fill="#151C2F"/>
       <g stroke="rgba(255,255,255,.05)"><path d="M0 32H848M0 64H848M0 96H848"/><path d="M106 0V130M212 0V130M318 0V130M424 0V130M530 0V130M636 0V130M742 0V130"/></g>
@@ -737,8 +737,10 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       <rect x="619" y="119" width="11" height="15" rx="1.5" fill="#fff" stroke="#A7B0C2"/>
     </svg>
     <div class="prose">
-      <p>Yo‘lda driver <b>weigh station</b> yoki tekshiruv nuqtasida to‘xtatilishi mumkin. Inspektor truckni, hujjatlarni va ELD’ni tekshiradi. Jiddiy muammo bo‘lsa <b>out-of-service</b> (OOS) buyrug‘i beriladi: muammo tuzatilmaguncha yoki dam olish vaqti o‘tmaguncha truck yurmaydi.</p>
-      <p>Har bir inspeksiya va buzilish carrier’ning <b>CSA</b> tarixiga yoziladi. Broker va shipperlar carrier tanlashda shu tarixga qaraydi. Yomon tarix kam yuk va qimmatroq sug‘urta degani.</p>
+      <p>Yo‘lda driver <b>weigh station</b>da, ya’ni yo‘l bo‘yidagi tarozi va tekshiruv punktida to‘xtatilishi mumkin. Inspektor truckni, hujjatlarni va ELD’ni tekshiradi. Jiddiy muammo topilsa, <b>out-of-service</b> (OOS) buyrug‘i beriladi: truck qizil chiroqda turib qolgandek yurmaydi.</p>
+      <p>Muammo tuzatilmaguncha yoki dam olish vaqti o‘tmaguncha truck yurmaydi.</p>
+      <p>Har bir inspeksiya va buzilish carrier’ning <b>CSA</b> tarixiga yoziladi. CSA (Compliance, Safety, Accountability) — carrier uchun xavfsizlik bahosi, maktabdagi baho jurnali kabi. Masalan: “Our CSA rating is clean.” (Bizning CSA reytingimiz toza.)</p>
+      <p>Broker va shipperlar carrier tanlashda shu tarixga qaraydi. Yomon tarix kam yuk va qimmatroq sug‘urta degani.</p>
     </div>
     <div class="basics">
       <div class="basic"><b>Unsafe Driving</b>Tezlik, xavfli haydash</div>
@@ -749,7 +751,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       <div class="basic"><b>Hazmat Compliance</b>Xavfli yuk qoidalari</div>
       <div class="basic"><b>Crash Indicator</b>Avariyalar tarixi</div>
     </div>
-    <div class="callout"><span class="lbl">Majburlash taqiqi (49 CFR 390.6)</span>Carrier, shipper, receiver yoki broker driverni HOS va xavfsizlik qoidalarini buzishga majburlay olmaydi. Masalan: “haydamasang, yuk bermayman” deb tahdid qilish. Driver bunday holat haqida FMCSA’ga shikoyat qilishi mumkin.</div>
+    <div class="callout"><span class="lbl">Majburlash taqiqi (49 CFR 390.6)</span>Carrier, shipper, receiver yoki broker driverni HOS va xavfsizlik qoidalarini buzishga majburlay olmaydi. Masalan, “haydamasang, yuk bermayman” deb tahdid qilish taqiqlangan. Driver bunday holat haqida FMCSA’ga (AQShda yuk tashish xavfsizligini nazorat qiladigan federal idora) shikoyat qilishi mumkin.</div>
     <div class="card ex" id="exMsg">
       <div class="ex-head"><h3>Mashq: qaysi xabarlar qonuniy?</h3><span class="tag">qonuniylarini tanlang</span></div>
       <div class="msgpick" id="msgOpts"></div>
@@ -773,11 +775,11 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
     <div class="card task">
       <span class="lbl">GrossMasters’da bajaring</span>
       <ol>
-        <li><b>Drivers</b> sahifasida har bir driverning <b>HOS left</b> qiymatini yozib oling.</li>
-        <li>Bitta driverga chatda yozing: <span class="mono">“How many hours do you have left on your 11 and your 14?”</span> Javobni ilovadagi raqam bilan solishtiring.</li>
-        <li>Load Board’dan 600 mildan uzun yuk tanlang. Yo‘lda dam olish qayerga to‘g‘ri kelishini hisoblang.</li>
+        <li><b>Drivers</b> sahifasini oching. Har bir driverning <b>HOS left</b> (qolgan soat) qiymatini yozib oling.</li>
+        <li>Bitta driverga chatda yozing: <span class="mono">“How many hours do you have left on your 11 and your 14?”</span><br><i class="tr">Tarjima: “Sizda 11 soatlik va 14 soatlik hisobdan necha soat qoldi?”</i><br>Javobni ilovadagi raqam bilan solishtiring.</li>
+        <li>Load Board’dan 600 mildan uzun yuk tanlang. Keyin hisoblang: dam olish yo‘lning qayeriga to‘g‘ri keladi?</li>
         <li>Yuk yo‘lda bo‘lganda <b>Load detail</b> sahifasida driverning to‘xtash rejasini toping va hisobingiz bilan solishtiring.</li>
-        <li>Agar yuk kechiksa, brokerga birinchi bo‘lib siz yozing: sabab va yangi ETA.</li>
+        <li>Yuk kechiksa, brokerga birinchi bo‘lib o‘zingiz yozing. Xabarda sabab va yangi ETA bo‘lsin.</li>
       </ol>
       <div class="checks" id="appChecks">
         <label><input type="checkbox" id="ac1"> Driverlarning HOS soatlarini bilaman</label>
@@ -786,7 +788,9 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       </div>
     </div>
     <div class="ex-head"><h3>Lug‘at: kartochkani bosing</h3><span class="tag">14 atama</span></div>
-    <div class="gl" id="gloss"></div>
+    <div class="gl" id="gloss"></div><!-- v2:remember --><div class="callout lg-remember"><span class="lbl">Eslab qoling</span><p><a data-gl="11-hour-rule" href="/academy/glossary#term-11-hour-rule" target="_top">11-hour rule</a> · <a data-gl="14-hour-rule" href="/academy/glossary#term-14-hour-rule" target="_top">14-hour rule</a> · <a data-gl="30-minute-break" href="/academy/glossary#term-30-minute-break" target="_top">30-minute break</a> · <a data-gl="out-of-service" href="/academy/glossary#term-out-of-service" target="_top">Out of service</a> · <a data-gl="weigh-station" href="/academy/glossary#term-weigh-station" target="_top">Weigh station</a></p></div>
+<div class="lg-box" data-lesson="3"></div>
+<link rel="stylesheet" href="/course/shared/glossary.css"><script defer src="/course/shared/glossary-data.js"></script><script defer src="/course/shared/glossary.js"></script><!-- /v2:remember -->
   </section>
 
   <section class="finish" id="finish" aria-live="polite">
@@ -802,8 +806,8 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
   </section>
 
   <footer class="foot">
-    <p><b>Keyingi dars:</b> fleet va texnik xizmat: PM, shina, buzilish, yoqilg‘i va bekor turish.</p>
-    <p>Qoidalarning to‘liq matni: <a href="https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations" target="_blank" rel="noopener">FMCSA — Summary of Hours of Service Regulations</a>. Bu dars soddalashtirilgan: istisnolar (short-haul, sleeper split, adverse conditions) alohida o‘rganiladi. Darsdagi ismlar va holatlar o‘quv misollari.</p>
+    <p><b>Keyingi dars:</b> fleet (truck parki) va texnik xizmat: PM (rejali xizmat), shina, buzilish, yoqilg‘i va bekor turish.</p>
+    <p>Qoidalarning to‘liq matni: <a href="https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations" target="_blank" rel="noopener">FMCSA — Summary of Hours of Service Regulations</a> (rasmiy inglizcha xulosa). Bu dars soddalashtirilgan. Istisnolar (short-haul, sleeper split, adverse conditions) alohida o‘rganiladi. Darsdagi ismlar va holatlar o‘quv misollari.</p>
   </footer>
 </main>
 

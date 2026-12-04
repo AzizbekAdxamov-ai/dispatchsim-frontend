@@ -710,7 +710,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
         <span class="chip">1–9-darslar o‘tilgan</span>
       </div>
       <h1 id="h1">Yo‘nalish rejalash va yuk strategiyasi</h1>
-      <p class="lead">Yaxshi dispatcher bitta yukka emas, truck’ning butun haftasiga qaraydi. Bugun yukni band qilishdan oldin keyingi yukni ko‘rishni, yuqori to‘lanadigan yo‘nalishdan keyin qaytish yo‘lini hisoblashni, haftani zonalar bo‘yicha rejalashni va yo‘lning HOS bilan mosligini tekshirishni o‘rganasiz.</p>
+      <p class="lead">Yaxshi dispatcher bitta yukka emas, truck’ning butun haftasiga qaraydi, xuddi shaxmatchi bir yurishga emas, bir necha yurishga qaragandek. Bugun keyingi yukni oldindan ko‘rishni va qaytish yo‘lini hisoblashni o‘rganasiz. Haftani zonalar bo‘yicha rejalashni va yo‘lning HOS bilan mosligini tekshirishni ham o‘rganasiz.</p><!-- v2:learn --><div class="callout lg-learn"><span class="lbl">Bugun nimani bilib olasiz</span><ul><li>Yukni emas, truck’ning butun haftasini rejalashni o‘rganasiz</li><li>Headhaul va backhaul farqini va aylanma yo‘lni hisoblaysiz</li><li>Yo‘lni haydovchining HOS vaqti bilan moslashni ko‘rasiz</li></ul></div><!-- /v2:learn -->
     </div>
     <svg class="scene" id="hs" viewBox="0 0 880 200" aria-hidden="true" data-signs='[["HEAD","$$$"],["BACK","$"],["NEXT","✓"]]'>
       <g data-hs-fallback><rect y="148" width="880" height="52" fill="#0B1020"/><rect y="148" width="880" height="3" fill="rgba(255,255,255,.18)"/><path d="M0 178H880" stroke="#B7FF3C" stroke-width="3" stroke-dasharray="30 26" fill="none"/><circle cx="778" cy="48" r="20" fill="#F6E7A6" opacity=".92"/></g>
@@ -724,12 +724,12 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       <ol class="tl">
         <li><time>Du</time><div class="c"><p>Dispatcher Rana: truck Atlanta’da. U Atlanta → Tampa yukini band qiladi: 460 mil, <b>$1 200</b> (≈ $2.61/mil). “Zo‘r narx!” Keyingi yukka qaramaydi.</p></div></li>
         <li class="bad"><time>Se</time><div class="c"><p>Truck Tampa’da bo‘sh. Tampa’ga yuk ko‘p keladi, undan chiqadigan yuk kam va arzon. Eng yaxshi variant: Tampa → Atlanta, 460 mil, <b>$690</b> (≈ $1.50/mil).</p></div></li>
-        <li class="bad"><time>Natija</time><div class="c"><p>Aylanma yo‘l: $1 890 / 920 mil ≈ <b>$2.05/mil</b>. 7-dars CPM $1.60 bo‘lsa, foyda mil boshiga ≈ $0.45.</p></div></li>
-        <li><time>Dina</time><div class="c"><p>Boshqa hafta Dina o‘sha truck bilan avval qaytish yo‘lini ko‘radi: Atlanta → Chicago 715 mil, <b>$1 680</b> (≈ $2.35), Chicago → Atlanta 715 mil, <b>$1 500</b> (≈ $2.10). Aylanma yo‘l: $3 180 / 1 430 mil ≈ <b>$2.22/mil</b>.</p></div></li>
+        <li class="bad"><time>Natija</time><div class="c"><p>Aylanma yo‘l (borish va qaytish): $1 890 / 920 mil ≈ <b>$2.05/mil</b>. 7-dars CPM $1.60 bo‘lsa, foyda mil boshiga ≈ $0.45.</p></div></li>
+        <li><time>Dina</time><div class="c"><p>Boshqa hafta Dina o‘sha truck bilan avval qaytish yo‘lini ko‘radi. Atlanta → Chicago 715 mil, <b>$1 680</b> (≈ $2.35), Chicago → Atlanta 715 mil, <b>$1 500</b> (≈ $2.10). Aylanma yo‘l: $3 180 / 1 430 mil ≈ <b>$2.22/mil</b>.</p></div></li>
       </ol>
       <div class="story-cost"><b>+ $0.17/mil</b><span>Dina’ning aylanma yo‘li ≈ 37% ko‘proq foyda beradi (mil boshiga $0.62 va $0.45, CPM $1.60). O‘quv misoli: raqamlar uydirma, lekin mantiq real. DAT manbasiga ko‘ra, Florida kabi bozorlarda kelish ko‘p, ketish kam bo‘lishi mumkin.</span></div>
     </div>
-    <div class="callout"><span class="lbl">Qoida</span>Yukni band qilishdan oldin keyingi 2–3 yukni ko‘ring. Yuqori to‘lanadigan headhaul zaif bozorga olib borsa, butun aylanma yo‘l past bo‘lishi mumkin.</div>
+    <div class="callout"><span class="lbl">Qoida</span>Yukni band qilishdan oldin keyingi 2–3 yukni ko‘ring. Yuqori to‘lanadigan headhaul (asosiy yo‘nalish) zaif bozorga olib borsa, butun aylanma yo‘l past bo‘lishi mumkin.</div>
     <div class="ask teach-only"><span class="lbl">Guruhga savol</span><p>Rana qaysi savolni bermadi? Dina avval nimani hisobladi? “Eng yuqori narx” va “eng yaxshi hafta” orasidagi farq nima?</p></div>
   </section>
 
@@ -739,7 +739,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       <div class="rule" data-label="HEADHAUL"><b>Asosiy yo‘nalish</b><span>Truck’ni A dan B ga olib boradigan yuk. DAT aylanma yo‘lning eng yuqori to‘lanadigan qismi deydi.</span></div>
       <div class="rule" data-label="BACKHAUL"><b>Qaytish yuki</b><span>B dan A ga yoki boshlanish joyiga yaqin qaytadigan yuk. Odatda talab kam, shuning uchun narx past.</span></div>
     </div>
-    <p class="prose">Truck’lar soni ikki tomonda taxminan bir xil, yuk esa bir tomonda ko‘p bo‘lishi mumkin. Shuning uchun qaytish yuki kam va arzon bo‘ladi. DAT misolida Florida va Las Vegas kabi bozorlarda kelayotgan yuk ko‘p, chiqayotgan kam. Baho berayotganda aylanma yo‘lni to‘liq hisoblang.</p>
+    <p class="prose">Avtobus tongda shaharga to‘la boradi, kechqurun esa deyarli bo‘sh qaytadi. Yuk bozorida ham shunday: yuk bir tomonda ko‘p bo‘lishi mumkin. Shuning uchun qaytish yuki kam va arzon bo‘ladi.<br><br>DAT misolida Florida va Las Vegas kabi bozorlarda kelayotgan yuk ko‘p, chiqayotgan kam. Baho berayotganda aylanma yo‘lni to‘liq hisoblang.</p>
     <div class="card pm">
       <div class="ex-head"><h3>Aylanma yo‘l kalkulyatori</h3><span class="tag">sliderlarni suring</span></div>
       <div class="pm-ctl calc">
@@ -766,7 +766,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
   <section class="sec" id="s-chain" data-sec="chain">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-link"/></svg><div class="st-txt"><div class="exitno">EXIT 3</div><h2>Yuk zanjiri: 2–3 yuk oldinga</h2></div><div class="time">25 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">CCJ maqolasiga ko‘ra, dispatch ko‘pincha shu zahoti paydo bo‘lgan muammoni hal qiladi, ammo 2–3 yuk oldinga rejalash daromadni oshiradi. “Eng yaqin yukni olaman” yo‘li truck’ni zaif bozorda qoldirishi mumkin. Atlanta’dan boshlangan truck uchun uchta birinchi yukni bosing: har birining keyingi eng yaxshi yuki ham ko‘rsatiladi.</p>
+    <p class="prose">CCJ maqolasiga ko‘ra, dispatch ko‘pincha shu zahoti paydo bo‘lgan muammoni hal qiladi. Ammo 2–3 yuk oldinga rejalash daromadni oshiradi. “Eng yaqin yukni olaman” yo‘li truck’ni zaif bozorda qoldirishi mumkin.<br><br>Atlanta’dan boshlangan truck uchun uchta birinchi yukni bosing. Har birining keyingi eng yaxshi yuki ham ko‘rsatiladi.</p>
     <div class="card pm">
       <div class="ex-head"><h3>Zanjir quruvchi</h3><span class="tag">CPM $1.60 · kuniga ≈ 550 mil, hammasini oching</span></div>
       <div class="lanes" id="chBtns"></div>
@@ -782,7 +782,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
   <section class="sec" id="s-zone" data-sec="zone">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-map"/></svg><div class="st-txt"><div class="exitno">EXIT 4</div><h2>Zonalar va haftalik reja</h2></div><div class="time">25 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">FreightWaves maqolasi tavsiyasi: haftani yakshanba kechqurun yoki dushanba ertalab rejalang, yuklarni emas, <b>zonalarni</b> (market areas) kuzating va load board’dan rejani <b>tekshirish</b> uchun foydalaning, tuzish uchun emas. Reja uch nuqtadan iborat: <b>boshlanish</b>, <b>hafta o‘rtasi</b> va <b>yakun</b> (kuchli reload yoki uyga qaytish).</p>
+    <p class="prose">FreightWaves maqolasi tavsiyasi: haftani yakshanba kechqurun yoki dushanba ertalab rejalang. Yuklarni emas, <b>zonalarni</b> (market areas, ya’ni bozor hududlarini) kuzating. Load board’dan rejani <b>tekshirish</b> uchun foydalaning, tuzish uchun emas.<br><br>Reja uch nuqtadan iborat: <b>boshlanish</b>, <b>hafta o‘rtasi</b> va <b>yakun</b>. Yakun — kuchli reload (yakuniy joydan yangi yuk olish) yoki uyga qaytish.</p>
     <div class="card ex" id="exZone">
       <div class="ex-head"><h3>Mashq: zona rangi</h3><span class="tag">o‘quv qoidasi: yashil — ikkalasi ham kuchli; sariq — bittasi kuchli; qizil — ikkalasi zaif</span></div>
       <div id="zoneList"></div>
@@ -801,7 +801,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
   <section class="sec" id="s-hos" data-sec="hos">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-clock"/></svg><div class="st-txt"><div class="exitno">EXIT 5</div><h2>Yo‘l vaqti va HOS</h2></div><div class="time">20 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">Reja haydovchining qonuniy vaqti bilan mos bo‘lishi kerak (3-dars): bir smenada 11 soat haydash, 14 soatlik oyna, 8 soat haydashdan keyin 30 daqiqalik tanaffus va 10 soatlik dam. Quyidagi model soddalashtirilgan: 14 soatlik oyna hisobga olinmagan.</p>
+    <p class="prose">Reja haydovchining qonuniy vaqti bilan mos bo‘lishi kerak (3-dars). Bir smenada 11 soat haydash mumkin, oyna 14 soat. 8 soat haydashdan keyin 30 daqiqalik tanaffus va 10 soatlik dam kerak.<br><br>Quyidagi hisoblagich soddalashtirilgan: 14 soatlik oyna hisobga olinmagan.</p>
     <div class="card pm">
       <div class="ex-head"><h3>Yo‘l vaqti kalkulyatori</h3><span class="tag">o‘quv modeli</span></div>
       <div class="pm-ctl calc">
@@ -844,7 +844,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
         <li>Har bir yuk uchun keyingi eng yaxshi yukni ham toping (2 yukli zanjir). Jami tushum, jami mil, foyda va kunlar sonini hisoblang (CPM va kuniga ≈ 550 mil).</li>
         <li>Eng yaxshi zanjirni foyda/kun bo‘yicha tanlang. Eng yuqori $/mil li yuk shu bo‘ldimi?</li>
         <li>Tanlangan yuk uchun yo‘lni tekshiring: haydovchining qolgan HOS vaqti bilan appointment’ga yetadimi? Kerak bo‘lsa, 10 soatlik damni hisobga oling.</li>
-        <li>Brokerga yozing: <span class="mono">“I'm delivering in Chicago tomorrow. What do you have heading south?”</span></li>
+        <li>Brokerga yozing: <span class="mono">“I'm delivering in Chicago tomorrow. What do you have heading south?”</span><br><i class="tr">Tarjima: “Ertaga Chicagoda yuk topshiraman. Janubga ketadigan qanday yukingiz bor?”</i></li>
       </ol>
       <div class="checks" id="appChecks">
         <label><input type="checkbox" id="ac1"> 3 ta zanjirni hisobladim</label>
@@ -853,7 +853,9 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       </div>
     </div>
     <div class="ex-head"><h3>Lug‘at: kartochkani bosing</h3><span class="tag">14 atama</span></div>
-    <div class="gl" id="gloss"></div>
+    <div class="gl" id="gloss"></div><!-- v2:remember --><div class="callout lg-remember"><span class="lbl">Eslab qoling</span><p><a data-gl="reload" href="/academy/glossary#term-reload" target="_top">Reload</a> · <a data-gl="multi-stop" href="/academy/glossary#term-multi-stop" target="_top">Multi-stop</a> · <a data-gl="team-drivers" href="/academy/glossary#term-team-drivers" target="_top">Team drivers</a> · <a data-gl="headhaul-backhaul" href="/academy/glossary#term-headhaul-backhaul" target="_top">Headhaul / Backhaul</a></p></div>
+<div class="lg-box" data-lesson="10"></div>
+<link rel="stylesheet" href="/course/shared/glossary.css"><script defer src="/course/shared/glossary-data.js"></script><script defer src="/course/shared/glossary.js"></script><!-- /v2:remember -->
   </section>
 
   <section class="finish" id="finish" aria-live="polite">

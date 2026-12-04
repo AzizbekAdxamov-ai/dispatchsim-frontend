@@ -1,4 +1,4 @@
-// Scroll-reveal layer on the 12 course lessons (course/add_reveal.py).
+// Scroll-reveal layer on the 13 course lessons (course/add_reveal.py).
 //
 // Kills: a lesson missing or doubling a reveal block; drifted timing values;
 // demo leftovers (badge, ?force, debug globals) shipping to users; the
@@ -9,8 +9,8 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 
-const lessons = Array.from({ length: 12 }, (_, i) => {
-  const name = `lesson-${String(i + 1).padStart(2, '0')}.html`
+const lessons = Array.from({ length: 13 }, (_, i) => {
+  const name = `lesson-${String(i).padStart(2, '0')}.html`
   return [name, readFileSync(new URL(`../public/course/${name}`, import.meta.url), 'utf8')]
 })
 const count = (s, sub) => s.split(sub).length - 1

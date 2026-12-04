@@ -18,7 +18,7 @@ const KEYS = ['ArrowLeft', 'ArrowRight', 'PageUp', 'PageDown', 'f', 'F']
 // bar that gets out of the way. No progress is read or uploaded here.
 export default function AcademyClass() {
   const params = useParams()
-  const no = /^\d+$/.test(params.no ?? '') ? Number(params.no) : 0
+  const no = /^\d+$/.test(params.no ?? '') ? Number(params.no) : null
   const lesson = lessonByNo(no)
   const { user } = useAuth()
   // This page renders at once, so the entrance can lift.

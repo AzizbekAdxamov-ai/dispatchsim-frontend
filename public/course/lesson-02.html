@@ -1,4 +1,4 @@
-<title>Truck bu yukni ola oladimi?</title>
+<title>Updater: yukni kuzatish, ELD hisobotlari va POD</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <script>document.documentElement.setAttribute("lang","uz")</script>
 <!-- reveal:start --><style>
@@ -259,74 +259,6 @@ input[type=range]{width:100%;accent-color:var(--accent)}
 .foot a{color:var(--accent)}
 @media (max-width:520px){.bar-title{display:none}.story-line{grid-template-columns:56px 1fr}.tz{grid-template-columns:1fr}.mode button{padding:4px 9px}}
 
-/* lesson 2: trailer types */
-.tabs{display:flex;flex-wrap:wrap;gap:6px}
-.tab{border:1.5px solid var(--line);background:var(--surface);border-radius:8px;padding:7px 12px;font-weight:600;font-size:14px;display:inline-flex;gap:8px;align-items:center}
-.tab .code{font-family:var(--f-mono);font-size:12px;background:var(--surface-2);border-radius:4px;padding:1px 6px}
-.tab[aria-selected="true"]{background:var(--sign);border-color:var(--sign);color:var(--sign-ink)}
-.tab[aria-selected="true"] .code{background:rgba(255,255,255,.18)}
-.rig-box{background:var(--asphalt);border-radius:var(--radius);padding:10px 12px 0;overflow:hidden}
-.rig{width:100%;height:auto;display:block;max-height:150px}
-.rig .ground{fill:var(--lane)}
-.rig .body{fill:#EEF1F7;stroke:#A7B0C2;stroke-width:1.5}
-.rig .deck{fill:#D5DBE8}
-.rig .cargo{fill:var(--caution)}
-.rig .cab{fill:var(--sign)}
-.rig .glass{fill:#C9D6EE}
-.rig .unit{fill:#4A5468}
-.rig .tire{fill:#111}
-.rig .hub{fill:#A7B0C2}
-.rig .ghost{fill:none;stroke:#A7B0C2;stroke-width:1.5;stroke-dasharray:6 5}
-.rig .lbl{fill:#F7F9FC;font-family:var(--f-mono);font-size:12px}
-.type-card{display:grid;gap:12px}
-.type-card h3{font-size:24px}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
-.fact{background:var(--surface-2);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;min-width:0}
-.fact .k{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-family:var(--f-display);font-weight:700}
-.fact .v{font-family:var(--f-mono);font-size:14px}
-.approx{font-size:12px;color:var(--muted)}
-
-/* match exercise */
-.match{display:grid;gap:0}
-.match .q p{font-weight:600}
-
-/* weight calculator */
-.calc{display:grid;gap:16px}
-.calc-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.calc label{font-size:13px;color:var(--muted);font-weight:600;display:flex;justify-content:space-between;gap:8px}
-.calc label output{font-family:var(--f-mono);color:var(--ink);font-variant-numeric:tabular-nums}
-.calc select{font:inherit;font-size:14px;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);width:100%}
-.wbar{position:relative;height:40px;border-radius:8px;background:var(--surface-2);overflow:visible}
-.wseg{position:absolute;top:0;bottom:0;transition:left .25s ease,width .25s ease}
-.wseg.tare{background:var(--muted);border-radius:8px 0 0 8px;left:0}
-.wseg.fuel{background:var(--caution)}
-.wseg.cargo{background:var(--accent)}
-.wseg.over{background:var(--bad)}
-.wline{position:absolute;top:-8px;bottom:-8px;width:3px;background:var(--ink);border-radius:2px}
-.wline span{position:absolute;top:-20px;left:50%;transform:translateX(-50%);font-family:var(--f-mono);font-size:11px;white-space:nowrap;color:var(--ink)}
-.wlegend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted)}
-.wlegend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
-.verdict{font-family:var(--f-display);font-weight:800;font-size:22px;font-variant-numeric:tabular-nums}
-.verdict.ok{color:var(--good)}.verdict.no{color:var(--bad)}
-.axles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.axle{background:var(--surface-2);border-radius:8px;padding:10px;text-align:center}
-.axle b{display:block;font-family:var(--f-mono);font-size:16px}
-.axle span{font-size:12px;color:var(--muted)}
-@media (prefers-reduced-motion:reduce){.wseg{transition:none}}
-
-/* haul check */
-.truck-id{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
-.loads{display:grid;gap:12px}
-.lcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;display:grid;gap:10px}
-.lcard .lane{font-family:var(--f-display);font-weight:800;font-size:18px}
-.lrow{display:flex;flex-wrap:wrap;gap:6px}
-.lrow .chip{font-family:var(--f-mono);font-size:12px}
-.lcard .why{font-size:13px;color:var(--muted)}
-.lcard.done-ok{border-color:var(--good)}
-.lcard.done-no{border-color:var(--bad)}
-.sub-q{font-size:13px;color:var(--muted)}
-@media (max-width:520px){.axles{grid-template-columns:1fr}}
-
 /* ===== DESIGN v2 (lesson 3): scene hero, route rail, sign icons, dark ELD simulator, lettered options, finish card ===== */
 @property --p{syntax:"<number>";inherits:true;initial-value:0}
 :root{--sb:#2B6CB0;--shadow:0 1px 2px rgba(15,35,25,.06),0 10px 28px rgba(15,35,25,.08);--r2:16px}
@@ -508,6 +440,80 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 .st .k{align-self:start}
 .story-cost b{flex:none}
 .story-cost span{flex:1 1 260px}
+
+/* ===== Academy v2: reading blocks for lessons 0-2 (lesson variables only) ===== */
+.v2-blk{display:flex;flex-direction:column;gap:12px}
+.v2-blk>p,.v2-blk>.v2-ul{max-width:68ch}
+.v2-h{font-size:21px;font-weight:800;margin-top:4px}
+.v2-ul{margin:0;padding-left:20px;display:grid;gap:4px}
+.v2-steps{list-style:none;margin:0;padding:0;display:grid;gap:8px;counter-reset:v2s}
+.v2-steps li{counter-increment:v2s;display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px}
+.v2-steps li::before{content:counter(v2s);width:26px;height:26px;border-radius:50%;background:var(--sign);color:var(--sign-ink);font:700 12px var(--f-mono);display:grid;place-items:center}
+.v2-tbl{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);overflow-x:auto}
+.v2-tbl table{width:100%;border-collapse:collapse;font-size:14px}
+.v2-tbl th{text-align:left;font:700 11px var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:10px 14px;background:var(--surface-2)}
+.v2-tbl td{padding:10px 14px;border-top:1px solid var(--line);vertical-align:top;line-height:1.45}
+.v2-tbl td:first-child{font-weight:600}
+@media (max-width:560px){
+  .v2-tbl thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .v2-tbl tr{display:block;padding:10px 14px}
+  .v2-tbl tbody tr+tr{border-top:1px solid var(--line)}
+  .v2-tbl td{display:block;padding:3px 0;border:0}
+  .v2-tbl td::before{content:attr(data-l);display:block;font:700 10px var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .v2-tbl td:first-child{font-size:15px}
+  .v2-tbl td:first-child::before{display:none}
+}
+.talk{display:grid;gap:10px;max-width:68ch}
+.talk p{background:var(--surface);border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:10px 14px;line-height:1.5;min-width:0;overflow-wrap:anywhere}
+.talk p.a{margin-right:22px;border-left:4px solid var(--accent)}
+.talk p.b{margin-left:22px;background:var(--surface-2);border-radius:14px 14px 4px 14px}
+.talk b{font-family:var(--f-display)}
+.talk i{display:block;font-style:normal;color:var(--muted);font-size:13px;margin-top:3px}
+.v2-end{height:1px;margin-top:-20px}
+.hero .lg-learn{margin-top:6px;background:color-mix(in srgb,var(--sign-ink) 9%,transparent);border-left-color:var(--lane);color:var(--sign-ink);max-width:62ch}
+.hero .lg-learn .lbl{color:var(--lane)}
+.hero .lg-learn ul{margin:0;padding-left:20px;display:grid;gap:3px}
+
+/* ===== Academy v2 (lesson 2): update, POD and ELD exercises ===== */
+#updQ .opts,#eldQ .opts{flex-direction:column;align-items:stretch}
+#updQ .opt{font-family:var(--f-mono);font-size:13px;line-height:1.5}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
+.v2-tbl .dot{margin-right:8px}
+.opt .dot{margin-right:2px}
+.opt.miss{border-style:dashed;border-color:var(--bad)}
+.pods{display:grid;gap:0}
+.podq{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:16px 22px;align-items:start;padding:16px 0;border-top:1px solid var(--line)}
+.podq:first-child{border-top:0;padding-top:0}
+.pod{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:8px;font-size:13px}
+.pod-h{display:flex;justify-content:space-between;gap:8px;font:800 11px var(--f-display);letter-spacing:.12em}
+.pod-r{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.pod-r span{color:var(--muted)}
+.pod-r b{font-family:var(--f-mono);font-weight:600;font-size:13px}
+.pod-blank{display:inline-block;min-width:84px;height:1em;border-bottom:2px dashed var(--muted)}
+.pod-sig{display:grid;gap:2px}
+.pod-sig>span{color:var(--muted);font-size:11px}
+.pod-sig svg{width:100%;height:40px;color:var(--ink);display:block}
+.pod-sig .pod-line{height:40px;border-bottom:1.5px solid var(--muted)}
+.podctl{display:grid;gap:10px;min-width:0}
+.hint{font-size:13px;color:var(--muted)}
+@media (max-width:620px){.podq{grid-template-columns:1fr}}
+.eld-panel{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px 32px;align-items:center}
+.eld-main{display:grid;gap:8px}
+.eld-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.eld-pill{display:inline-flex;align-items:center;gap:8px;font:700 13px var(--f-mono);letter-spacing:.04em;padding:5px 12px;border-radius:99px;border:1.5px solid var(--c);color:var(--ink);background:var(--surface-2)}
+.eld-pill i{width:10px;height:10px;border-radius:50%;background:var(--c);animation:eldpulse 2.2s ease-out infinite}
+@keyframes eldpulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--c) 55%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
+.eld-drv{color:var(--muted);font-size:12px}
+.eld-big{font:600 48px/1 var(--f-mono);font-variant-numeric:tabular-nums}
+.eld-cap{font:700 11px var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.eld-side{display:grid;gap:10px;min-width:0}
+.eld-bar{display:flex;height:18px;border-radius:6px;background:var(--surface-2);overflow:hidden}
+.eld-bar i{display:block;height:100%;width:var(--w);background:var(--c);border-right:2px solid var(--surface);transform-origin:left;animation:eldgrow .9s cubic-bezier(.25,1,.5,1) both;animation-delay:var(--d,0s)}
+@keyframes eldgrow{from{transform:scaleX(0)}}
+.eld-leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--muted)}
+.eld-leg span{display:inline-flex;align-items:center;gap:6px}
+@media (max-width:640px){.eld-panel{grid-template-columns:1fr}.eld-big{font-size:42px}}
+@media (prefers-reduced-motion:reduce){.eld-pill i,.eld-bar i{animation:none}}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -538,7 +544,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
 <header class="bar" role="banner">
   <div class="bar-in">
-    <div class="bar-title">1-hafta · 2-dars · Truck bu yukni ola oladimi?</div>
+    <div class="bar-title">1-hafta · 2-dars · Updater: yukni kuzatish, ELD hisobotlari va POD</div>
     <div class="prog" role="group" aria-label="Dars bo‘yicha jarayon">
       <div class="prog-track"><div class="prog-fill" id="progFill"></div></div>
       <span class="prog-num" id="progNum">0/7</span>
@@ -549,13 +555,12 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
     </div>
     <nav class="route" aria-label="Dars yo‘li">
       <a href="#s-story" data-go="story"><span class="n">1</span><span class="lbl">Hikoya</span></a>
-      <a href="#s-types" data-go="types"><span class="n">2</span><span class="lbl">Trailer turlari</span></a>
-      <a href="#s-weight" data-go="weight"><span class="n">3</span><span class="lbl">Og‘irlik</span></a>
-      <a href="#s-haul" data-go="haul"><span class="n">4</span><span class="lbl">Olamizmi?</span></a>
-      <a href="#s-talk" data-go="talk"><span class="n">5</span><span class="lbl">Savollar</span></a>
-      <a href="#s-quiz" data-go="quiz"><span class="n">6</span><span class="lbl">Test</span></a>
-      <a href="#s-app" data-go="app"><span class="n">7</span><span class="lbl">Topshiriq</span></a>
-    </nav>
+      <a href="#s-update" data-go="types"><span class="n">2</span><span class="lbl">To‘g‘ri update</span></a>
+      <a href="#s-pod" data-go="weight"><span class="n">3</span><span class="lbl">POD</span></a>
+      <a href="#s-eld" data-go="haul"><span class="n">4</span><span class="lbl">ELD</span></a>
+      <a href="#s-talk" data-go="talk"><span class="n">5</span><span class="lbl">Inglizcha</span></a>
+      <a href="#s-quiz" data-go="quiz"><span class="n">6</span><span class="lbl">Savollar</span></a>
+      <a href="#s-app" data-go="app"><span class="n">7</span><span class="lbl">Topshiriq</span></a></nav>
   </div>
 </header>
 
@@ -565,101 +570,82 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
     <div class="hero-top">
       <div class="shield-row">
         <span class="exit-tab">1-HAFTA · 2-DARS</span>
-        <span class="chip">100 daqiqa</span>
-        <span class="chip">Ingliz tili B1+</span>
-        <span class="chip">1-dars o‘tilgan</span>
+        <span class="chip">100 daqiqa</span><span class="chip">Ingliz tili B1+</span><span class="chip">1-dars o‘tilgan</span>
       </div>
-      <h1 id="h1">Truck bu yukni ola oladimi?</h1>
-      <p class="lead">Yaxshi narx hali yaxshi yuk degani emas. Har bir yukdan oldin dispatcher bitta savolga javob beradi: bizning truck bu yukni xavfsiz va qonuniy olib keta oladimi? Bugun trailer turlarini, og‘irlik va o‘lcham chegaralarini o‘rganasiz va 6 ta e’lonni o‘zingiz tekshirasiz.</p>
+      <h1 id="h1">Updater: yukni kuzatish, ELD hisobotlari va POD</h1>
+      <p class="lead">Updater yuk yo'lda ekan, uni kuzatib turadigan odam.</p>
+      <!-- v2:learn --><div class="callout lg-learn"><span class="lbl">Bugun nimani bilib olasiz</span><ul><li>Yuk band qilingandan keyin updater nima qiladi</li><li>ELD nima va undan qanday ma'lumot olinadi</li><li>POD nima va nega u pul olish uchun kerak</li></ul></div><!-- /v2:learn -->
     </div>
-    <svg class="scene" id="hs" viewBox="0 0 880 200" aria-hidden="true" data-signs='[["OG‘IRLIK","80K"],["TRAILER","53&#39;"],["TARE","36K"]]'>
+    <svg class="scene" id="hs" viewBox="0 0 880 200" aria-hidden="true" data-signs='[["ETA","3PM"],["ELD","11"],["POD","✓"]]'>
       <g data-hs-fallback><rect y="148" width="880" height="52" fill="#0B1020"/><rect y="148" width="880" height="3" fill="rgba(255,255,255,.18)"/><path d="M0 178H880" stroke="#B7FF3C" stroke-width="3" stroke-dasharray="30 26" fill="none"/><circle cx="778" cy="48" r="20" fill="#F6E7A6" opacity=".92"/></g>
     </svg>
     <script defer src="/course/shared/hero-scene.js"></script>
   </section>
 
   <section class="sec" id="s-story" data-sec="story">
-    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-warn"/></svg><div class="st-txt"><div class="exitno">EXIT 1</div><h2>Yaxshi narx, noto‘g‘ri hisob</h2></div><div class="time">10 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <div class="card story2">
-      <ol class="tl">
-        <li><time>09:05</time><div class="c"><p>Dispatcher Fresno, CA → Denver, CO reefer yukini ko‘radi: muzlatilgan sabzavot, <b>45,800 lbs</b>, narx $3,900. “Zo‘r narx” deb darhol qo‘ng‘iroq qiladi.</p></div></li>
-        <li><time>09:20</time><div class="c"><p>Narx kelishildi, rate con imzolandi. Truckning o‘z og‘irligini hech kim hisoblamadi: reefer truck yoqilg‘i bilan <b>36,000 lbs</b>.</p></div></li>
-        <li class="bad"><time>13:40</time><div class="c"><p>Shipperda yuk ortildi. Driver yaqin atrofdagi CAT scale’da tarozidan o‘tdi: <span class="mono">81,800 lbs</span>.</p></div></li>
-        <li class="bad"><time>14:10</time><div class="c"><p>Driver yozadi: <span class="mono">“I’m 1,800 over. Can’t run legal.”</span> Yukning bir qismini qayta tushirish va hujjatni yangilash uchun shipper 5 soat oladi.</p></div></li>
-        <li class="bad"><time>Ertasi</time><div class="c"><p>Delivery appointment o‘tkazib yuborildi. Broker carrierni o‘z ro‘yxatida “do not use” deb belgiladi.</p></div></li>
-      </ol>
-      
-      <div class="story-cost"><b>$3,900</b><span>yo‘qolgan yuk, 5 soatlik bekor kutish va bitta broker bilan aloqa. Hammasi bitta qo‘shish amali sababli.</span></div>
-    </div>
-    <div class="callout"><span class="lbl">Qoida</span>Narxdan oldin hisoblang: <b>truck og‘irligi + yuk og‘irligi ≤ 80,000 lbs</b>. Trailer turi, og‘irlik va maxsus talablar narxdan muhimroq.</div>
-    <div class="ask teach-only"><span class="lbl">Guruhga savol</span><p>Dispatcher 09:05 da brokerga qaysi bitta savolni bersa, bu voqea sodir bo‘lmasdi? Javoblarni doskaga yozing, keyin EXIT 5 dagi iboralar bilan solishtiring.</p></div>
+    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-warn"/></svg><div class="st-txt"><div class="exitno">EXIT 1</div><h2>Updater kim</h2></div><div class="time">15 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
+    <div class="v2-blk"><h3 class="v2-h">Updater kim</h3><p>Updater yuk yo'lda ekan, uni kuzatib turadigan odam. Broker har doim bir savolga javob kutadi: "Yuk qayerda va vaqtida yetadimi?" Updater shu savolga o'z vaqtida va to'g'ri javob beradi.</p></div>
+    <div class="v2-blk"><h3 class="v2-h">Updaterning bir kuni</h3><ol class="v2-steps"><li><span><b>Yuk olinishidan oldin:</b> haydovchi pickup'ga vaqtida yetishini tekshiradi.</span></li><li><span><b>Pickup'da:</b> haydovchi omborga kirganini (check in) va chiqqanini (check out) brokerga yozadi.</span></li><li><span><b>Yo'lda:</b> har 2–4 soatda haydovchidan joylashuvini oladi (<b>check call</b>) va brokerga update yuboradi.</span></li><li><span><b>ELD'ni kuzatadi:</b> haydovchining qancha haydash vaqti qolganini ko'radi.</span></li><li><span><b>Muammo bo'lsa:</b> kechikish, buzilish yoki ob-havo haqida darhol brokerga xabar beradi.</span></li><li><span><b>Delivery'da:</b> yuk topshirilgach, imzolangan POD'ni olib, brokerga yuboradi.</span></li></ol></div>
+    <div class="v2-blk"><h3 class="v2-h">Asosiy atamalar</h3><div class="v2-tbl"><table><thead><tr><th>Atama</th><th>O'zbekcha</th><th>Misol</th></tr></thead><tbody><tr><td data-l="Atama">Check call</td><td data-l="O'zbekcha">Joylashuvni so'rash</td><td data-l="Misol">"Driver, what's your location?"</td></tr><tr><td data-l="Atama">ETA</td><td data-l="O'zbekcha">Taxminiy yetib borish vaqti</td><td data-l="Misol">"ETA is 3 PM." — Soat 15:00 da yetadi</td></tr><tr><td data-l="Atama">Check in / Check out</td><td data-l="O'zbekcha">Omborga kirish / chiqish</td><td data-l="Misol">"Driver checked in at 8:05."</td></tr><tr><td data-l="Atama">Appointment</td><td data-l="O'zbekcha">Belgilangan vaqt</td><td data-l="Misol">Ombor yukni shu soatda qabul qiladi</td></tr><tr><td data-l="Atama">Detention</td><td data-l="O'zbekcha">Kutish puli</td><td data-l="Misol">Omborda 2 soatdan ortiq kutilsa to'lanadi</td></tr><tr><td data-l="Atama">Layover</td><td data-l="O'zbekcha">Bir kun kutish</td><td data-l="Misol">Yuk ertaga olinadigan bo'lsa, kun uchun haq</td></tr><tr><td data-l="Atama">Lumper</td><td data-l="O'zbekcha">Yuk tushiruvchi</td><td data-l="Misol">Omborda yukni tushiradigan ishchilar, ularga to'lov</td></tr><tr><td data-l="Atama">Tracking</td><td data-l="O'zbekcha">Kuzatish</td><td data-l="Misol">Broker yukni ilova orqali kuzatadi</td></tr></tbody></table></div></div>
+    <div class="v2-end" aria-hidden="true"></div>
   </section>
 
-  <section class="sec" id="s-types" data-sec="types">
-    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-trailer"/></svg><div class="st-txt"><div class="exitno">EXIT 2</div><h2>Trailer turlari</h2></div><div class="time">25 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">Load board’da equipment qisqa kod bilan yoziladi: <span class="mono">V</span> dry van, <span class="mono">R</span> reefer, <span class="mono">F</span> flatbed, <span class="mono">SD</span> step deck, <span class="mono">PO</span> power only. GrossMasters’da ham aynan shu kodlar ko‘rinadi. Turni bosing.</p>
-    <div class="tabs" role="tablist" id="typeTabs" aria-label="Trailer turlari"></div>
-    <div class="rig-box"><svg class="rig" id="rig" viewBox="0 0 420 120" role="img" aria-label="Trailer ko‘rinishi"></svg></div>
-    <div class="card type-card" id="typeCard" aria-live="polite"></div>
-    <p class="approx">Og‘irlik va o‘lchamlar taxminiy: aniq raqam tractor, trailer modeli va jihozlarga bog‘liq. Har doim o‘z truckingizning haqiqiy bo‘sh og‘irligini biling.</p>
-
-    <div class="card ex" id="exMatch">
-      <div class="ex-head"><h3>Mashq: yukka mos trailer</h3><span class="tag">6 savol</span></div>
-      <div class="match" id="matchQ"></div>
-      <div class="btn-row"><button type="button" class="btn" id="matchCheck">Tekshirish</button><span class="result" id="matchRes"></span></div>
+  <section class="sec" id="s-update" data-sec="types">
+    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg><div class="st-txt"><div class="exitno">EXIT 2</div><h2>To‘g‘ri update</h2></div><div class="time">15 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
+    <div class="v2-blk"><h3 class="v2-h">Brokerga update namunasi</h3><div class="talk"><p class="a"><b>Update:</b> Load #L-1001. Driver picked up at 8:30 AM, currently near Shreveport, LA. ETA to Atlanta 5:00 PM tomorrow. No issues.<br><i>L-1001 yuki. Haydovchi yukni 8:30 da oldi, hozir Shreveport yaqinida. Atlanta'ga ertaga 17:00 da yetadi. Muammo yo'q.</i></p></div></div>
+    <p class="prose">Haydovchi yozgan xabarga qarab, brokerga yuboriladigan to‘g‘ri update’ni tanlang.</p>
+    <div class="card ex" id="exUpd">
+      <div class="ex-head"><h3>Mashq: to‘g‘ri update</h3><span class="tag">3 savol</span></div>
+      <div id="updQ"></div>
+      <div class="btn-row"><button type="button" class="btn" id="updCheck">Tekshirish</button><span class="result" id="updRes"></span></div>
     </div>
   </section>
 
-  <section class="sec" id="s-weight" data-sec="weight">
-    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-scale"/></svg><div class="st-txt"><div class="exitno">EXIT 3</div><h2>Og‘irlik va o‘lcham</h2></div><div class="time">20 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <div class="prose">
-      <p><b>Gross weight</b> — truck, trailer, yoqilg‘i, driver va yukning jami og‘irligi. Interstate yo‘llarda federal chegara <b>80,000 lbs</b>. O‘qlar bo‘yicha ham chegara bor: bitta tandem (ikki o‘q) <b>34,000 lbs</b> dan oshmaydi.</p>
-      <p><b>Tare weight</b> — yuksiz truck va trailer og‘irligi. <b>Payload</b> — olib ketish mumkin bo‘lgan yuk: <span class="mono">80,000 − tare − yoqilg‘i</span>. Dizel yoqilg‘isi taxminan <b>7 lbs/gallon</b>: to‘la 200 gallonlik bak qariyb 1,400 lbs.</p>
-      <p>O‘lcham: eni <b>8'6"</b> (102 dyuym), trailer uzunligi odatda <b>53'</b> yoki 48'. Balandlik shtat qonuniga bog‘liq, ko‘p joyda <b>13'6"</b>. Bundan katta yuk “oversize” bo‘lib, alohida ruxsat (permit) talab qiladi.</p>
-    </div>
-    <div class="card calc" id="calc">
-      <div class="ex-head"><h3>Kalkulyator: sig‘adimi?</h3><span class="tag">surgichlarni suring</span></div>
-      <div class="calc-row">
-        <div><label for="cType">Trailer turi</label><select id="cType"></select></div>
-        <div><label for="cFuel">Yoqilg‘i <output id="oFuel"></output></label><input type="range" id="cFuel" min="40" max="240" step="10" value="150"></div>
-        <div><label for="cCargo">Yuk og‘irligi <output id="oCargo"></output></label><input type="range" id="cCargo" min="5000" max="52000" step="100" value="42000"></div>
+  <section class="sec" id="s-pod" data-sec="weight">
+    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-box"/></svg><div class="st-txt"><div class="exitno">EXIT 3</div><h2>POD tekshirish</h2></div><div class="time">15 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
+    <div class="v2-blk"><h3 class="v2-h">POD va boshqa hujjatlar</h3><div class="v2-tbl"><table><thead><tr><th>Atama</th><th>O'zbekcha</th><th>Nima uchun kerak</th></tr></thead><tbody><tr><td data-l="Atama">BOL (Bill of Lading)</td><td data-l="O'zbekcha">Yuk xati</td><td data-l="Nima uchun kerak">Pickup'da beriladi, yukda nima borligi yozilgan</td></tr><tr><td data-l="Atama">POD (Proof of Delivery)</td><td data-l="O'zbekcha">Yetkazilganlik tasdig'i</td><td data-l="Nima uchun kerak">Qabul qiluvchi imzolagan BOL. Usiz broker pul to'lamaydi</td></tr><tr><td data-l="Atama">Rate con</td><td data-l="O'zbekcha">Narx tasdiqnomasi</td><td data-l="Nima uchun kerak">Kelishilgan narx va shartlar</td></tr></tbody></table></div><p><b>Muhim:</b> POD'da imzo, sana va paletlar soni aniq ko'rinishi kerak. Xira yoki kesilgan rasm qabul qilinmaydi va to'lov kechikadi.</p></div>
+    <div class="card ex" id="exPod">
+      <div class="ex-head"><h3>Mashq: POD’ni tekshiring</h3><span class="tag">3 hujjat</span></div>
+      <p class="hint">Yetishmayotgan narsalarni belgilang. Hammasi joyida bo‘lsa, hech narsani belgilamang.</p>
+      <div class="pods" id="pods">
+      <div class="podq" data-bad="" data-why="Imzo, sana va paletlar soni aniq: bu POD qabul qilinadi.">
+        <div class="pod"><div class="pod-h"><span>PROOF OF DELIVERY</span><span class="mono">L-1004</span></div><div class="pod-r"><span>Receiver</span><b>Eastgate Warehouse</b></div><div class="pod-r"><span>Date</span><b>11/26</b></div><div class="pod-r"><span>Pallets</span><b>12</b></div><div class="pod-sig"><span>Receiver signature</span><svg viewBox="0 0 160 40" role="img" aria-label="Imzo"><path d="M6 28c10-24 18-24 14-4s8 8 16-10c5-10 8 8 15 5s10-18 18-8 12 10 20 0 16-6 24 2 10 4 22-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+        <div class="podctl"><p class="sub-q">Bu POD’da nima yetishmaydi?</p><div class="opts"><button type="button" class="opt" data-k="sig" aria-pressed="false">Imzo yo‘q</button><button type="button" class="opt" data-k="date" aria-pressed="false">Sana yo‘q</button><button type="button" class="opt" data-k="pal" aria-pressed="false">Pallet soni yo‘q</button></div><div class="fb"></div></div>
       </div>
-      <div class="wbar" id="wbar" aria-hidden="true">
-        <div class="wseg tare" id="segTare"></div><div class="wseg fuel" id="segFuel"></div><div class="wseg cargo" id="segCargo"></div><div class="wseg over" id="segOver"></div>
-        <div class="wline" id="wline"><span>80,000</span></div>
+      <div class="podq" data-bad="sig" data-why="Imzo yo‘q: qabul qiluvchi imzolamagan BOL POD hisoblanmaydi.">
+        <div class="pod"><div class="pod-h"><span>PROOF OF DELIVERY</span><span class="mono">L-1005</span></div><div class="pod-r"><span>Receiver</span><b>Peachtree Foods</b></div><div class="pod-r"><span>Date</span><b>11/26</b></div><div class="pod-r"><span>Pallets</span><b>8</b></div><div class="pod-sig"><span>Receiver signature</span><div class="pod-line" role="img" aria-label="imzo yo‘q"></div></div></div>
+        <div class="podctl"><p class="sub-q">Bu POD’da nima yetishmaydi?</p><div class="opts"><button type="button" class="opt" data-k="sig" aria-pressed="false">Imzo yo‘q</button><button type="button" class="opt" data-k="date" aria-pressed="false">Sana yo‘q</button><button type="button" class="opt" data-k="pal" aria-pressed="false">Pallet soni yo‘q</button></div><div class="fb"></div></div>
       </div>
-      <div class="wlegend"><span><i style="background:var(--muted)"></i>Tare</span><span><i style="background:var(--caution)"></i>Yoqilg‘i</span><span><i style="background:var(--accent)"></i>Yuk</span><span><i style="background:var(--bad)"></i>Chegaradan ortiq</span></div>
-      <div class="verdict" id="verdict" aria-live="polite"></div>
-      <div class="axles" id="axles"></div>
-      <p class="approx">O‘qlarga taqsimlash taxminiy: yuk trailerda teng joylashgan va tandemlar o‘rtada deb olingan. Gross 80,000 dan kam bo‘lsa ham bitta tandem 34,000 dan oshib ketishi mumkin. Bunday holatda driver tandemni suradi yoki yuk qayta joylanadi.</p>
+      <div class="podq" data-bad="date,pal" data-why="Sana va paletlar soni ko‘rinmaydi. Bunday POD qabul qilinmaydi va to‘lov kechikadi.">
+        <div class="pod"><div class="pod-h"><span>PROOF OF DELIVERY</span><span class="mono">L-1006</span></div><div class="pod-r"><span>Receiver</span><b>Midtown Grocers</b></div><div class="pod-r"><span>Date</span><b><span class="pod-blank" role="img" aria-label="bo‘sh"></span></b></div><div class="pod-r"><span>Pallets</span><b><span class="pod-blank" role="img" aria-label="bo‘sh"></span></b></div><div class="pod-sig"><span>Receiver signature</span><svg viewBox="0 0 160 40" role="img" aria-label="Imzo"><path d="M6 28c10-24 18-24 14-4s8 8 16-10c5-10 8 8 15 5s10-18 18-8 12 10 20 0 16-6 24 2 10 4 22-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+        <div class="podctl"><p class="sub-q">Bu POD’da nima yetishmaydi?</p><div class="opts"><button type="button" class="opt" data-k="sig" aria-pressed="false">Imzo yo‘q</button><button type="button" class="opt" data-k="date" aria-pressed="false">Sana yo‘q</button><button type="button" class="opt" data-k="pal" aria-pressed="false">Pallet soni yo‘q</button></div><div class="fb"></div></div>
+      </div>
+      </div>
+      <div class="btn-row"><button type="button" class="btn" id="podCheck">Tekshirish</button><span class="result" id="podRes"></span></div>
     </div>
-    <div class="ask teach-only"><span class="lbl">Darsda</span><p>Reefer’ni tanlang va yukni 45,800 lbs ga qo‘ying. EXIT 1 dagi voqea ekranda takrorlanadi. Keyin talabalar yuk og‘irligini qayerda to‘xtatish kerakligini topsin.</p></div>
   </section>
 
-  <section class="sec" id="s-haul" data-sec="haul">
-    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-route"/></svg><div class="st-txt"><div class="exitno">EXIT 4</div><h2>Olamizmi yoki yo‘qmi?</h2></div><div class="time">20 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">Siz Truck 214 ning dispatcherisiz. Load board’da oltita e’lon turibdi. Har biri uchun qaror qiling, noto‘g‘ri bo‘lsa sababini tanlang.</p>
-    <div class="card">
-      <div class="truck-id">
-        <div class="kv"><span class="k">Truck</span><span class="v">214 · 2021 Cascadia</span></div>
-        <div class="kv"><span class="k">Trailer</span><span class="v">53' dry van (V)</span></div>
-        <div class="kv"><span class="k">Bo‘sh og‘irlik</span><span class="v">34,000 lbs, yoqilg‘i bilan</span></div>
-        <div class="kv"><span class="k">Joylashuv</span><span class="v">Las Vegas, NV · bo‘sh</span></div>
-        <div class="kv"><span class="k">Driver</span><span class="v">Marcus Reed · CDL-A</span></div>
-        <div class="kv"><span class="k">Endorsement</span><span class="v">yo‘q (hazmat emas)</span></div>
-      </div>
+  <section class="sec" id="s-eld" data-sec="haul">
+    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-route"/></svg><div class="st-txt"><div class="exitno">EXIT 4</div><h2>ELD holati</h2></div><div class="time">15 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
+    <div class="v2-blk"><h3 class="v2-h">ELD nima</h3><p><b>ELD</b> (Electronic Logging Device) truck'dagi elektron qurilma. U haydovchi qancha haydaganini va qancha dam olganini avtomatik yozib boradi. AQSh qonuni bo'yicha haydovchi cheksiz haydashi mumkin emas, ELD shu qoidani nazorat qiladi.</p><p>ELD'da haydovchi to'rt holatdan birida bo'ladi:</p><div class="v2-tbl"><table><thead><tr><th>Holat</th><th>O'zbekcha</th><th>Ma'nosi</th></tr></thead><tbody><tr><td data-l="Holat"><span class="dot" style="--c:var(--good)"></span>Driving</td><td data-l="O'zbekcha">Haydayapti</td><td data-l="Ma'nosi">Truck yurib ketyapti</td></tr><tr><td data-l="Holat"><span class="dot" style="--c:var(--caution)"></span>On duty</td><td data-l="O'zbekcha">Ishda, lekin haydamayapti</td><td data-l="Ma'nosi">Yuk ortilyapti, truck tekshirilyapti</td></tr><tr><td data-l="Holat"><span class="dot" style="--c:var(--muted)"></span>Off duty</td><td data-l="O'zbekcha">Dam olishda</td><td data-l="Ma'nosi">Ishlamayapti</td></tr><tr><td data-l="Holat"><span class="dot" style="--c:var(--sb)"></span>Sleeper berth</td><td data-l="O'zbekcha">Kabinada uxlayapti</td><td data-l="Ma'nosi">Truck ichidagi joyda dam olyapti</td></tr></tbody></table></div><p><b>Asosiy qoida (HOS, Hours of Service):</b> haydovchi kuniga ko'pi bilan 11 soat haydaydi va bu 14 soatlik ish oynasi ichida bo'lishi kerak. Batafsil 3-darsda o'tiladi.</p><p><b>ELD hisoboti:</b> broker ba'zan "Send me the ELD" deydi. Bu haydovchining joylashuvi va qolgan haydash vaqtini ko'rsatish degani. Updater ELD tizimidan skrinshot yoki havolani yuboradi.</p></div>
+    <div class="card eld-panel" role="img" aria-label="ELD ekrani: Driving holati, 11 soatlik haydash vaqtidan 3 soat 41 daqiqa qoldi">
+      <div class="eld-main"><div class="eld-top"><span class="eld-pill" style="--c:var(--good)"><i></i>DRIVING</span><span class="eld-drv">D. Ortiz</span></div><div class="eld-big">3:41</div><div class="eld-cap">11 soatlik haydash vaqtidan qoldi</div></div>
+      <div class="eld-side"><div class="eld-bar" aria-hidden="true"><i style="--w:7%;--c:var(--caution);--d:0s"></i><i style="--w:29%;--c:var(--good);--d:.15s"></i><i style="--w:4%;--c:var(--muted);--d:.3s"></i><i style="--w:24%;--c:var(--good);--d:.45s"></i></div><div class="eld-leg" aria-hidden="true"><span><span class="dot" style="--c:var(--good)"></span>Driving</span><span><span class="dot" style="--c:var(--caution)"></span>On duty</span><span><span class="dot" style="--c:var(--muted)"></span>Off duty</span><span><span class="dot" style="--c:var(--sb)"></span>Sleeper berth</span></div></div>
     </div>
-    <div class="loads" id="loads"></div>
-    <div class="btn-row"><span class="result" id="haulRes"></span><button type="button" class="btn ghost" id="haulReset">Qaytadan</button></div>
+    <div class="card ex" id="exEld">
+      <div class="ex-head"><h3>Mashq: ELD holatini o‘qing</h3><span class="tag">5 savol</span></div>
+      <div id="eldQ"></div>
+      <div class="btn-row"><button type="button" class="btn" id="eldCheck">Tekshirish</button><span class="result" id="eldRes"></span></div>
+    </div>
   </section>
 
   <section class="sec" id="s-talk" data-sec="talk">
-    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg><div class="st-txt"><div class="exitno">EXIT 5</div><h2>Narxdan oldin so‘raladigan savollar</h2></div><div class="time">15 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">E’londa hamma narsa yozilmaydi. Narxni kelishishdan oldin brokerdan aniqlang. Tinglang va o‘zingiz takrorlang.</p>
+    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg><div class="st-txt"><div class="exitno">EXIT 5</div><h2>Ishdagi inglizcha</h2></div><div class="time">15 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
+    <p class="prose">Updater har kuni shu iboralarni ishlatadi. Tinglang va o‘zingiz takrorlang.</p>
     <div class="phr" id="phrases"></div>
     <div class="card ex" id="exAsk">
-      <div class="ex-head"><h3>Mashq: qaysi savollar shart?</h3><span class="tag">bir nechtasini tanlang</span></div>
-      <p>Broker telefonda aytadi: <span class="mono">“Flatbed, Houston to Tulsa, steel pipe, picks tomorrow at 7.”</span> Narxdan oldin qaysi savollarni berasiz?</p>
+      <div class="ex-head"><h3>Mashq: update’da nima bo‘lishi kerak?</h3><span class="tag">bir nechtasini tanlang</span></div>
+      <p>Haydovchidan xabar keldi. Brokerga yuboriladigan update’ga nimalarni kiritasiz?</p>
       <div class="opts" id="askOpts"></div>
       <div class="btn-row"><button type="button" class="btn" id="askCheck">Tekshirish</button><span class="result" id="askRes"></span></div>
       <div class="fb" id="askFb"></div>
@@ -675,26 +661,26 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
   </section>
 
   <section class="sec" id="s-app" data-sec="app">
-    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-task"/></svg><div class="st-txt"><div class="exitno">EXIT 7</div><h2>Ilovada topshiriq</h2></div><div class="time">Uyda · 25 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
+    <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-task"/></svg><div class="st-txt"><div class="exitno">EXIT 7</div><h2>Ilovada topshiriq</h2></div><div class="time">Uyda · 15 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
     <div class="card task">
       <span class="lbl">GrossMasters’da bajaring</span>
       <ol>
-        <li><b>Fleet</b> sahifasini oching. Har bir truckning trailer turini va kimga biriktirilganini yozib oling.</li>
-        <li><b>Load Board</b>’da equipment ustunidagi kodlarni toping: V, R, F.</li>
-        <li>Bitta driveringiz uchun unga <b>mos keladigan 3 ta</b> yuk tanlang. Har biri uchun hisoblang: truck og‘irligi + yuk ≤ 80,000?</li>
-        <li><b>Mos kelmaydigan 1 ta</b> yuk toping va nega mos emasligini bir gapda yozing: equipment, og‘irlik yoki maxsus talab.</li>
-        <li>Mos yukdan biri bo‘yicha broker chatini oching va EXIT 5 dagi savollardan kamida ikkitasini bering.</li>
+        <li><b>Loads</b> sahifasida yo‘ldagi bitta yukni oching. Load ID, pickup va delivery vaqtini yozib oling.</li>
+        <li>Shu yuk bo‘yicha broker chatini oching va update yozing: load ID, hozirgi joy, ETA, muammo bor-yo‘qligi.</li>
+        <li><b>Documents</b> sahifasini oching: BOL va POD qachon paydo bo‘lishini toping.</li>
       </ol>
-      <p class="trap"><b>Eslatma:</b> trailer turi mos kelmasa ilova ham ogohlantiradi. Lekin yaxshi dispatcher buni broker bilan gaplashishdan oldin o‘zi biladi.</p>
       <div class="checks" id="appChecks">
-        <label><input type="checkbox" id="ac1"> Har bir truckning trailer turini bilaman</label>
-        <label><input type="checkbox" id="ac2"> 3 ta mos yuk tanladim va og‘irlikni hisobladim</label>
-        <label><input type="checkbox" id="ac3"> Brokerga narxdan oldin savollarimni berdim</label>
+        <label><input type="checkbox" id="ac1"> Yo‘ldagi yukning ma’lumotlarini topdim</label>
+        <label><input type="checkbox" id="ac2"> Brokerga update yozdim</label>
+        <label><input type="checkbox" id="ac3"> POD qayerda paydo bo‘lishini bilaman</label>
       </div>
     </div>
 
     <div class="ex-head"><h3>Lug‘at: kartochkani bosing</h3><span class="tag">14 atama</span></div>
     <div class="gl" id="gloss"></div>
+    <!-- v2:remember --><div class="callout lg-remember"><span class="lbl">Eslab qoling</span><p><a data-gl="check-call" href="/academy/glossary#term-check-call" target="_top">Check call</a> · <a data-gl="eta" href="/academy/glossary#term-eta" target="_top">ETA</a> · <a data-gl="eld" href="/academy/glossary#term-eld" target="_top">ELD</a> · <a data-gl="pod" href="/academy/glossary#term-pod" target="_top">POD</a> · <a data-gl="detention" href="/academy/glossary#term-detention" target="_top">Detention</a></p></div>
+<div class="lg-box" data-lesson="2"></div>
+<link rel="stylesheet" href="/course/shared/glossary.css"><script defer src="/course/shared/glossary-data.js"></script><script defer src="/course/shared/glossary.js"></script><!-- /v2:remember -->
   </section>
 
   <section class="finish" id="finish" aria-live="polite">
@@ -711,7 +697,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
   <footer class="foot">
     <p><b>Keyingi dars:</b> xavfsizlik va DOT qoidalari: HOS (haydash soatlari), ELD, tekshiruvlar va dispatcherning javobgarligi.</p>
-    <p>Og‘irlik va o‘lcham bo‘yicha federal qoidalar: <a href="https://ops.fhwa.dot.gov/freight/sw/overview/index.htm" target="_blank" rel="noopener">FHWA — Truck Size and Weight</a>. Shtatlar qo‘shimcha cheklov qo‘yishi mumkin. Darsdagi truck, driver va yuklar o‘quv misollari.</p>
+    <p>Darsdagi truck, driver va yuklar o‘quv misollari.</p>
   </footer>
 </main>
 
@@ -722,109 +708,54 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
   var store={get:function(k,d){try{var v=localStorage.getItem("ds-l2-"+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set:function(k,v){try{localStorage.setItem("ds-l2-"+k,JSON.stringify(v))}catch(e){}}};
   function $(s,r){return (r||document).querySelector(s)}
   function el(t,a,c){var e=document.createElement(t);if(a)for(var k in a){if(k==="text")e.textContent=a[k];else if(k==="html")e.innerHTML=a[k];else e.setAttribute(k,a[k])}(c||[]).forEach(function(x){e.appendChild(typeof x==="string"?document.createTextNode(x):x)});return e}
-  function fmt(n){return Math.round(n).toLocaleString("en-US")}
-  var SVGNS="http://www.w3.org/2000/svg";
-  function s(t,a){var e=document.createElementNS(SVGNS,t);for(var k in a)e.setAttribute(k,a[k]);return e}
-
   /* progress */
   var SECS=["story","types","weight","haul","talk","quiz","app"];
   var done=store.get("done",{});
-  function mark(x){if(done[x])return;done[x]=true;store.set("done",done);renderProg();toast("EXIT "+(SECS.indexOf(x)+1)+" o‘tildi")}
+  function mark(x){if(SECS.indexOf(x)<0||done[x])return;done[x]=true;store.set("done",done);renderProg();toast("EXIT "+(SECS.indexOf(x)+1)+" o‘tildi")}
   function renderProg(){var n=SECS.filter(function(x){return done[x]}).length;$("#progFill").style.width=(n/SECS.length*100)+"%";$("#progNum").textContent=n+"/"+SECS.length;SECS.forEach(function(x){var s=document.querySelector('[data-sec="'+x+'"]');if(s)s.classList.toggle("done",!!done[x]);var a=document.querySelector('.route a[data-go="'+x+'"]');if(a)a.classList.toggle("done",!!done[x])});renderFinish()}
   renderProg();
-  if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)mark("story")})},{threshold:.6});io.observe($("#s-story .callout"))}
+  if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)mark("story")})},{threshold:.6});io.observe($("#s-story .v2-end"))}
 
   /* mode */
   if("IntersectionObserver" in window){var curIO=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){document.querySelectorAll(".route a").forEach(function(a){a.classList.toggle("cur",a.dataset.go===e.target.dataset.sec)})}})},{rootMargin:"-35% 0px -55% 0px"});document.querySelectorAll(".sec").forEach(function(s){curIO.observe(s)})}
   var tt;function toast(m){var t=$("#toast");if(!t)return;t.textContent="✓ "+m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(function(){t.classList.remove("on")},2200)}
-  function renderFinish(){var f=$("#finish");if(!f)return;var n=SECS.filter(function(x){return done[x]}).length,all=n===SECS.length;f.classList.toggle("won",all);var m=$("#miles");m.innerHTML="";SECS.forEach(function(x,i){m.appendChild(el("i",{class:done[x]?"on":"",text:done[x]?"✓":String(i+1)}))});$("#finTitle").textContent=all?"Yo‘l tugadi: 2-dars bajarildi":"Yo‘l davom etyapti";var qs=store.get("qz",null);$("#finText").textContent=all?("Hamma 7 ta EXIT’dan o‘tdingiz."+(qs!==null?" Yakuniy test: "+qs+"/8.":"")+" Endi ilovadagi topshiriqni bajaring va mentorga savollaringizni bering. Keyingi dars: xavfsizlik va DOT qoidalari."):("Yana "+(SECS.length-n)+" ta EXIT qoldi. Har bir bo‘limdagi mashqni bajarsangiz belgi yonadi.")}
+  function renderFinish(){var f=$("#finish");if(!f)return;var n=SECS.filter(function(x){return done[x]}).length,all=n===SECS.length;f.classList.toggle("won",all);var m=$("#miles");m.innerHTML="";SECS.forEach(function(x,i){m.appendChild(el("i",{class:done[x]?"on":"",text:done[x]?"✓":String(i+1)}))});$("#finTitle").textContent=all?"Yo‘l tugadi: 2-dars bajarildi":"Yo‘l davom etyapti";var qs=store.get("qz",null);$("#finText").textContent=all?("Hamma 7 ta EXIT’dan o‘tdingiz."+(qs!==null?" Savollar natijasi: "+qs+"/8.":"")+" Endi ilovadagi topshiriqni bajaring va mentorga savollaringizni bering. Keyingi dars: xavfsizlik va DOT qoidalari."):("Yana "+(SECS.length-n)+" ta EXIT qoldi. Har bir bo‘limdagi mashqni bajarsangiz belgi yonadi.")}
   function setMode(m){document.body.classList.toggle("teach",m==="teach");$("#modeTeach").setAttribute("aria-pressed",m==="teach");$("#modeSelf").setAttribute("aria-pressed",m!=="teach");store.set("mode",m)}
   $("#modeTeach").onclick=function(){setMode("teach")};$("#modeSelf").onclick=function(){setMode("self")};
   setMode(store.get("mode","self"));
 
-  /* trailer types */
-  var TYPES={
-    V:{n:"Dry van",code:"V",d:"Yopiq quti shaklidagi trailer. Eng ko‘p tarqalgan tur: paletdagi qutilar, quruq oziq-ovqat, qog‘oz, maishiy tovar.",len:"53' (ba’zan 48')",pay:"~44,000–46,000 lbs",tare:33000,more:"Odatda 26 ta standart palet (48×40) bir qavatda sig‘adi.",trap:"Dry van faqat orqadan, dock orqali yuklanadi. Kran yoki yon tomondan forklift kerak bo‘lsa, bu flatbed yuki."},
-    R:{n:"Reefer",code:"R",d:"Sovutgich agregati bor yopiq trailer. Go‘sht, sut, meva-sabzavot, muzlatilgan mahsulot, dori-darmon.",len:"53' (ba’zan 48')",pay:"~42,000–44,000 lbs",tare:35000,more:"Muzlatilgan: −10…0°F. Sovutilgan: 33–38°F. Rejim: continuous (doimiy) yoki cycle (yonib-o‘chib).",trap:"Reefer yukini dry van’ga olib bo‘lmaydi. Aksincha mumkin: reefer agregatni o‘chirib quruq yukni ola oladi."},
-    F:{n:"Flatbed",code:"F",d:"Ochiq platforma. Po‘lat, yog‘och, quvur, qurilish materiallari, mashina-uskunalar. Yon tomondan yoki kran bilan yuklanadi.",len:"48' yoki 53'",pay:"~46,000–48,000 lbs",tare:29500,more:"Deck balandligi ~5', shuning uchun yuk ~8'6\" gacha baland bo‘lishi mumkin. Strap, zanjir va tarp kerak.",trap:"“Tarp kerakmi? Nechta strap?” deb so‘ramaslik. Driverda tarp bo‘lmasa, shipper yukni bermaydi."},
-    SD:{n:"Step deck",code:"SD",d:"Orqa qismi pastroq bo‘lgan platforma. Flatbed’ga baland kelgan uskunalar uchun.",len:"48' yoki 53'",pay:"~44,000–46,000 lbs",tare:30500,more:"Pastki deck ~3'6\", shuning uchun yuk ~10' gacha baland bo‘lishi mumkin.",trap:"Yuk o‘z g‘ildiragida chiqadimi? Unda “ramp kerakmi?” deb so‘rang."},
-    PO:{n:"Power only",code:"PO",d:"Faqat tractor keladi va shipper yoki brokerning tayyor trailerini tortadi.",len:"Trailer sizniki emas",pay:"trailerga bog‘liq",tare:18500,more:"Ko‘pincha katta shipperlarda: trailer yuklangan holda kutib turadi (preloaded).",trap:"Trailer qayerdan olinadi va qayerga qaytariladi? Bu aniq yozilmasa, bo‘sh trailer bilan qolib ketasiz."}
-  };
-  var TKEYS=["V","R","F","SD","PO"];
-  function drawRig(k){var g=$("#rig");while(g.firstChild)g.removeChild(g.firstChild);
-    g.appendChild(s("rect",{x:0,y:104,width:420,height:4,class:"ground"}));
-    var cabX=330;
-    if(k==="V"||k==="R"){g.appendChild(s("rect",{x:20,y:18,width:300,height:72,rx:3,class:"body"}));
-      if(k==="R"){g.appendChild(s("rect",{x:300,y:28,width:24,height:40,rx:2,class:"unit"}));var t=s("text",{x:150,y:60,"text-anchor":"middle",class:"lbl",fill:"#2B302D"});t.setAttribute("style","fill:#2B302D");t.textContent="−10°F · REEFER";g.appendChild(t)}
-      else{var t2=s("text",{x:170,y:60,"text-anchor":"middle",class:"lbl"});t2.setAttribute("style","fill:#2B302D");t2.textContent="53' DRY VAN";g.appendChild(t2)}}
-    else if(k==="F"){g.appendChild(s("rect",{x:20,y:78,width:310,height:10,class:"deck"}));for(var i=0;i<4;i++)g.appendChild(s("rect",{x:50+i*62,y:52,width:52,height:26,rx:3,class:"cargo"}));var t3=s("text",{x:170,y:44,"text-anchor":"middle",class:"lbl"});t3.textContent="steel · strap + tarp";g.appendChild(t3)}
-    else if(k==="SD"){g.appendChild(s("rect",{x:20,y:84,width:230,height:8,class:"deck"}));g.appendChild(s("rect",{x:250,y:74,width:80,height:10,class:"deck"}));g.appendChild(s("rect",{x:60,y:30,width:150,height:54,rx:3,class:"cargo"}));var t4=s("text",{x:135,y:22,"text-anchor":"middle",class:"lbl"});t4.textContent="~10' baland uskuna";g.appendChild(t4)}
-    else{g.appendChild(s("rect",{x:20,y:18,width:300,height:72,rx:3,class:"ghost"}));var t5=s("text",{x:170,y:60,"text-anchor":"middle",class:"lbl"});t5.textContent="shipper trailer’i";g.appendChild(t5)}
-    g.appendChild(s("path",{d:"M"+cabX+" 52h40l26 24v20H"+cabX+"z",class:"cab"}));g.appendChild(s("path",{d:"M"+(cabX+40)+" 56h-26v16h44z",class:"glass"}));
-    var wheels=k==="PO"?[54,74,346,392]:(k==="SD"||k==="F")?[54,74,346,392]:[54,74,346,392];
-    wheels.forEach(function(x){g.appendChild(s("circle",{cx:x,cy:98,r:10,class:"tire"}));g.appendChild(s("circle",{cx:x,cy:98,r:4,class:"hub"}))})}
-  function showType(k){var t=TYPES[k];document.querySelectorAll("#typeTabs .tab").forEach(function(b){b.setAttribute("aria-selected",b.dataset.k===k)});drawRig(k);$("#rig").setAttribute("aria-label",t.n+" ko‘rinishi");
-    var c=$("#typeCard");c.innerHTML="";c.appendChild(el("h3",{text:t.n+" · "+t.code}));c.appendChild(el("p",{text:t.d}));
-    var f=el("div",{class:"facts"});[["Uzunlik",t.len],["Taxminiy yuk",t.pay],["Load board kodi",t.code]].forEach(function(x){f.appendChild(el("div",{class:"fact"},[el("span",{class:"k",text:x[0]}),el("span",{class:"v",text:x[1]})]))});c.appendChild(f);
-    c.appendChild(el("p",{text:t.more}));c.appendChild(el("p",{class:"trap",html:"<b>Yangi dispatcher xatosi:</b> "}));c.lastChild.appendChild(document.createTextNode(t.trap));
-    seen[k]=true;if(Object.keys(seen).length>=TKEYS.length&&matchOk)mark("types")}
-  var seen={},matchOk=false;
-  TKEYS.forEach(function(k){var b=el("button",{type:"button",class:"tab",role:"tab","aria-selected":"false","data-k":k},[el("span",{text:TYPES[k].n}),el("span",{class:"code",text:k})]);b.onclick=function(){showType(k)};$("#typeTabs").appendChild(b)});
-  showType("V");
-
-  var MQ=[["Muzlatilgan tovuq go‘shti, −5°F","R","Harorat nazorati kerak: reefer."],["Po‘lat rulonlar (steel coils), 44,000 lbs","F","Og‘ir, kran bilan yuklanadi, zanjir bilan mahkamlanadi: flatbed."],["Qog‘oz salfetka, 24 palet","V","Oddiy quruq paletli yuk: dry van."],["Balandligi 9'8\" bo‘lgan sanoat uskunasi","SD","Flatbed’da 8'6\" dan oshadi. Step deck past deck bilan sig‘diradi."],["Yangi uzilgan olma, 34°F","R","Sovutilgan meva: reefer, odatda continuous rejim."],["Shipperda yuklangan holda kutayotgan trailer","PO","Trailer tayyor, faqat tractor kerak: power only."]];
-  var mAns={};
-  MQ.forEach(function(q,i){var box=el("div",{class:"q"});box.appendChild(el("p",{text:(i+1)+". "+q[0]}));var o=el("div",{class:"opts"});TKEYS.forEach(function(k){var b=el("button",{type:"button",class:"opt","aria-pressed":"false","data-k":k,text:TYPES[k].n});b.onclick=function(){mAns[i]=k;o.querySelectorAll(".opt").forEach(function(x){x.setAttribute("aria-pressed",x===b);x.classList.remove("right","wrong")});box.querySelector(".fb").className="fb"};o.appendChild(b)});box.appendChild(o);box.appendChild(el("div",{class:"fb"}));$("#matchQ").appendChild(box)});
-  $("#matchCheck").onclick=function(){var ok=0;document.querySelectorAll("#matchQ .q").forEach(function(box,i){var q=MQ[i];box.querySelectorAll(".opt").forEach(function(b){b.classList.remove("right","wrong");if(b.dataset.k===q[1]&&(mAns[i]===q[1]||document.body.classList.contains("teach")||mAns[i]!==undefined))b.classList.add("right");else if(mAns[i]===b.dataset.k)b.classList.add("wrong")});var r=mAns[i]===q[1];if(r)ok++;var fb=box.querySelector(".fb");if(mAns[i]!==undefined||document.body.classList.contains("teach")){fb.className="fb show "+(r?"ok":"no");fb.textContent=q[2]}});$("#matchRes").textContent=ok+"/"+MQ.length;if(ok>=5){matchOk=true;if(Object.keys(seen).length>=TKEYS.length)mark("types")}};
-
-  /* weight calculator */
-  var LIMIT=80000,SCALE=95000,LBS_PER_GAL=7,TANDEM=34000;
-  TKEYS.filter(function(k){return k!=="PO"}).forEach(function(k){var o=el("option",{value:k,text:TYPES[k].n+" · bo‘sh "+fmt(TYPES[k].tare)+" lbs"});$("#cType").appendChild(o)});
-  function calc(){var k=$("#cType").value,tare=TYPES[k].tare,gal=+$("#cFuel").value,fuel=gal*LBS_PER_GAL,cargo=+$("#cCargo").value,gross=tare+fuel+cargo;
-    $("#oFuel").textContent=gal+" gal · "+fmt(fuel)+" lbs";$("#oCargo").textContent=fmt(cargo)+" lbs";
-    function pct(v){return (v/SCALE*100)+"%"}
-    var under=Math.min(gross,LIMIT);
-    $("#segTare").style.left="0";$("#segTare").style.width=pct(Math.min(tare,under));
-    var fuelVis=Math.max(0,Math.min(tare+fuel,under)-tare);$("#segFuel").style.left=pct(tare);$("#segFuel").style.width=pct(fuelVis);
-    var cargoVis=Math.max(0,under-tare-fuel);$("#segCargo").style.left=pct(tare+fuel);$("#segCargo").style.width=pct(cargoVis);
-    var over=Math.max(0,gross-LIMIT);$("#segOver").style.left=pct(LIMIT);$("#segOver").style.width=pct(Math.min(over,SCALE-LIMIT));
-    $("#wline").style.left="calc("+pct(LIMIT)+" - 1px)";
-    var v=$("#verdict");var room=LIMIT-tare-fuel;
-    if(over>0){v.className="verdict no";v.textContent="Gross "+fmt(gross)+" lbs · "+fmt(over)+" lbs ortiqcha. Olib bo‘lmaydi."}
-    else{v.className="verdict ok";v.textContent="Gross "+fmt(gross)+" lbs · yana "+fmt(LIMIT-gross)+" lbs joy bor. Maksimal yuk: "+fmt(room)+" lbs."}
-    var steer=Math.min(12000,10500+cargo*0.02),rest=gross-steer,drive=rest*0.5,trl=rest*0.5;var ax=$("#axles");ax.innerHTML="";
-    [["Rul o‘qi (misol taxmini)",steer,12000],["Drive tandem",drive,TANDEM],["Trailer tandem",trl,TANDEM]].forEach(function(a){var bad=a[1]>a[2];var d=el("div",{class:"axle"});d.appendChild(el("b",{text:fmt(a[1]),style:bad?"color:var(--bad)":""}));d.appendChild(el("span",{text:a[0]+" · chegara "+fmt(a[2])}));ax.appendChild(d)});
-    moved++;if(moved>3)mark("weight")}
-  var moved=0;
-  ["cType","cFuel","cCargo"].forEach(function(id){$("#"+id).addEventListener("input",calc)});
-  $("#cType").value="R";calc();moved=0;
-
-  /* haul check */
-  var TRUCK_TARE=34000;
-  var LOADS=[
-    {lane:"Las Vegas, NV → Phoenix, AZ",eq:"V 53'",com:"General merchandise · 22 palet",w:38000,extra:"",ans:"yes",why:"Equipment mos. 34,000 + 38,000 = 72,000 lbs: chegaradan 8,000 kam. Olamiz."},
-    {lane:"Las Vegas, NV → Salt Lake City, UT",eq:"R 53'",com:"Frozen food · −10°F",w:40000,extra:"",ans:"eq",why:"Muzlatilgan yuk reefer talab qiladi. Dry van’da harorat nazorati yo‘q."},
-    {lane:"Henderson, NV → Los Angeles, CA",eq:"V 53'",com:"Canned goods · 26 palet",w:47500,extra:"",ans:"weight",why:"34,000 + 47,500 = 81,500 lbs. 1,500 lbs ortiqcha. Narx qanchalik yaxshi bo‘lmasin, olib bo‘lmaydi."},
-    {lane:"North Las Vegas, NV → Denver, CO",eq:"V 53'",com:"Paint · Hazmat class 3",w:31000,extra:"Placard kerak",ans:"hazmat",why:"Og‘irlik va trailer mos, lekin placard talab qiladigan hazmat yuk uchun driverda H endorsement, carrierda esa tegishli hazmat sug‘urtasi va ruxsatlari bo‘lishi kerak. Aniq talab materialga bog‘liq."},
-    {lane:"Las Vegas, NV → Dallas, TX",eq:"F 48'",com:"Steel beams · tarps",w:42000,extra:"",ans:"eq",why:"Po‘lat to‘sinlar flatbed’da tashiladi. Dry van’ga kran bilan yuklab bo‘lmaydi."},
-    {lane:"Las Vegas, NV → Reno, NV",eq:"V 48'",com:"Paper products · 20 palet",w:30000,extra:"",ans:"yes",why:"53' trailer 48' talab qilingan yukni odatda sig‘diradi, og‘irlik 64,000. Olamiz. Lekin brokerdan so‘rang: ba’zi manzillar faqat 48' trailer qabul qiladi."}
+  /* update exercise (checkpoint: types) */
+  var UPD=[
+    {m:"Driver: “Picked up at 8:30. Near Shreveport now. I should be in Atlanta tomorrow at 5 PM. No problems.”",a:["Truck is moving. Will be on time.","Load #L-1001. Driver picked up at 8:30 AM, currently near Shreveport, LA. ETA to Atlanta 5:00 PM tomorrow. No issues.","Driver is somewhere on the road. Should be fine."],c:1,why:"To‘g‘ri update: load raqami, nima bo‘lgani, joy, ETA va muammo bor-yo‘qligi. Qolganlarida aniq ma’lumot yo‘q."},
+    {m:"Driver: “Flat tire near Dallas. The service truck is coming, about 2 hours.”",a:["Load #L-1001. No issues. ETA unchanged.","Will update you when the tire is fixed.","Load #L-1001. Flat tire near Dallas, TX. Service is on the way, about 2 hours. ETA to Atlanta will be updated. I will update you again in 1 hour."],c:2,why:"Muammo bo‘lsa darhol xabar beriladi: nima bo‘ldi, qayerda, qancha kechikadi va keyingi update qachon."},
+    {m:"Driver: “Checked in at the receiver at 8:05. Waiting for a dock.”",a:["Load #L-1001. Driver checked in at the receiver at 8:05 AM and is waiting for a dock. I will update you when unloading starts.","Load #L-1001. Delivered.","Load #L-1001. Driver is unloading."],c:0,why:"Faqat tasdiqlangan narsa yoziladi: check in bo‘ldi, dock kutilmoqda. Unloading yoki delivered hali tasdiqlanmagan."}
   ];
-  var REASONS=[["eq","Equipment mos emas"],["weight","80,000 lbs dan oshadi"],["hazmat","Hazmat: ruxsat yo‘q"]];
-  var hRes={};
-  function renderLoads(){var box=$("#loads");box.innerHTML="";LOADS.forEach(function(L,i){var c=el("div",{class:"lcard"});c.appendChild(el("div",{class:"lane",text:(i+1)+". "+L.lane}));var r=el("div",{class:"lrow"});[L.eq,L.com,fmt(L.w)+" lbs"].concat(L.extra?[L.extra]:[]).forEach(function(x){r.appendChild(el("span",{class:"chip",text:x}))});c.appendChild(r);
-      var o=el("div",{class:"opts"});var sub=el("div",{class:"opts"});sub.hidden=true;var fb=el("div",{class:"fb"});
-      function finish(pick){if(c.dataset.done)return;c.dataset.done="1";var right=pick===L.ans;hRes[i]=right;c.classList.add(right?"done-ok":"done-no");fb.className="fb show "+(right?"ok":"no");fb.textContent=(right?"To‘g‘ri. ":"Aslida: ")+L.why;score()}
-      var y=el("button",{type:"button",class:"opt",text:"Ha, olamiz"});y.onclick=function(){if(c.dataset.done)return;y.classList.add(L.ans==="yes"?"right":"wrong");finish("yes")};
-      var n=el("button",{type:"button",class:"opt",text:"Yo‘q"});n.onclick=function(){if(c.dataset.done)return;n.setAttribute("aria-pressed","true");sub.hidden=false};
-      o.appendChild(y);o.appendChild(n);c.appendChild(o);
-      sub.appendChild(el("span",{class:"sub-q",text:"Sabab:"}));REASONS.forEach(function(R){var b=el("button",{type:"button",class:"opt",text:R[1]});b.onclick=function(){if(c.dataset.done)return;b.classList.add(R[0]===L.ans?"right":"wrong");finish(R[0])};sub.appendChild(b)});
-      c.appendChild(sub);c.appendChild(fb);box.appendChild(c)})}
-  function score(){var n=Object.keys(hRes).length,ok=Object.keys(hRes).filter(function(k){return hRes[k]}).length;$("#haulRes").textContent=ok+"/"+n+(n===LOADS.length?(ok>=5?" — dispatcher darajasida":" — EXIT 2–3 ni qayta ko‘ring"):"");if(n===LOADS.length&&ok>=4)mark("haul")}
-  $("#haulReset").onclick=function(){hRes={};$("#haulRes").textContent="";renderLoads()};
-  renderLoads();
+  var uAns={};
+  UPD.forEach(function(q,i){var box=el("div",{class:"q"});box.appendChild(el("p",{text:(i+1)+". "+q.m,style:"font-weight:600"}));var o=el("div",{class:"opts"});q.a.forEach(function(a,j){var b=el("button",{type:"button",class:"opt","aria-pressed":"false",text:a});b.onclick=function(){uAns[i]=j;o.querySelectorAll(".opt").forEach(function(x){x.setAttribute("aria-pressed",x===b);x.classList.remove("right","wrong")});box.querySelector(".fb").className="fb"};o.appendChild(b)});box.appendChild(o);box.appendChild(el("div",{class:"fb"}));$("#updQ").appendChild(box)});
+  $("#updCheck").onclick=function(){var ok=0;document.querySelectorAll("#updQ .q").forEach(function(box,i){var q=UPD[i];if(uAns[i]===undefined)return;box.querySelectorAll(".opt").forEach(function(b,j){b.classList.remove("right","wrong");if(j===q.c)b.classList.add("right");else if(uAns[i]===j)b.classList.add("wrong")});var r=uAns[i]===q.c;if(r)ok++;var fb=box.querySelector(".fb");fb.className="fb show "+(r?"ok":"no");fb.textContent=q.why});$("#updRes").textContent=ok+"/"+UPD.length;if(ok>=2)mark("types")};
+
+  /* POD check (checkpoint: weight) */
+  var podDocs=document.querySelectorAll("#pods .podq");
+  podDocs.forEach(function(d){d.querySelectorAll(".opt").forEach(function(b){b.onclick=function(){b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")!=="true");b.classList.remove("right","wrong","miss");d.querySelector(".fb").className="fb"}})});
+  $("#podCheck").onclick=function(){var okAll=0;podDocs.forEach(function(d){var bad=d.dataset.bad?d.dataset.bad.split(","):[];var good=true;d.querySelectorAll(".opt").forEach(function(b){var on=b.getAttribute("aria-pressed")==="true",want=bad.indexOf(b.dataset.k)>-1;b.classList.remove("right","wrong","miss");if(on&&want)b.classList.add("right");else if(on){b.classList.add("wrong");good=false}else if(want){b.classList.add("miss");good=false}});if(good)okAll++;var fb=d.querySelector(".fb");fb.className="fb show "+(good?"ok":"no");fb.textContent=(good?"To‘g‘ri. ":"Aslida: ")+d.dataset.why});$("#podRes").textContent=okAll+"/"+podDocs.length;if(okAll===podDocs.length)mark("weight")};
+
+  /* ELD status (checkpoint: haul) */
+  var ELDS=[["Driving","--good"],["On duty","--caution"],["Off duty","--muted"],["Sleeper berth","--sb"]];
+  var ELDQ=[
+    {q:"Haydovchi shipper omborida. Yuk ortilyapti, truck turibdi.",c:1,why:"On duty: ishlayapti, lekin haydamayapti (yuk ortilyapti, truck tekshirilyapti)."},
+    {q:"Truck I-20 da yurib ketyapti, haydovchi rulda.",c:0,why:"Driving: truck yurib ketyapti."},
+    {q:"Haydovchi uyda, bugun ishlamaydi.",c:2,why:"Off duty: dam olishda, ishlamayapti."},
+    {q:"Haydovchi kabinadagi yotoqda 8 soat dam oldi.",c:3,why:"Sleeper berth: truck ichidagi joyda dam olyapti."},
+    {q:"ELD ekranida Driving va 3:41 ko‘rinyapti. Delivery yana 5 soatlik yo‘lda. Brokerga nima deysiz?",a:["Bugun yetib boradi","Bugun to‘liq yetib bormaydi: haydash vaqti 3:41 qoldi","ELD bunga ta’sir qilmaydi"],c:1,why:"Haydovchi kuniga ko‘pi bilan 11 soat haydaydi. 3:41 qolgan bo‘lsa, 5 soatlik yo‘lga yetmaydi: brokerga oldindan xabar beriladi."}
+  ];
+  var eAns={};
+  ELDQ.forEach(function(q,i){var box=el("div",{class:"q"});box.appendChild(el("p",{text:(i+1)+". "+q.q,style:"font-weight:600"}));var o=el("div",{class:"opts"});
+    (q.a?q.a.map(function(t){return [t,null]}):ELDS).forEach(function(a,j){var kids=a[1]?[el("span",{class:"dot",style:"--c:var("+a[1]+")"}),a[0]]:[a[0]];var b=el("button",{type:"button",class:"opt","aria-pressed":"false"},kids);b.onclick=function(){eAns[i]=j;o.querySelectorAll(".opt").forEach(function(x){x.setAttribute("aria-pressed",x===b);x.classList.remove("right","wrong")});box.querySelector(".fb").className="fb"};o.appendChild(b)});
+    box.appendChild(o);box.appendChild(el("div",{class:"fb"}));$("#eldQ").appendChild(box)});
+  $("#eldCheck").onclick=function(){var ok=0;document.querySelectorAll("#eldQ .q").forEach(function(box,i){var q=ELDQ[i];if(eAns[i]===undefined)return;box.querySelectorAll(".opt").forEach(function(b,j){b.classList.remove("right","wrong");if(j===q.c)b.classList.add("right");else if(eAns[i]===j)b.classList.add("wrong")});var r=eAns[i]===q.c;if(r)ok++;var fb=box.querySelector(".fb");fb.className="fb show "+(r?"ok":"no");fb.textContent=q.why});$("#eldRes").textContent=ok+"/"+ELDQ.length;if(ok>=4)mark("haul")};
 
   /* phrases */
-  var PH=[["What's the commodity, and what's the total weight?","Yuk nima va jami og‘irligi qancha?"],["Is it palletized or floor loaded? How many pallets?","Paletdami yoki polga terilganmi? Nechta palet?"],["Does it need to be temperature-controlled? What's the set temp, continuous or cycle?","Harorat kerakmi? Qancha, continuous yoki cycle?"],["Is any of it hazmat?","Yukda xavfli material bormi?"],["Does it need tarps? How many straps or chains?","Tarp kerakmi? Nechta strap yoki zanjir?"],["What are the dimensions? Is anything over-height or over-width?","O‘lchamlari? Balandligi yoki eni oshmaydimi?"],["My truck is a 53-foot dry van, and I can haul up to 44,000 pounds.","O‘z truckingiz chegarasini aytish"]];
+  var PH=[["Driver, what's your location?","Haydovchi, qayerdasiz?"],["ETA is 3 PM.","ETA — soat 15:00."],["Driver checked in at 8:05.","Haydovchi 8:05 da omborga kirdi."],["Load #L-1001. Driver picked up at 8:30 AM, currently near Shreveport, LA. No issues.","L-1001 yuki. Haydovchi yukni 8:30 da oldi, hozir Shreveport yaqinida. Muammo yo‘q."],["Please send me the ELD.","ELD’ni yuboring."],["Please send me the signed POD.","Imzolangan POD’ni yuboring."],["Detention starts after 2 hours.","Detention 2 soatdan keyin boshlanadi."]];
   var canSpeak="speechSynthesis" in window;
   PH.forEach(function(p){var row=el("div",{class:"phrase"});row.appendChild(el("div",{class:"en",text:p[0]}));var acts=el("div",{class:"acts"});
     if(canSpeak){var sp=el("button",{type:"button",class:"icon-btn",text:"Tinglash"});sp.onclick=function(){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(p[0]);u.lang="en-US";u.rate=.92;speechSynthesis.speak(u)}catch(e){}};acts.appendChild(sp)}
@@ -832,21 +763,21 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
     row.appendChild(acts);row.appendChild(el("div",{class:"uz",text:p[1]}));$("#phrases").appendChild(row)});
   function selectText(n){try{var r=document.createRange();r.selectNodeContents(n);var sl=getSelection();sl.removeAllRanges();sl.addRange(r)}catch(e){}}
 
-  var ASK=[["What's the total weight?",true],["Does it need tarps? How many straps?",true],["What are the dimensions? Any over-width?",true],["What's the set temperature?",false],["Is it palletized?",false],["Does the receiver need a crane or forklift to unload?",true]];
+  var ASK=[["Load raqami (masalan, #L-1001)",true],["Haydovchining hozirgi joylashuvi",true],["ETA: qachon yetib borishi",true],["Muammo bor-yo‘qligi",true],["Haydovchining shaxsiy telefon raqami",false],["Narx haqida shaxsiy fikringiz",false]];
   var askSel={};
   ASK.forEach(function(a,i){var b=el("button",{type:"button",class:"opt","aria-pressed":"false",text:a[0]});b.onclick=function(){askSel[i]=!askSel[i];b.setAttribute("aria-pressed",!!askSel[i]);b.classList.remove("right","wrong")};$("#askOpts").appendChild(b)});
-  $("#askCheck").onclick=function(){var ok=0;$("#askOpts").querySelectorAll(".opt").forEach(function(b,i){var want=ASK[i][1],got=!!askSel[i];b.classList.remove("right","wrong");if(want)b.classList.add(got?"right":"wrong");else if(got)b.classList.add("wrong");if(want===got)ok++});$("#askRes").textContent=ok+"/"+ASK.length;var fb=$("#askFb");fb.className="fb show "+(ok===ASK.length?"ok":"no");fb.textContent="Flatbed quvur uchun: og‘irlik, tarp va strap, o‘lcham va tushirish usuli muhim. Harorat flatbed’ga taalluqli emas. Quvur odatda paletda bo‘lmaydi, bu savol vaqtni oladi.";if(ok>=5)mark("talk")};
+  $("#askCheck").onclick=function(){var ok=0;$("#askOpts").querySelectorAll(".opt").forEach(function(b,i){var want=ASK[i][1],got=!!askSel[i];b.classList.remove("right","wrong");if(want)b.classList.add(got?"right":"wrong");else if(got)b.classList.add("wrong");if(want===got)ok++});$("#askRes").textContent=ok+"/"+ASK.length;var fb=$("#askFb");fb.className="fb show "+(ok===ASK.length?"ok":"no");fb.textContent="Update’da load raqami, joylashuv, ETA va muammo bor-yo‘qligi bo‘ladi. Haydovchining shaxsiy raqami va narx haqidagi fikr update’ga kirmaydi.";if(ok>=5)mark("talk")};
 
   /* quiz */
   var QZ=[
-    ["Interstate yo‘llarda federal gross chegara?",["40,000 lbs","80,000 lbs","100,000 lbs"],1,"80,000 lbs: truck, trailer, yoqilg‘i va yuk birga."],
-    ["Truck bo‘sh 34,500 lbs. Eng ko‘pi bilan qancha yuk olish mumkin?",["45,500 lbs","34,500 lbs","80,000 lbs"],0,"80,000 − 34,500 = 45,500 lbs. Amalda ozroq zaxira qoldiring."],
-    ["Load board’da “R” nimani bildiradi?",["Rate","Reefer","Ramp"],1,"R = reefer, V = van, F = flatbed."],
-    ["Muzlatilgan yukni dry van’da olib borsa bo‘ladimi?",["Ha, qisqa masofada","Yo‘q"],1,"Harorat nazorati bo‘lmasa, yuk buziladi va claim bo‘ladi."],
-    ["Reefer agregatni o‘chirib quruq yuk olsa bo‘ladimi?",["Ha, odatda bo‘ladi","Yo‘q, hech qachon"],0,"Reefer yopiq trailer: quruq yukni ham oladi."],
-    ["Flatbed yukidan oldin qaysi savol eng muhim?",["Set temperature?","Tarps and straps?","Is it palletized?"],1,"Mahkamlash va himoya: tarp, strap, zanjir."],
-    ["200 gallon dizel taxminan qancha og‘irlik?",["200 lbs","1,400 lbs","5,000 lbs"],1,"Dizel ~7 lbs/gallon: 200 × 7 ≈ 1,400 lbs."],
-    ["Hazmat yuk uchun driverga nima kerak?",["Hech narsa, CDL yetadi","CDL’da H (hazmat) endorsement","Faqat reefer trailer"],1,"Placard talab qiladigan hazmat yuk uchun H endorsement, placard va carrierning tegishli sug‘urtasi kerak. Aniq talab materialga bog‘liq."]
+    ["Yuk yo‘lda ekan, updater nima qiladi?",["Yukni kuzatadi va brokerga xabar beradi","Yangi yuk topadi va narx kelishadi","Truck’ni ta’mirlaydi"],0,"Broker “Yuk qayerda va vaqtida yetadimi?” degan savolga javob kutadi. Updater shunga javob beradi."],
+    ["Check call nima?",["Brokerdan narx so‘rash","Haydovchidan joylashuvini so‘rash","Yukni tushirish"],1,"Yo‘lda har 2–4 soatda haydovchidan joylashuvini olish check call deyiladi."],
+    ["ELD nima?",["Yuk hujjati","Yoqilg‘i kartasi","Truck’dagi elektron qurilma: haydash va dam olishni yozadi"],2,"ELD haydovchi qancha haydaganini va qancha dam olganini avtomatik yozib boradi."],
+    ["Haydovchi kuniga ko‘pi bilan necha soat haydaydi?",["8 soat","11 soat","14 soat"],1,"Ko‘pi bilan 11 soat, va bu 14 soatlik ish oynasi ichida bo‘lishi kerak."],
+    ["Yuk ortilyapti, truck tekshirilyapti. ELD’da qaysi holat?",["Driving","On duty","Off duty"],1,"On duty: ishda, lekin haydamayapti."],
+    ["POD nima?",["Narx tasdiqnomasi","Pickup’da beriladigan yuk xati","Qabul qiluvchi imzolagan BOL"],2,"POD — yetkazilganlik tasdig‘i. Usiz broker pul to‘lamaydi."],
+    ["Qaysi POD qabul qilinmaydi?",["Imzo, sana va paletlar soni aniq ko‘rinadi","Rasm xira, imzo o‘qilmaydi","Hamma maydon to‘ldirilgan"],1,"Xira yoki kesilgan rasm qabul qilinmaydi va to‘lov kechikadi."],
+    ["Omborda 2 soatdan ortiq kutilsa, to‘lanadigan haq nima deyiladi?",["Detention","Lumper","Layover"],0,"Detention — kutish puli. Layover — bir kun kutish uchun haq."]
   ];
   var qa={};
   QZ.forEach(function(q,i){var box=el("div",{class:"q"});box.appendChild(el("p",{text:(i+1)+". "+q[0],style:"font-weight:600"}));var o=el("div",{class:"opts"});q[1].forEach(function(a,j){var b=el("button",{type:"button",class:"opt","aria-pressed":"false",text:a});b.onclick=function(){qa[i]=j;o.querySelectorAll(".opt").forEach(function(x){x.setAttribute("aria-pressed",x===b);x.classList.remove("right","wrong")});box.querySelector(".fb").className="fb"};o.appendChild(b)});box.appendChild(o);box.appendChild(el("div",{class:"fb"}));$("#quiz").appendChild(box)});
@@ -854,9 +785,9 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
   /* app + glossary */
   ["ac1","ac2","ac3"].forEach(function(id){var c=$("#"+id);c.checked=!!store.get(id,false);c.onchange=function(){store.set(id,c.checked);if($("#ac1").checked&&$("#ac2").checked&&$("#ac3").checked)mark("app")}});
-  var GL=[["Dry van","yopiq trailer","Eng keng tarqalgan tur: quruq, paletli yuk. Kodi V."],["Reefer","sovutgichli trailer","Harorat nazorati bor trailer. Kodi R."],["Flatbed","ochiq platforma","Po‘lat, yog‘och, uskunalar. Strap, zanjir, tarp. Kodi F."],["Step deck","pog‘onali platforma","Past orqa deck: baland yuk uchun. Kodi SD."],["Power only","faqat tractor","Shipper yoki brokerning trailerini tortish. Kodi PO."],["Gross weight","umumiy og‘irlik","Truck + trailer + yoqilg‘i + yuk. Chegara 80,000 lbs."],["Tare weight","bo‘sh og‘irlik","Yuksiz truck va trailer og‘irligi."],["Payload","yuk sig‘imi","Olib ketish mumkin bo‘lgan yuk og‘irligi."],["Tandem","juft o‘q","Ikki o‘q birga; chegara 34,000 lbs."],["CAT scale","tarozi","Truck stoplardagi tarozi: o‘qlar bo‘yicha og‘irlikni ko‘rsatadi."],["Hazmat","xavfli yuk","Placard, H endorsement va maxsus sug‘urta talab qiladi."],["Tarp","brezent","Flatbed yukini yomg‘ir va changdan himoya qiladi."],["Continuous / cycle","reefer rejimi","Agregat doimiy ishlaydi yoki yonib-o‘chib turadi."],["Oversize","gabaritdan katta","Eni 8'6\" yoki ruxsat etilgan balandlikdan oshgan yuk; permit kerak."]];
+  var GL=[["Check call","joylashuvni so‘rash","Yo‘lda har 2–4 soatda haydovchidan joylashuvini olish."],["ETA","taxminiy yetib borish vaqti","“ETA is 3 PM.” — soat 15:00 da yetadi."],["Check in / Check out","omborga kirish / chiqish","Haydovchi omborga kirganini va chiqqanini brokerga yozasiz."],["Appointment","belgilangan vaqt","Ombor yukni shu soatda qabul qiladi."],["Detention","kutish puli","Omborda 2 soatdan ortiq kutilsa to‘lanadi."],["Layover","bir kun kutish","Yuk ertaga olinadigan bo‘lsa, kun uchun haq."],["Lumper","yuk tushiruvchi","Omborda yukni tushiradigan ishchilar, ularga to‘lov."],["Tracking","kuzatish","Broker yukni ilova orqali kuzatadi."],["ELD","elektron jurnal","Haydash va dam olishni avtomatik yozib boradigan qurilma."],["Driving","haydayapti","Truck yurib ketyapti."],["On duty","ishda, haydamayapti","Yuk ortilyapti, truck tekshirilyapti."],["Off duty","dam olishda","Ishlamayapti."],["Sleeper berth","kabinada uxlayapti","Truck ichidagi joyda dam olyapti."],["POD","yetkazilganlik tasdig‘i","Qabul qiluvchi imzolagan BOL. Usiz broker pul to‘lamaydi."]];
   GL.forEach(function(g){var b=el("button",{type:"button",class:"flip","aria-expanded":"false"});b.innerHTML='<div class="in"><div class="f"><b></b><span></span></div><div class="b"></div></div>';b.querySelector(".f b").textContent=g[0];b.querySelector(".f span").textContent=g[1];b.querySelector(".b").textContent=g[2];b.onclick=function(){b.setAttribute("aria-expanded",b.classList.toggle("on")?"true":"false")};$("#gloss").appendChild(b)});
-  var MQS=["Yukni olishdan oldin qaysi uchta raqamni tekshiraman va nega?", "Truck og‘irligi ma’lum bo‘lmasa, brokerga qanday savol beraman?", "Reefer yoki dry van tanlashda eng ko‘p qanday xato bo‘ladi?"];
+  var MQS=["Brokerga update yuborishdan oldin qaysi to‘rt narsani tekshiraman?", "ELD’da qaysi holat haydash vaqtiga kiradi va nega?", "POD’da nimani ko‘rmasam, uni qabul qilmayman?"];
   function copyText(btn,t){var ok=function(){btn.textContent="Olindi";setTimeout(function(){btn.textContent="Nusxa"},1200)};try{navigator.clipboard.writeText(t).then(ok,function(){})}catch(e){}}
   MQS.forEach(function(q){var r=el("div",{class:"mq"});r.appendChild(el("span",{text:q}));var bt=el("button",{type:"button",class:"icon-btn",text:"Nusxa"});bt.onclick=function(){copyText(bt,q)};r.appendChild(bt);$("#mqs").appendChild(r)});
 })();

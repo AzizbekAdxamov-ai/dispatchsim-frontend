@@ -35,8 +35,9 @@ function defaultStorage() {
 }
 
 const OWNER_KEY = 'ds-academy-owner'
-// "ds-l" + 1..12 + "-": the trailing dash keeps ds-l1- from matching ds-l10-.
-const LESSON_KEY = /^ds-l(?:[1-9]|1[0-2])-/
+// "ds-l" + 0..12 + "-": the trailing dash keeps ds-l1- from matching ds-l10-.
+// Lesson 0 (intro) lives only in this browser; the server knows lessons 1..12.
+const LESSON_KEY = /^ds-l(?:[0-9]|1[0-2])-/
 
 // Lesson progress lives in shared localStorage keys, so on a shared computer
 // the next student would inherit (and upload) the previous one's progress.

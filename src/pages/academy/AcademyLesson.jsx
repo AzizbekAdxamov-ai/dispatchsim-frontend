@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { Link, Navigate, useParams } from 'react-router-dom'
+import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowLeft, ChatCircleDots, ChalkboardTeacher, ListChecks, Moon, Notebook, Sun, X } from '@phosphor-icons/react'
 import { useTheme } from '../../theme/ThemeProvider'
@@ -8,6 +8,7 @@ import { canOpenPath } from '../../components/routeAccess'
 import { askAdvisor, getAcademyMe, saveProgress } from '../../api/academy'
 import { ACADEMY_COPY, canTeachClass } from '../../data/academyAccess'
 import { lessonByNo, lessonFile } from '../../data/academyLessons'
+import { GLOSSARY } from '../../data/glossary.js'
 import {
   ensureStorageOwner, hasAnything, hydrateFromServer, readLessonState, stateKey, toProgressBody, writeMode,
 } from '../../data/academyStorage'
@@ -17,7 +18,7 @@ const SYNC_MS = 3000
 
 export default function AcademyLesson() {
   const params = useParams()
-  const no = /^\d+$/.test(params.no ?? '') ? Number(params.no) : 0
+  const no = /^\d+$/.test(params.no ?? '') ? Number(params.no) : null
   const lesson = lessonByNo(no)
   if (!lesson) return <Navigate to="/academy" replace />
   // key: switching lessons starts a clean instance (state, timers, frame).
@@ -33,6 +34,7 @@ function LessonView({ lesson }) {
   const userId = user?.id
   const lastKey = useRef(null)
   const forbidden = useRef(false) // set on 403: stop retrying the upload
+  const tracked = lesson.tracked // lesson 0 (intro) is never sent to the server
 
   // Server first, frame second: the lesson file reads localStorage when it
   // loads, so what the server knows must already be there.
@@ -64,7 +66,7 @@ function LessonView({ lesson }) {
   }, [no, userId])
 
   const sync = useCallback(() => {
-    if (forbidden.current) return
+    if (forbidden.current || !tracked) return
     const state = readLessonState(no)
     const k = stateKey(state)
     if (k === lastKey.current || !hasAnything(state)) return
@@ -76,7 +78,7 @@ function LessonView({ lesson }) {
       }
       lastKey.current = null // try again on the next tick
     })
-  }, [no])
+  }, [no, tracked])
 
   useEffect(() => {
     if (!ready) return undefined
@@ -145,6 +147,21 @@ function LessonView({ lesson }) {
     }
   }, [panel])
 
+  // A glossary term clicked inside the lesson page: open it in the app's glossary.
+  const navigate = useNavigate()
+  useEffect(() => {
+    const onGlossary = (e) => {
+      if (e.origin !== window.location.origin || e.source !== frameRef.current?.contentWindow) return
+      if (e.data?.type !== 'ds-glossary') return
+      const slug = e.data.slug
+      if (typeof slug !== 'string' || !/^[a-z0-9-]+$/.test(slug)) return
+      if (!GLOSSARY.some((t) => t.slug === slug)) return
+      navigate(`/academy/glossary#term-${slug}`)
+    }
+    window.addEventListener('message', onGlossary)
+    return () => window.removeEventListener('message', onGlossary)
+  }, [navigate])
+
   function closePanel() {
     const current = panel
     setPanel(null)
@@ -155,9 +172,10 @@ function LessonView({ lesson }) {
     setPanel((current) => (current === id ? null : id))
   }
 
+  // The advisor answers per lesson on the server, which only knows lessons 1..12.
   const PANELS = [
     { id: 'task', label: 'Topshiriq', title: 'Amaliy topshiriq', Icon: ListChecks },
-    { id: 'advisor', label: 'Maslahatchi', title: 'Maslahatchi', Icon: ChatCircleDots },
+    ...(tracked ? [{ id: 'advisor', label: 'Maslahatchi', title: 'Maslahatchi', Icon: ChatCircleDots }] : []),
     { id: 'notes', label: 'Izohlar', title: 'Mentor izohlari', Icon: Notebook, badge: notes.length },
   ]
   const active = PANELS.find((p) => p.id === shown)
@@ -246,9 +264,11 @@ function LessonView({ lesson }) {
                   <Link className="ac-btn" to={lesson.simulatorPath}>{lesson.simulatorLabel}</Link>
                 )}
               </div>
-              <div id="ac-drawer-advisor" hidden={shown !== 'advisor'}>
-                <Advisor lessonNo={no} state={advisor} setState={setAdvisor} />
-              </div>
+              {tracked && (
+                <div id="ac-drawer-advisor" hidden={shown !== 'advisor'}>
+                  <Advisor lessonNo={no} state={advisor} setState={setAdvisor} />
+                </div>
+              )}
               <div id="ac-drawer-notes" hidden={shown !== 'notes'}>
                 {notes.length === 0 && <div className="ac-muted">Hozircha izoh yo‘q.</div>}
                 {notes.map((n) => (

@@ -692,7 +692,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
         <span class="chip">1–5-darslar o‘tilgan</span>
       </div>
       <h1 id="h1">Load board va bozor</h1>
-      <p class="lead">Load board — dispatcher’ning har kungi ish joyi. Bugun e’lonni to‘g‘ri o‘qishni, filtrlarni o‘z truck’ingizga moslashni, narxni bozor bilan solishtirishni va yaxshi ko‘ringan, lekin xavfli yukni ushlashni o‘rganasiz.</p>
+      <p class="lead">Load board (yuk e’lonlari doskasi) — dispatcher’ning har kungi ish joyi, xuddi ish e’lonlari saytiga o‘xshaydi. Bugun e’lonni to‘g‘ri o‘qishni va filtrlarni o‘z truck’ingizga moslashni o‘rganasiz. Narxni bozor bilan solishtirishni va yaxshi ko‘ringan, lekin xavfli yukni ushlashni ham o‘rganasiz.</p><!-- v2:learn --><div class="callout lg-learn"><span class="lbl">Bugun nimani bilib olasiz</span><ul><li>Load board e’lonini bo‘lak-bo‘lak o‘qishni bilib olasiz</li><li>E’londagi narxni bozor narxi va deadhead bilan solishtirasiz</li><li>Brokerni tekshirishni va firibgarlik belgilarini tanishni o‘rganasiz</li></ul></div><!-- /v2:learn -->
     </div>
     <svg class="scene" id="hs" viewBox="0 0 880 200" aria-hidden="true" data-signs='[["E’LON","3m"],["$ / MIL","2.7"],["BROKER","MC ✓"]]'>
       <g data-hs-fallback><rect y="148" width="880" height="52" fill="#0B1020"/><rect y="148" width="880" height="3" fill="rgba(255,255,255,.18)"/><path d="M0 178H880" stroke="#B7FF3C" stroke-width="3" stroke-dasharray="30 26" fill="none"/><circle cx="778" cy="48" r="20" fill="#F6E7A6" opacity=".92"/></g>
@@ -705,10 +705,10 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
     <div class="card story2">
       <ol class="tl">
         <li><time>08:40</time><div class="c"><p>Dispatcher Mia load board’da Chicago → Miami yukini ko‘radi (≈ 1 380 mil): <b>$3 900</b>, ya’ni ≈ $2.83 / mil. Bu yo‘nalishda odatdagi narx $2.20 atrofida. “Zo‘r narx!” deb darhol chaqiradi.</p></div></li>
-        <li class="bad"><time>08:44</time><div class="c"><p>Broker: “Ha, hali ochiq. Yuk soat 10 da yopiladi. Band qilish uchun $300 ‘dispatch deposit’ yuboring.”</p></div></li>
-        <li><time>08:50</time><div class="c"><p>Mia haydovchi Ben’ga “tayyor tur” deydi. Shu orada Ben’ga ikkita oddiy narxdagi yuk taklif qilinadi: Mia ularni “bu yaxshisini kutamiz” deb rad etadi.</p></div></li>
-        <li class="bad"><time>09:30</time><div class="c"><p>Mia broker’dan MC raqami va kompaniya emailini so‘raydi. Javob yo‘q: broker faqat messenger’da yozadi va pulni shoshiltiradi.</p></div></li>
-        <li class="bad"><time>11:10</time><div class="c"><p>Mia pul yubormaydi. Yuk e’lon “yo‘qolib” ketadi. Ben’ning truck’i 2.5 soat bekor turdi, ikkita haqiqiy yuk boshqa carrier’ga ketdi.</p></div></li>
+        <li class="bad"><time>08:44</time><div class="c"><p>Broker: “Ha, hali ochiq. Yuk soat 10 da yopiladi. Band qilish uchun $300 ‘dispatch deposit’ yuboring.” Bu oldindan so‘ralgan pul: yukni band qilish uchun “kafolat”.</p></div></li>
+        <li><time>08:50</time><div class="c"><p>Mia haydovchi Ben’ga “tayyor tur” deydi. Shu orada Ben’ga ikkita oddiy narxdagi yuk taklif qilinadi. Mia ularni “bu yaxshisini kutamiz” deb rad etadi.</p></div></li>
+        <li class="bad"><time>09:30</time><div class="c"><p>Mia broker’dan MC raqamini va kompaniya emailini so‘raydi. MC raqami — brokerning federal ruxsat raqami, haydovchilik guvohnomasi kabi. Javob yo‘q: broker faqat messenger’da yozadi va pulni shoshiltiradi.</p></div></li>
+        <li class="bad"><time>11:10</time><div class="c"><p>Mia pul yubormaydi. E’lon “yo‘qolib” ketadi. Ben’ning truck’i 2.5 soat bekor turdi, ikkita haqiqiy yuk esa boshqa carrier’ga ketdi.</p></div></li>
       </ol>
       <div class="story-cost"><b>3 soat</b><span>Truck bekor turdi va ikkita haqiqiy yuk qo‘ldan ketdi. Mia pul yuborganida esa uni qaytarib ololmasdi.</span></div>
     </div>
@@ -718,7 +718,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
   <section class="sec" id="s-board" data-sec="board">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-board"/></svg><div class="st-txt"><div class="exitno">EXIT 2</div><h2>Load board’ni o‘qish</h2></div><div class="time">20 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">Load board — brokerlar va shipperlar yuklarni e’lon qiladigan, dispatcherlar esa o‘z truck’lariga mosini qidiradigan joy. Real hayotda DAT, Truckstop, 123Loadboard kabi platformalar bor; GrossMasters’da shu ish uchun o‘z Load Board’ingiz bor. Har bir e’lon bir xil bo‘laklardan iborat: ularni bosib, har biri nima uchun kerakligini ko‘ring.</p>
+    <p class="prose">Load board — yuklar bozori, xuddi e’lonlar doskasi. Brokerlar va shipperlar yuklarni e’lon qiladi, dispatcherlar esa o‘z truck’lariga mosini qidiradi. Real hayotda DAT, Truckstop, 123Loadboard kabi platformalar bor; GrossMasters’da shu ish uchun o‘z Load Board’ingiz bor.<br><br>Har bir e’lon bir xil bo‘laklardan iborat. Ularni bosib, har biri nima uchun kerakligini ko‘ring.</p>
     <div class="lcard">
       <div class="lcard-h"><span>LOAD · namuna e’lon</span><span>o‘quv misoli</span></div>
       <div class="hot-row" id="hotRow"></div>
@@ -747,7 +747,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
   <section class="sec" id="s-rate" data-sec="rate">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-money"/></svg><div class="st-txt"><div class="exitno">EXIT 3</div><h2>Narxni bozor bilan solishtirish</h2></div><div class="time">15 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">E’londagi narx (<b>posted rate</b>) hali yaxshi narx degani emas. Uni <b>market rate</b>, ya’ni shu yo‘nalishda odatdagi narx bilan solishtiring. Oddiy usul: narxni yukli milga bo‘ling va yo‘nalishdagi oxirgi haftalar bilan taqqoslang. Juda past narx — sizga zarar, juda yuqori narx — ko‘pincha xavf belgisi.</p>
+    <p class="prose">E’londagi narx (<b>posted rate</b>) hali yaxshi narx degani emas. Do‘konda ham narx yorlig‘iga qarab emas, boshqa do‘konlar bilan solishtirib sotib olasiz. Uni <b>market rate</b>, ya’ni shu yo‘nalishda odatdagi narx bilan solishtiring.<br><br>Oddiy usul: narxni yukli milga bo‘ling va yo‘nalishdagi oxirgi haftalar bilan taqqoslang. Juda past narx — sizga zarar. Juda yuqori narx — ko‘pincha xavf belgisi.</p>
     <div class="card ex" id="exRate">
       <div class="ex-head"><h3>Mashq: narx qanday?</h3><span class="tag">odatiy: $2.10–$2.40/mil, o‘quv misoli</span></div>
       <div id="rateList"></div>
@@ -768,7 +768,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
   <section class="sec" id="s-search" data-sec="search">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-route"/></svg><div class="st-txt"><div class="exitno">EXIT 4</div><h2>Haqiqiy $/mil va qidiruv tartibi</h2></div><div class="time">20 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">E’londagi $/mil faqat yukli milni hisobga oladi. Truck yukka yetib borishi uchun <b>deadhead</b> (bo‘sh mil) yuradi, bu ham vaqt va yoqilg‘i. Shuning uchun <b>effective RPM</b>: narx ÷ (yukli mil + deadhead mil) ni hisoblang. Qidirish tartibi: avval truck’ingiz turgan joy va vaqt, keyin equipment, keyin narx, oxirida e’lon yoshi.</p>
+    <p class="prose">E’londagi $/mil faqat yukli milni hisobga oladi. Truck yukka yetib borishi uchun <b>deadhead</b> (bo‘sh mil) yuradi: taksi yo‘lovchini olgani bo‘sh borgandek. Bu ham vaqt va yoqilg‘i.<br><br>Shuning uchun <b>effective RPM</b> (haqiqiy mil boshiga narx) ni hisoblang: narx ÷ (yukli mil + deadhead mil). Qidirish tartibi: avval truck’ingiz turgan joy va vaqt, keyin equipment, keyin narx, oxirida e’lon yoshi.</p>
     <div class="card pm">
       <div class="ex-head"><h3>Effective RPM kalkulyatori</h3><span class="tag">sliderlarni suring</span></div>
       <div class="pm-ctl calc">
@@ -795,7 +795,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
   <section class="sec" id="s-safe" data-sec="safe">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shield"/></svg><div class="st-txt"><div class="exitno">EXIT 5</div><h2>Broker va e’lonni tekshirish</h2></div><div class="time">20 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">Hamma e’lon haqiqiy emas, hamma broker ishonchli emas. Yukni olishdan oldin 4 narsani tekshiring: <b>MC raqami</b> (federal faoliyat ruxsati: rasmiy FMCSA ma’lumotlar bazasida tekshiriladi), <b>aloqa</b> (rasmiy telefon va kompaniya emaili), <b>narx</b> (bozordan keskin yuqori emasmi) va <b>to‘lov shartlari</b> (qachon va qanday to‘laydi). Hech qaysi haqiqiy broker yukni band qilish uchun oldindan pul so‘ramaydi: bu juda ko‘p uchraydigan firibgarlik belgisi.</p>
+    <p class="prose">Hamma e’lon haqiqiy emas, hamma broker ishonchli emas. Yukni olishdan oldin 4 narsani tekshiring.<br><br>Birinchi, <b>MC raqami</b>: federal faoliyat ruxsati, haydovchilik guvohnomasi kabi. U rasmiy FMCSA (AQShdagi yuk tashishni nazorat qiladigan federal idora) ma’lumotlar bazasida tekshiriladi. Ikkinchi, <b>aloqa</b>: rasmiy telefon va kompaniya emaili.<br><br>Uchinchi, <b>narx</b>: bozordan keskin yuqori emasmi. To‘rtinchi, <b>to‘lov shartlari</b>: qachon va qanday to‘laydi.<br><br>Hech qaysi haqiqiy broker yukni band qilish uchun oldindan pul so‘ramaydi. Bu juda ko‘p uchraydigan firibgarlik belgisi.</p>
     <div class="card ex" id="exSafe">
       <div class="ex-head"><h3>Mashq: nima qilasiz?</h3><span class="tag">6 holat</span></div>
       <div id="safeList"></div>
@@ -819,9 +819,9 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
     <div class="card task">
       <span class="lbl">GrossMasters’da bajaring</span>
       <ol>
-        <li><b>Load Board</b>’da truck’ingizga mos equipment va origin bo‘yicha filtr bering, minimal $/mil va maksimal deadhead qo‘ying. Mos kelgan 3 ta yukni yozib oling.</li>
+        <li><b>Load Board</b>’da truck’ingizga mos equipment (kuzov turi) va origin (yuk olinadigan joy) bo‘yicha filtr bering. Minimal $/mil va maksimal deadhead qo‘ying. Mos kelgan 3 ta yukni yozib oling.</li>
         <li>Har bir yuk uchun <b>effective RPM</b> ni hisoblang: narx ÷ (yukli mil + deadhead mil). Qaysi biri eng yaxshi?</li>
-        <li>Eng yangi e’londagi yuk uchun brokerga chatda yozing: <span class="mono">“Is this load still available? What's the pickup window?”</span></li>
+        <li>Eng yangi e’londagi yuk uchun brokerga chatda yozing: <span class="mono">“Is this load still available? What's the pickup window?”</span><br><i class="tr">Tarjima: “Bu yuk hali bo‘shmi? Yuk olish vaqti oralig‘i qanday?”</i></li>
         <li>Shu broker profilida MC raqami va reytingini ko‘ring. Qaysi belgi sizni ishontirdi yoki qo‘rqitdi?</li>
         <li>Bir yuk uchun “nima uchun aynan shuni tanladim” degan 2 jumlali izoh yozing.</li>
       </ol>
@@ -832,7 +832,9 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       </div>
     </div>
     <div class="ex-head"><h3>Lug‘at: kartochkani bosing</h3><span class="tag">14 atama</span></div>
-    <div class="gl" id="gloss"></div>
+    <div class="gl" id="gloss"></div><!-- v2:remember --><div class="callout lg-remember"><span class="lbl">Eslab qoling</span><p><a data-gl="posted-rate" href="/academy/glossary#term-posted-rate" target="_top">Posted rate</a> · <a data-gl="fmcsa" href="/academy/glossary#term-fmcsa" target="_top">FMCSA</a> · <a data-gl="authority" href="/academy/glossary#term-authority" target="_top">Authority</a> · <a data-gl="dot-number" href="/academy/glossary#term-dot-number" target="_top">DOT number</a> · <a data-gl="fraud" href="/academy/glossary#term-fraud" target="_top">Fraud</a></p></div>
+<div class="lg-box" data-lesson="6"></div>
+<link rel="stylesheet" href="/course/shared/glossary.css"><script defer src="/course/shared/glossary-data.js"></script><script defer src="/course/shared/glossary.js"></script><!-- /v2:remember -->
   </section>
 
   <section class="finish" id="finish" aria-live="polite">

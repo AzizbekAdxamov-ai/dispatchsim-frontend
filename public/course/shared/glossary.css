@@ -1,0 +1,23 @@
+/* Lesson glossary box. Only the lesson page's own variables. */
+.lg-remember a[data-gl], .lg-details a[data-gl] {
+  color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent);
+  text-underline-offset: 3px; text-decoration-thickness: 2px;
+}
+.lg-remember a[data-gl]:hover, .lg-details a[data-gl]:hover { color: var(--accent); }
+.lg-box { margin-top: 14px; }
+.lg-details {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 0 14px;
+}
+.lg-details summary {
+  cursor: pointer; padding: 12px 0; font-weight: 600; color: var(--ink); list-style-position: inside;
+}
+.lg-details[open] summary { border-bottom: 1px solid var(--line); margin-bottom: 4px; }
+.lg-list { display: grid; grid-template-columns: 1fr; gap: 0; padding-bottom: 6px; }
+@media (min-width: 720px) { .lg-list { grid-template-columns: 1fr 1fr; column-gap: 20px; } }
+.lg-item { padding: 10px 0; border-bottom: 1px solid var(--line); min-width: 0; }
+.lg-term { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-weight: 600; overflow-wrap: anywhere; }
+.lg-uz { margin-left: 8px; color: var(--accent); font-weight: 600; }
+.lg-note { margin: 4px 0 0; color: var(--muted); font-size: .92em; }
+.lg-ex { margin: 4px 0 0; display: flex; flex-direction: column; font-size: .88em; background: var(--surface-2); border-radius: 6px; padding: 6px 8px; }
+.lg-en { color: var(--ink); }
+.lg-exuz { color: var(--muted); }

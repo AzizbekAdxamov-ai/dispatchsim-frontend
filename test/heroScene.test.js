@@ -1,4 +1,4 @@
-// The hero scene of the 12 course lessons is one shared component
+// The hero scene of the 13 course lessons is one shared component
 // (public/course/shared/hero-scene.js). Each lesson only carries the svg with
 // its data-signs and one script tag. Every test names the mutation it kills.
 
@@ -12,11 +12,12 @@ import { fileURLToPath } from 'node:url'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const lessonPath = (n) => join(root, 'public', 'course', `lesson-${String(n).padStart(2, '0')}.html`)
 const read = (p) => readFileSync(p, 'utf8')
-const LESSONS = Array.from({ length: 12 }, (_, i) => i + 1)
+const LESSONS = Array.from({ length: 13 }, (_, i) => i)
 
 const SIGNS = {
-  1: [['ROL', '7'], ['FAKT', '✓'], ['TAXMIN', '?']],
-  2: [['OG‘IRLIK', '80K'], ['TRAILER', "53'"], ['TARE', '36K']],
+  0: [['ROL', '7'], ['QADAM', '8'], ['TRUCK', '✓']],
+  1: [['RATE', '$2K'], ['MIL', '800'], ['BOOK', '✓']],
+  2: [['ETA', '3PM'], ['ELD', '11'], ['POD', '✓']],
   3: [['HAYDASH', '11'], ['OYNA', '14'], ['HAFTA', '70']],
   4: [['SERVIS', '25K'], ['YILLIK', '12'], ['MPG', '6.5']],
   5: [['$ / MIL', '2.4'], ['RATIO', '3:1'], ['MARJA', '15%']],
@@ -136,7 +137,7 @@ test('the file is plain script: exports only where `module` exists, no browser g
   assert.equal(typeof HS.staticFrame, 'function')
 })
 
-test('every label and value, plus padding, fits its face (all 12 lessons)', () => {
+test('every label and value, plus padding, fits its face (all 13 lessons)', () => {
   // kills: "115%" / "80K" spilling out of the face, a face wider than the 96 limit, a font that stopped shrinking
   for (const n of LESSONS) {
     signsFor(n).forEach((s, i) => {

@@ -709,7 +709,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
         <span class="chip">1–8-darslar o‘tilgan</span>
       </div>
       <h1 id="h1">Dispatch operatsiyalari</h1>
-      <p class="lead">Yuk band qilingandan keyin ish endi boshlanadi. Bugun yukning butun yo‘lini ko‘rasiz: rate confirmation’ni o‘qish, pickup va yo‘ldagi nazorat, yetkazib berish, hujjatlar va pul kelishi. Hamma qadamda “nima yozib qo‘yilgan?” degan savolga javob berasiz.</p>
+      <p class="lead">Yuk band qilingandan keyin ish endi boshlanadi. Bugun yukning butun yo‘lini ko‘rasiz: rate confirmation’ni o‘qish (narx va shartlar yozilgan hujjat), pickup va yo‘ldagi nazorat, yetkazib berish, hujjatlar va pul kelishi. Hamma qadamda “nima yozib qo‘yilgan?” degan savolga javob berasiz.</p><!-- v2:learn --><div class="callout lg-learn"><span class="lbl">Bugun nimani bilib olasiz</span><ul><li>Rate confirmation’ni o‘qib, farqni to‘g‘ri topishni o‘rganasiz</li><li>Yuk yo‘lining 7 bosqichida dispatcher nima qilishini ko‘rasiz</li><li>Hujjat kech ketsa, pul qachon kelishini hisoblaysiz</li></ul></div><!-- /v2:learn -->
     </div>
     <svg class="scene" id="hs" viewBox="0 0 880 200" aria-hidden="true" data-signs='[["RATE","CON"],["ETA","9:40"],["POD","✓"]]'>
       <g data-hs-fallback><rect y="148" width="880" height="52" fill="#0B1020"/><rect y="148" width="880" height="3" fill="rgba(255,255,255,.18)"/><path d="M0 178H880" stroke="#B7FF3C" stroke-width="3" stroke-dasharray="30 26" fill="none"/><circle cx="778" cy="48" r="20" fill="#F6E7A6" opacity=".92"/></g>
@@ -721,7 +721,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-warn"/></svg><div class="st-txt"><div class="exitno">EXIT 1</div><h2>“Telefonda boshqacha kelishgan edik”</h2></div><div class="time">10 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
     <div class="card story2">
       <ol class="tl">
-        <li><time>08:00</time><div class="c"><p>Dispatcher Mia telefonda brokerga: “$1 900, 2 soatdan keyin detention, lumper’ni shipper to‘laydi.” Broker rozi. Mia haydovchi Ben’ni darhol jo‘natadi.</p></div></li>
+        <li><time>08:00</time><div class="c"><p>Dispatcher Mia telefonda brokerga: “$1 900, 2 soatdan keyin detention, lumper’ni shipper to‘laydi.” Detention — kutish uchun to‘lov, lumper — yuk tushiruvchi ishchi haqi. Broker rozi, Mia esa haydovchi Ben’ni darhol jo‘natadi.</p></div></li>
         <li class="bad"><time>08:20</time><div class="c"><p>Rate confirmation emailga keladi. Mia o‘qimaydi: “Ben allaqachon yo‘lda.” Hujjatda: <b>$1 900 all-in</b> (lumper shunga kiradi), detention faqat <b>3 soatdan keyin</b> va <b>oldindan yozma ruxsat bilan</b>.</p></div></li>
         <li class="bad"><time>11:30</time><div class="c"><p>Ben shipper’da 5 soat kutadi. Mia brokerdan ruxsat so‘ramagan. Ortishda lumper <b>$250</b> to‘lanadi.</p></div></li>
         <li class="bad"><time>Keyin</time><div class="c"><p>Broker: “Rate con’da yozilgan. Detention ruxsatsiz to‘lanmaydi, lumper all-in’ga kiradi.” Telefon kelishuvi isbotsiz qoladi.</p></div></li>
@@ -740,7 +740,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       <div class="hot-info" id="stInfo" aria-live="polite"><b>Bosqichni bosing</b>Hamma 7 ta bosqichni ko‘rib chiqing.</div>
       <div class="result" id="stRes"></div>
     </div>
-    <p class="prose">Yangi broker bilan birinchi yukdan oldin odatda <b>carrier packet</b> so‘raladi: kompaniya nomi va MC raqami, sug‘urta hujjatlari, faoliyat ruxsati (authority), xavfsizlik va tekshiruv yozuvlari va soliq uchun W-9. Brokerlar buni qonuniylik, xavfni kamaytirish va tez ro‘yxatga olish uchun talab qiladi. Packet tayyor bo‘lsa, yuk band qilishda vaqt yo‘qotmaysiz.</p>
+    <p class="prose">Yangi broker bilan birinchi yukdan oldin odatda <b>carrier packet</b> so‘raladi. Bu ishga kirishda topshiriladigan hujjatlar papkasiga o‘xshaydi.<br><br>Papkada: kompaniya nomi va MC raqami, sug‘urta hujjatlari, faoliyat ruxsati (authority), xavfsizlik va tekshiruv yozuvlari va soliq uchun W-9 (soliq to‘lovchi shakli). Brokerlar buni qonuniylik, xavfni kamaytirish va tez ro‘yxatga olish uchun talab qiladi. Packet tayyor bo‘lsa, yuk band qilishda vaqt yo‘qotmaysiz.</p>
     <div class="card ex" id="exOrd">
       <div class="ex-head"><h3>Mashq: to‘g‘ri tartibga soling</h3><span class="tag">bosqichlarni ketma-ket bosing</span></div>
       <div class="seq"><div class="seq-built" id="ordBuilt" role="group" aria-label="Tartiblangan bosqichlar"></div><div class="opts seq-pool" id="ordPool"></div></div>
@@ -751,7 +751,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
   <section class="sec" id="s-rc" data-sec="rc">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-doc"/></svg><div class="st-txt"><div class="exitno">EXIT 3</div><h2>Rate confirmation’ni o‘qish</h2></div><div class="time">25 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">Rate confirmation (rate con) — narx va shartlar yozilgan hujjat. Imzolab qaytargach, shartlarni qabul qilgan hisoblanasiz. Quyida uning asosiy bo‘limlari: har birini bosib ko‘ring.</p>
+    <p class="prose">Rate confirmation (rate con) — narx va shartlar yozilgan hujjat, xuddi kelishuv shartnomasi kabi. Imzolab qaytargach, shartlarni qabul qilgan hisoblanasiz. Quyida uning asosiy bo‘limlari: har birini bosib ko‘ring.</p>
     <div class="lcard">
       <div class="lcard-h"><span>RATE CONFIRMATION · bo‘limlari</span><span>tipik misollar, shartnomaga bog‘liq</span></div>
       <div class="hot-row" id="rcRow"></div>
@@ -769,7 +769,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
   <section class="sec" id="s-day" data-sec="day">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-clock"/></svg><div class="st-txt"><div class="exitno">EXIT 4</div><h2>Pickup, yo‘l va yetkazib berish</h2></div><div class="time">25 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">Yuk yo‘lga chiqqach, dispatcher nazoratni qo‘ldan bermaydi: ETA’ni kuzatadi, kechikish xavfini brokerga erta aytadi, kelish va ketish vaqtlarini yozib boradi, haydovchining HOS vaqtini hisobga oladi (3-dars). Har bir holatda eng yaxshi qadamni tanlang.</p>
+    <p class="prose">Yuk yo‘lga chiqqach, dispatcher nazoratni qo‘ldan bermaydi. U ETA’ni (yetib borish vaqtini) kuzatadi va kechikish xavfini brokerga erta aytadi. Kelish va ketish vaqtlarini yozib boradi, haydovchining HOS vaqtini hisobga oladi (3-dars).<br><br>Har bir holatda eng yaxshi qadamni tanlang.</p>
     <div class="card ex" id="exDay">
       <div class="ex-head"><h3>Mashq: bu holatda nima qilasiz?</h3><span class="tag">5 holat</span></div>
       <div id="dayList"></div>
@@ -780,7 +780,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
   <section class="sec" id="s-pay" data-sec="pay">
     <div class="sign"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-money"/></svg><div class="st-txt"><div class="exitno">EXIT 5</div><h2>Hujjatlar va pul qachon keladi</h2></div><div class="time">20 daqiqa</div><span class="stamp" aria-hidden="true">O‘TILDI ✓</span></div>
-    <p class="prose">To‘lov odatda “faktura va imzolangan BOL qabul qilinganidan keyin 30 kun ichida” kabi shartlar bilan keladi. Hujjatni kech yuborsangiz, kutish muddati shunga uzayadi. Tezroq pul uchun quick pay bor, lekin u foizga tushadi.</p>
+    <p class="prose">To‘lov odatda “faktura (invoice) va imzolangan BOL qabul qilinganidan keyin 30 kun ichida” kabi shartlar bilan keladi. BOL (Bill of Lading) — yuk haqidagi asosiy hujjat: qabul qiluvchi imzolasa, yuk yetkazilganini isbotlaydi. Hujjatni kech yuborsangiz, kutish muddati shunga uzayadi.<br><br>Tezroq pul uchun quick pay bor. Bu oyligingizni oldindan olishga o‘xshaydi: tez keladi, lekin foizga tushadi.</p>
     <div class="card pm">
       <div class="ex-head"><h3>To‘lov vaqti kalkulyatori</h3><span class="tag">sliderlarni suring</span></div>
       <div class="pm-ctl calc">
@@ -821,8 +821,8 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
     <div class="card task">
       <span class="lbl">GrossMasters’da bajaring</span>
       <ol>
-        <li>Bitta yukni band qiling (6- va 8-dars usullari bilan) va brokerdan yozma tasdiq so‘rang: <span class="mono">“Could you send the rate confirmation before I dispatch the truck?”</span></li>
-        <li>Rate confirmation yoki yuk ma’lumotini EXIT 3 dagi 8 qator bo‘yicha tekshiring. Farq topsangiz, brokerga yozing: <span class="mono">“The rate confirmation says $1,750, but we agreed on $1,900. Can you send a corrected one?”</span></li>
+        <li>Bitta yukni band qiling (6- va 8-dars usullari bilan) va brokerdan yozma tasdiq so‘rang: <span class="mono">“Could you send the rate confirmation before I dispatch the truck?”</span><br><i class="tr">Tarjima: “Truckni jo‘natishdan oldin rate confirmation’ni yuborib bera olasizmi?”</i></li>
+        <li>Rate confirmation yoki yuk ma’lumotini EXIT 3 dagi 8 qator bo‘yicha tekshiring. Farq topsangiz, brokerga yozing: <span class="mono">“The rate confirmation says $1,750, but we agreed on $1,900. Can you send a corrected one?”</span><br><i class="tr">Tarjima: “Rate confirmation’da 1,750 dollar yozilgan, biz esa 1,900 dollarga kelishgan edik. Tuzatilgan variantni yubora olasizmi?”</i></li>
         <li>Yuk bosqichlarida (pickup, yo‘lda, delivery) ilovada ko‘ringan vaqtlarni va hodisalarni daftarga yozing: kelish, ketish, ETA o‘zgarishlari.</li>
         <li>Kechikish xavfi paydo bo‘lsa, brokerga darhol yozing va yangi ETA’ni ayting.</li>
         <li>Yuk tugagach 3 jumla yozing: nima yaxshi ketdi, qaysi hujjat yoki xabar kechikdi, keyingi safar nimani boshqacha qilasiz?</li>
@@ -834,7 +834,9 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
       </div>
     </div>
     <div class="ex-head"><h3>Lug‘at: kartochkani bosing</h3><span class="tag">14 atama</span></div>
-    <div class="gl" id="gloss"></div>
+    <div class="gl" id="gloss"></div><!-- v2:remember --><div class="callout lg-remember"><span class="lbl">Eslab qoling</span><p><a data-gl="lumper-receipt" href="/academy/glossary#term-lumper-receipt" target="_top">Lumper receipt</a> · <a data-gl="scale-ticket" href="/academy/glossary#term-scale-ticket" target="_top">Scale ticket</a> · <a data-gl="factoring" href="/academy/glossary#term-factoring" target="_top">Factoring</a> · <a data-gl="invoice" href="/academy/glossary#term-invoice" target="_top">Invoice</a> · <a data-gl="quick-pay" href="/academy/glossary#term-quick-pay" target="_top">Quick pay</a></p></div>
+<div class="lg-box" data-lesson="9"></div>
+<link rel="stylesheet" href="/course/shared/glossary.css"><script defer src="/course/shared/glossary-data.js"></script><script defer src="/course/shared/glossary.js"></script><!-- /v2:remember -->
   </section>
 
   <section class="finish" id="finish" aria-live="polite">
