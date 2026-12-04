@@ -9,7 +9,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
-import { compare, normalize, stripV2Blocks } from '../scripts/academy-prose-guard.mjs'
+import { compare, normalize, stripV2Blocks, WORDING_FIXES } from '../scripts/academy-prose-guard.mjs'
 
 const BASE = '3f9c018'
 const page = (body, script = 'var a=1') =>
@@ -49,9 +49,9 @@ test('guard: v2:learn / v2:remember blocks are ignored, their contract is checke
     `<!-- v2:remember --><div class="callout lg-remember"><p><a data-gl="hos" href="/academy/glossary#term-hos" target="_top">HOS</a> · <a data-gl="eld" href="/academy/glossary#term-eld" target="_top">ELD</a> · <a data-gl="load" href="/academy/glossary#term-load" target="_top">Load</a></p></div><div class="lg-box" data-lesson="${n}"></div><!-- /v2:remember -->`
   const b = a.replace('<section class="sec">', '<section class="sec">' + learn).replace('</section>', rem(3) + '</section>')
   assert.equal(stripV2Blocks(b), a)
-  assert.equal(compare(a, b, { lessonNo: 3 }).ok, true)
-  assert.equal(compare(a, b, { lessonNo: 4 }).ok, false)
-  assert.equal(compare(a, a, { lessonNo: 3 }).ok, false)
+  assert.equal(compare(a, b, { lessonNo: 3, wordingFixes: [] }).ok, true)
+  assert.equal(compare(a, b, { lessonNo: 4, wordingFixes: [] }).ok, false)
+  assert.equal(compare(a, a, { lessonNo: 3, wordingFixes: [] }).ok, false)
 })
 
 test('guard: forbidden words in new prose are rejected', () => {
@@ -63,6 +63,28 @@ test('guard: forbidden words in new prose are rejected', () => {
 test('normalize: nested inline tags and paragraphs collapse to one placeholder', () => {
   const n = normalize('<div class="prose"><p>a <b>b</b></p><p>c</p></div>')
   assert.equal(n.skeleton, '<div class="prose">\u00a7</div>')
+})
+
+test('guard: approved wording fix is applied to the original; an unlisted change still fails', () => {
+  const a = page('Matn.').replace('Mashq 5', 'Bozor simulyatori')
+  const fixes = [['Bozor simulyatori', 'Bozor mashqi']]
+  const good = a.replace('Bozor simulyatori', 'Bozor mashqi')
+  assert.equal(compare(a, good, { ...opts, wordingFixes: fixes }).ok, true)
+  assert.equal(compare(a, good, opts).ok, false, 'without the allow-list the change fails')
+  const other = a.replace('Bozor simulyatori', 'Bozor tahlili')
+  assert.equal(compare(a, other, { ...opts, wordingFixes: fixes }).ok, false, 'a different wording is not allowed')
+  assert.equal(compare(a, a, { ...opts, wordingFixes: fixes }).ok, false, 'the fix is mandatory, old wording fails')
+  assert.equal(compare(a, good, { ...opts, wordingFixes: [['yo‘q matn', 'x']] }).ok, false, 'stale entry fails')
+})
+
+test('guard: the real allow-list is keyed by lesson 03-12 and is actually used', () => {
+  assert.deepEqual(Object.keys(WORDING_FIXES).sort(), ['03', '04', '05', '06', '07', '08', '09', '10', '11', '12'])
+  const before = original('05')
+  if (!before) return
+  const after = readFileSync(new URL('../public/course/lesson-05.html', import.meta.url), 'utf8')
+  assert.equal(compare(before, after, { lessonNo: 5 }).ok, true)
+  assert.equal(compare(before, after, { lessonNo: 5, wordingFixes: [] }).ok, false, 'fails without the allow-list')
+  assert.equal(compare(before, after.replace('Bozor mashqi', 'Bozor tahlili'), { lessonNo: 5 }).ok, false)
 })
 
 function original(n) {

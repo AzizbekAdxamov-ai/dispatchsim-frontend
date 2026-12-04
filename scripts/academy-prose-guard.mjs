@@ -13,6 +13,59 @@ const VOID = new Set(['br', 'img', 'input', 'meta', 'link', 'hr', 'source', 'wbr
 const FROZEN_CLASSES = new Set(['ex', 'calc', 'chat', 'chatsim'])
 const FORBIDDEN = /\b(Simulation|Scenario|Score|Training|Test)\b|simulyatsiya|\btest\b/i
 
+// Approved wording fixes (product rule: the UI never reveals it is a simulation,
+// so Simulation/Scenario/Score/Training/Test and their Uzbek forms may not show).
+// Each pair is [exact text in the 3f9c018 original, exact approved replacement].
+// compare() applies them to the BEFORE html only, so every other byte of the
+// lesson stays frozen. Each pair must occur in the original, or the guard fails
+// (a stale entry would silently widen what is allowed).
+export const WORDING_FIXES = {
+  '03': [
+    ["HOS simulyatori: driverning", "HOS mashqi: driverning"],
+    ["HOS simulyatorida eng", "HOS mashqida eng"],
+    ["Yakuniy test: ", "Yakuniy savollar: "],
+  ],
+  '04': [
+    ["Yakuniy test: ", "Yakuniy savollar: "],
+  ],
+  '05': [
+    ["Bozor simulyatori", "Bozor mashqi"],
+    ["Yakuniy test: ", "Yakuniy savollar: "],
+  ],
+  '06': [
+    ["Filtr simulyatori", "Filtr mashqi"],
+    ["Yakuniy test: ", "Yakuniy savollar: "],
+  ],
+  '07': [
+    ["Yakuniy test: ", "Yakuniy savollar: "],
+  ],
+  '08': [
+    ["<span class=\"lbl\">Simulyator</span>", "<span class=\"lbl\">Mashq</span>"],
+    ["Simulyatordagi broker", "Mashqdagi broker"],
+    ["Yakuniy test: ", "Yakuniy savollar: "],
+  ],
+  '09': [
+    ["Yakuniy test: ", "Yakuniy savollar: "],
+  ],
+  '10': [
+    ["Yakuniy test: ", "Yakuniy savollar: "],
+  ],
+  '11': [
+    ["yakuniy simulyatsiya va imtihon", "yakuniy amaliyot va imtihon"],
+    ["Yakuniy test: ", "Yakuniy savollar: "],
+  ],
+  '12': [
+    ["<title>Yakuniy simulyatsiya</title>", "<title>Yakuniy amaliyot</title>"],
+    ["12-dars · Yakuniy simulyatsiya", "12-dars · Yakuniy amaliyot"],
+    ["<span class=\"lbl\">Kun simulyatsiyasi</span>", "<span class=\"lbl\">Kun amaliyoti</span>"],
+    ["<h1 id=\"h1\">Yakuniy simulyatsiya va imtihon</h1>", "<h1 id=\"h1\">Yakuniy amaliyot va imtihon</h1>"],
+    ["[\"Simulyatsiya\",\"sim\",12]", "[\"Amaliyot\",\"sim\",12]"],
+    ["[\"Test A\",\"exa\",10]", "[\"Savollar A\",\"exa\",10]"],
+    ["[\"Test B\",\"exb\",10]", "[\"Savollar B\",\"exb\",10]"],
+    ["Yakuniy test: ", "Yakuniy savollar: "],
+  ],
+}
+
 const LEARN_RE = /<!-- v2:learn -->[\s\S]*?<!-- \/v2:learn -->/g
 const REMEMBER_RE = /<!-- v2:remember -->[\s\S]*?<!-- \/v2:remember -->/g
 
@@ -192,8 +245,22 @@ export function checkV2Blocks(afterHtml, lessonNo) {
   return errors
 }
 
+export function applyWordingFixes(beforeHtml, fixes) {
+  const errors = []
+  let html = beforeHtml
+  for (const [from, to] of fixes) {
+    if (!html.includes(from)) errors.push(`approved wording fix not found in original: ${JSON.stringify(from)}`)
+    else html = html.split(from).join(to)
+  }
+  return { html, errors }
+}
+
 export function compare(beforeHtml, afterHtml, opts = {}) {
   const errors = []
+  const fixes = opts.wordingFixes ?? (opts.lessonNo != null ? WORDING_FIXES[String(opts.lessonNo).padStart(2, '0')] : null) ?? []
+  const fixed = applyWordingFixes(beforeHtml, fixes)
+  errors.push(...fixed.errors)
+  beforeHtml = fixed.html
   const a = normalize(stripV2Blocks(beforeHtml))
   const b = normalize(stripV2Blocks(afterHtml))
   if (a.skeleton !== b.skeleton) errors.push(`skeleton differs ${firstDiff(a.skeleton, b.skeleton)}`)

@@ -1,4 +1,4 @@
-<title>Yakuniy simulyatsiya</title>
+<title>Yakuniy amaliyot</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <script>document.documentElement.setAttribute("lang","uz")</script>
 <!-- reveal:start --><style>
@@ -676,7 +676,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
 
 <header class="bar" role="banner">
   <div class="bar-in">
-    <div class="bar-title">6-hafta · 12-dars · Yakuniy simulyatsiya</div>
+    <div class="bar-title">6-hafta · 12-dars · Yakuniy amaliyot</div>
     <div class="prog" role="group" aria-label="Dars bo‘yicha jarayon">
       <div class="prog-track"><div class="prog-fill" id="progFill"></div></div>
       <span class="prog-num" id="progNum">0/7</span>
@@ -687,7 +687,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
     </div>
     <nav class="route" aria-label="Dars yo‘li">
       <a href="#s-story" data-go="story"><span class="n">1</span><span class="lbl">Hikoya</span></a>
-      <a href="#s-sim" data-go="sim"><span class="n">2</span><span class="lbl">Kun simulyatsiyasi</span></a>
+      <a href="#s-sim" data-go="sim"><span class="n">2</span><span class="lbl">Kun amaliyoti</span></a>
       <a href="#s-exa" data-go="exa"><span class="n">3</span><span class="lbl">Bozor testi</span></a>
       <a href="#s-exb" data-go="exb"><span class="n">4</span><span class="lbl">Operatsiya testi</span></a>
       <a href="#s-calc" data-go="calc"><span class="n">5</span><span class="lbl">Foyda hisobi</span></a>
@@ -707,7 +707,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
         <span class="chip">Ingliz tili B1+</span>
         <span class="chip">1–11-darslar o‘tilgan</span>
       </div>
-      <h1 id="h1">Yakuniy simulyatsiya va imtihon</h1>
+      <h1 id="h1">Yakuniy amaliyot va imtihon</h1>
       <p class="lead">Bu kursning oxirgi darsi. Bugun siz bir dispatch kunini boshidan oxirigacha o‘tkazasiz: yuk tanlash, muzokara, rate confirmation, kechikish, detention (kutish uchun to‘lov) va keyingi yuk. Keyin ikkita yakuniy savollar to‘plami va foyda hisobi sizni kutadi.</p><!-- v2:learn --><div class="callout lg-learn"><span class="lbl">Bugun nimani bilib olasiz</span><ul><li>Bir dispatch kunini boshidan oxirigacha o‘tkazasiz</li><li>Bozor, narx, muzokara, HOS va muammolar bo‘yicha o‘rganganingizni tekshirasiz</li><li>Yakuniy foyda hisobini o‘zingiz bajarasiz</li></ul></div><!-- /v2:learn -->
     </div>
     <svg class="scene" id="hs" viewBox="0 0 880 200" aria-hidden="true" data-signs='[["LOAD","$"],["CALL","!"],["DONE","✓"]]'>
@@ -842,7 +842,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
   if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)mark("story")})},{threshold:.6});io.observe($("#s-story .callout"))}
   if("IntersectionObserver" in window){var curIO=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){document.querySelectorAll(".route a").forEach(function(a){a.classList.toggle("cur",a.dataset.go===e.target.dataset.sec)})}})},{rootMargin:"-35% 0px -55% 0px"});document.querySelectorAll(".sec").forEach(function(s){curIO.observe(s)})}
   var tt;function toast(m){var t=$("#toast");if(!t)return;t.textContent="✓ "+m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(function(){t.classList.remove("on")},2200)}
-  function renderFinish(){var f=$("#finish");if(!f)return;var n=SECS.filter(function(x){return done[x]}).length,all=n===SECS.length;f.classList.toggle("won",all);var m=$("#miles");m.innerHTML="";SECS.forEach(function(x,i){m.appendChild(el("i",{class:done[x]?"on":"",text:done[x]?"✓":String(i+1)}))});$("#finTitle").textContent=all?"Kurs tugadi: 12-dars bajarildi":"Yo‘l davom etyapti";var qs=store.get("qz",null);$("#finText").textContent=all?("Hamma 7 ta EXIT’dan o‘tdingiz."+(qs!==null?" Yakuniy test: "+qs+"/8.":"")+" Natijalaringizni mentorga ko‘rsating."):("Yana "+(SECS.length-n)+" ta EXIT qoldi. Har bir bo‘limdagi mashqni bajarsangiz belgi yonadi.")}
+  function renderFinish(){var f=$("#finish");if(!f)return;var n=SECS.filter(function(x){return done[x]}).length,all=n===SECS.length;f.classList.toggle("won",all);var m=$("#miles");m.innerHTML="";SECS.forEach(function(x,i){m.appendChild(el("i",{class:done[x]?"on":"",text:done[x]?"✓":String(i+1)}))});$("#finTitle").textContent=all?"Kurs tugadi: 12-dars bajarildi":"Yo‘l davom etyapti";var qs=store.get("qz",null);$("#finText").textContent=all?("Hamma 7 ta EXIT’dan o‘tdingiz."+(qs!==null?" Yakuniy savollar: "+qs+"/8.":"")+" Natijalaringizni mentorga ko‘rsating."):("Yana "+(SECS.length-n)+" ta EXIT qoldi. Har bir bo‘limdagi mashqni bajarsangiz belgi yonadi.")}
   function setMode(m){document.body.classList.toggle("teach",m==="teach");$("#modeTeach").setAttribute("aria-pressed",m==="teach");$("#modeSelf").setAttribute("aria-pressed",m!=="teach");store.set("mode",m)}
   $("#modeTeach").onclick=function(){setMode("teach")};$("#modeSelf").onclick=function(){setMode("self")};
   setMode(store.get("mode","self"));
@@ -856,7 +856,7 @@ body{background-image:radial-gradient(1100px 520px at 50% -240px,rgba(183,255,60
     var box=$(optsSel);items.forEach(function(t,i){var b=el("button",{type:"button",class:"opt",text:t});b.onclick=function(){box.querySelectorAll(".opt").forEach(function(x,k){x.classList.remove("right","wrong");if(k===correct)x.classList.add("right");else if(k===i)x.classList.add("wrong")});var ok=i===correct,fb=$(fbSel);fb.className="fb show "+(ok?"ok":"no");fb.textContent=typeof(ok?okTxt:noTxt)==="function"?(ok?okTxt:noTxt)(i):(ok?okTxt:noTxt);if(ok)onOk()};box.appendChild(b)})}
 
   /* scores */
-  function renderScore(){var b=$("#scoreBox");if(!b)return;b.innerHTML="";[["Simulyatsiya","sim",12],["Test A","exa",10],["Test B","exb",10],["Inglizcha","qz",8]].forEach(function(x){var v=store.get(x[1],null);var d=el("div",{class:"big"});d.appendChild(el("b",{text:v===null?"—":v+"/"+x[2]}));d.appendChild(el("span",{text:x[0]}));b.appendChild(d)})}
+  function renderScore(){var b=$("#scoreBox");if(!b)return;b.innerHTML="";[["Amaliyot","sim",12],["Savollar A","exa",10],["Savollar B","exb",10],["Inglizcha","qz",8]].forEach(function(x){var v=store.get(x[1],null);var d=el("div",{class:"big"});d.appendChild(el("b",{text:v===null?"—":v+"/"+x[2]}));d.appendChild(el("span",{text:x[0]}));b.appendChild(d)})}
 
   /* EXIT 2: day simulation */
   var SIM=[
