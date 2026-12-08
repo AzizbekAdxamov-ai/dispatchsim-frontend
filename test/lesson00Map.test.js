@@ -98,3 +98,11 @@ test('the Dispatcher/Updater table shows its first-cell label when stacked', () 
   assert.ok(html.includes('<div class="v2-tbl two">'))
   assert.ok(html.includes('.v2-tbl.two td:first-child::before{display:block}'))
 })
+
+// Kills: the lesson's light-theme ink leaking into the dark map demo cards (tables, truck cards, info/hud panels
+// ignored inherited color). Full WCAG sweep: output/playwright/l0map-contrast-check.cjs.
+test('map block binds dark-card text colors to the demo variables', () => {
+  assert.match(html, /\.l0map \.card,\.l0map \.clk,\.l0map \.exit,\.l0map \.info,\.l0map \.hud,\.l0map \.tk\{--txt:var\(--m-txt\);--mut:var\(--m-mut\);color:var\(--txt\)\}/)
+  assert.match(html, /\.l0map :is\(\.card,\.clk,\.info,\.hud,\.tk\) :is\(table,thead,tbody,tr,td,h3,h4,label,li\)\{color:inherit\}/)
+  assert.match(html, /\.l0map #map2 text\[fill="#fff"\]:not\(\[stroke\]\)\{stroke:var\(--m-bg\)/)
+})

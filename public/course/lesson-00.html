@@ -480,7 +480,11 @@ html.ds-present .next-lesson{display:none}
 
 /* ===== Lesson 0: US map block (scoped) ===== */
 .l0map{--et:#C8FF1F;--ct:#38d6ff;--mt:#ffb547;--pt:#b78cff;--ok:#3ee08c;--m-bad:#ff5a64;--m-bg:#0B1020;--m-card:#121a33;--m-panel:#0d1430;--m-line:#243056;--m-row:#1b2547;--m-sub:#c3cbec;--m-txt:#e9edff;--m-mut:#8f99c2;--lime:#C8FF1F;--txt:var(--ink);--mut:var(--muted);min-width:0}
-.l0map .card,.l0map .clk,.l0map .exit{--txt:var(--m-txt);--mut:var(--m-mut);color:var(--txt)}
+.l0map .card,.l0map .clk,.l0map .exit,.l0map .info,.l0map .hud,.l0map .tk{--txt:var(--m-txt);--mut:var(--m-mut);color:var(--txt)}
+/* Dark demo surfaces keep the demo's own text colors; the lesson's light-theme ink must not leak in (table/td ignore inherited color, .tk sits outside .card). */
+.l0map :is(.card,.clk,.info,.hud,.tk) :is(table,thead,tbody,tr,td,h3,h4,label,li){color:inherit}
+.l0map :is(.card,.clk,.info,.hud,.tk) :is(td,label,li,b,strong,span):not([class]):not([style*="color"]){color:var(--txt)}
+.l0map :is(.card,.clk,.info,.hud,.tk) :is(td,li) b[style*="color"],.l0map :is(.card,.clk,.info,.hud,.tk) b{color:inherit}
 .l0map>section{margin-top:16px;min-width:0}
 .l0map section p{margin:12px 0}
 .l0map .exit{display:flex;justify-content:space-between;align-items:center;gap:12px;border:2px solid var(--lime);border-radius:16px;padding:16px 20px;background:var(--m-bg);box-shadow:0 0 30px color-mix(in srgb,var(--lime) 12%,transparent)}
@@ -494,6 +498,7 @@ html.ds-present .next-lesson{display:none}
 .l0map .map{width:100%;height:auto;display:block}
 .l0map .map path.s{stroke:var(--m-bg);stroke-width:.8;cursor:pointer;transition:filter .15s,opacity .15s}
 .l0map .map path.s:hover{filter:brightness(1.25)}
+.l0map #map2 text[fill="#fff"]:not([stroke]){stroke:var(--m-bg);stroke-width:2.5;paint-order:stroke;stroke-linejoin:round}
 .l0map .map text.ab{font-size:9px;font-weight:800;fill:var(--m-bg);pointer-events:none;text-anchor:middle;dominant-baseline:middle}
 .l0map .legend{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0;font-size:inherit;color:var(--ink)}
 .l0map .legend span{display:flex;align-items:center;gap:6px;font-size:14px}
