@@ -33,12 +33,13 @@ test('13 lessons with unique numbers 0..12', () => {
   assert.equal(new Set(ACADEMY_LESSONS.map((l) => l.no)).size, 13)
 })
 
-test('lesson 0 is the untracked intro with its own two checkpoints', () => {
+test('lesson 0 is the untracked intro with its own three checkpoints', () => {
   // kills: lesson 0 becoming tracked (the server answers 400 for lessonNo 0)
   const l0 = lessonByNo(0)
   assert.equal(l0.tracked, false)
   assert.equal(l0.week, 0)
-  assert.deepEqual(l0.exits, ['story', 'quiz'])
+  assert.equal(l0.minutes, 40)
+  assert.deepEqual(l0.exits, ['story', 'map', 'quiz'])
 })
 
 test('lessons 1..12 are tracked and their exits match the backend', () => {

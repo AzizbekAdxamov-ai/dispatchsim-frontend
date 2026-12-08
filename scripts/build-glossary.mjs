@@ -18,7 +18,7 @@ export const SRC_PATH = path.join(__dirname, 'glossary.json')
 export const APP_OUT = path.join(ROOT, 'src/data/glossary.js')
 export const COURSE_OUT = path.join(ROOT, 'public/course/shared/glossary-data.js')
 
-export const SECTIONS = ['Asosiy', 'Dispatch', 'Update', 'Pul', 'Truck/Trailer', 'Hujjatlar', 'HOS', 'Xavfsizlik']
+export const SECTIONS = ['Asosiy', 'Dispatch', 'Update', 'Pul', 'Truck/Trailer', 'Hujjatlar', 'HOS', 'Xavfsizlik', 'Geografiya']
 const FIELDS = ['term', 'section', 'lesson', 'uz', 'note', 'exampleEn', 'exampleUz']
 
 // The approved term "CSA score" contains a word the product never shows to users.
@@ -33,8 +33,8 @@ export function slugify(term) {
 }
 
 export function build(entries) {
-  if (!Array.isArray(entries) || entries.length !== 131) {
-    throw new Error(`glossary: expected 131 entries, got ${entries?.length}`)
+  if (!Array.isArray(entries) || entries.length !== 141) {
+    throw new Error(`glossary: expected 141 entries, got ${entries?.length}`)
   }
   const seen = new Set()
   const list = entries.map((raw, i) => {

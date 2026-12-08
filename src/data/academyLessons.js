@@ -1,5 +1,6 @@
 // The thirteen lessons (0 = intro, 1..12 tracked), in one place. `exits` are the seven checkpoints each
 // lesson page records (same keys the lesson files write to localStorage).
+// Lesson 0 is the exception: three checkpoints (story, map, quiz).
 // simulatorPath: where the dispatch workspace practises that lesson; a few
 // are approximate, there is no screen built for exactly that topic yet.
 // `tracked`: the server stores progress for lessons 1..12 only. Lesson 0
@@ -14,7 +15,7 @@ const DRIVERS = { simulatorPath: '/drivers', simulatorLabel: 'Open drivers' }
 const LOADS = { simulatorPath: '/loads', simulatorLabel: 'Open loads' }
 
 export const ACADEMY_LESSONS = [
-  { no: 0, week: 0, title: 'Logistika nima va u qanday ishlaydi', minutes: 30, tracked: false, ...BOARD, exits: ['story', 'quiz'] },
+  { no: 0, week: 0, title: 'Logistika nima va u qanday ishlaydi', minutes: 40, tracked: false, ...BOARD, exits: ['story', 'map', 'quiz'] },
   { no: 1, week: 1, title: 'Dispatcher: yuk topish va narx kelishish', minutes: 110, tracked: true, ...BOARD, exits: ['story', 'roles', 'life', 'case', 'talk', 'quiz', 'app'] },
   { no: 2, week: 1, title: 'Updater: yukni kuzatish, ELD hisobotlari va POD', minutes: 100, tracked: true, ...BOARD, exits: ['story', 'types', 'weight', 'haul', 'talk', 'quiz', 'app'] },
   { no: 3, week: 2, title: 'Xavfsiz va qonuniy', minutes: 110, tracked: true, ...DRIVERS, exits: ['story', 'hos', 'eld', 'plan', 'insp', 'talk', 'app'] },

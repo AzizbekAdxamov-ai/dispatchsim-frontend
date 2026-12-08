@@ -22,7 +22,7 @@
   "section": "Asosiy",
   "lesson": 0,
   "uz": "Vositachi",
-  "note": "Shipper va carrier'ni bog'laydi, komissiya oladi",
+  "note": "Shipper va carrier o‘rtasida yuk tashishni tashkil qiluvchi vositachi",
   "exampleEn": "The broker sent the rate con.",
   "exampleUz": "Broker rate con'ni yubordi."
  },
@@ -30,8 +30,8 @@
   "term": "Carrier",
   "section": "Asosiy",
   "lesson": 0,
-  "uz": "Tashuvchi kompaniya",
-  "note": "Truck'lari bor, yukni olib boradigan kompaniya",
+  "uz": "Tashuvchi",
+  "note": "Yuk tashish xizmatini amalga oshiruvchi kompaniya yoki yakka tashuvchi; truck o‘ziniki yoki ijarada",
   "exampleEn": "We are the carrier on this load.",
   "exampleUz": "Bu yukni biz olib boramiz."
  },
@@ -1177,5 +1177,95 @@
   "note": "Carrier'ning xavfsizlik reytingi",
   "exampleEn": "Our CSA score is clean.",
   "exampleUz": "Xavfsizlik bahoyimiz toza."
+ },
+ {
+  "term": "State abbreviation",
+  "section": "Geografiya",
+  "lesson": 0,
+  "uz": "Shtat qisqartmasi",
+  "note": "Shtat nomining ikki harfli qisqartmasi",
+  "exampleEn": "Pickup in Dallas, TX.",
+  "exampleUz": "Yuk Dallas, Texas'da olinadi."
+ },
+ {
+  "term": "Time zone",
+  "section": "Geografiya",
+  "lesson": 0,
+  "uz": "Vaqt zonasi",
+  "note": "AQSh materigida 4 ta: Eastern, Central, Mountain, Pacific",
+  "exampleEn": "What time zone is the receiver in?",
+  "exampleUz": "Qabul qiluvchi qaysi vaqt zonasida?"
+ },
+ {
+  "term": "ET / CT / MT / PT",
+  "section": "Geografiya",
+  "lesson": 0,
+  "uz": "Sharqiy / Markaziy / Tog‘li / Tinch okean vaqti",
+  "note": "Har biri g‘arbga qarab 1 soat orqada",
+  "exampleEn": "Appointment is 8 AM Central.",
+  "exampleUz": "Belgilangan vaqt Markaziy vaqt bilan 08:00."
+ },
+ {
+  "term": "DST",
+  "section": "Geografiya",
+  "lesson": 0,
+  "uz": "Yozgi vaqt",
+  "note": "Daylight Saving Time: martda soat 1 soat oldinga, noyabrda orqaga; Arizona o‘zgartirmaydi",
+  "exampleEn": "Remember the DST change this Sunday.",
+  "exampleUz": "Shu yakshanba yozgi vaqtga o‘tishni unutmang."
+ },
+ {
+  "term": "Interstate",
+  "section": "Geografiya",
+  "lesson": 0,
+  "uz": "Magistral yo‘l",
+  "note": "I- bilan yoziladi; juft raqam sharq–g‘arb, toq raqam shimol–janub",
+  "exampleEn": "He's on I-20 East.",
+  "exampleUz": "U I-20 da sharqqa ketyapti."
+ },
+ {
+  "term": "Mile marker",
+  "section": "Geografiya",
+  "lesson": 0,
+  "uz": "Mil belgisi",
+  "note": "Yo‘l chetidagi mil raqami, aniq joyni topish uchun",
+  "exampleEn": "I'm at mile marker 47 on I-20.",
+  "exampleUz": "Men I-20 dagi 47-mil belgisidaman."
+ },
+ {
+  "term": "Exit",
+  "section": "Geografiya",
+  "lesson": 0,
+  "uz": "Chiqish",
+  "note": "Magistraldan chiqish yo‘li, ko‘pincha raqami milga mos",
+  "exampleEn": "Take exit 62.",
+  "exampleUz": "62-chiqishdan chiqing."
+ },
+ {
+  "term": "Chain law",
+  "section": "Geografiya",
+  "lesson": 0,
+  "uz": "Zanjir qoidasi",
+  "note": "Qor paytida g‘ildirakka zanjir taqish majburiyligi",
+  "exampleEn": "Chain law is in effect on I-70.",
+  "exampleUz": "I-70 da zanjir qoidasi amalda."
+ },
+ {
+  "term": "Solo / Team",
+  "section": "Geografiya",
+  "lesson": 0,
+  "uz": "Bitta / juft haydovchi",
+  "note": "Solo bitta haydovchi; team ikki haydovchi navbat bilan, tezroq yetkazadi",
+  "exampleEn": "Is it a solo or team truck?",
+  "exampleUz": "Truck'da bitta haydovchimi yoki ikkitami?"
+ },
+ {
+  "term": "Loaded miles",
+  "section": "Geografiya",
+  "lesson": 0,
+  "uz": "Yuk bilan yurilgan mil",
+  "note": "Truck yuk ortilgan holda yurgan masofa",
+  "exampleEn": "780 loaded miles.",
+  "exampleUz": "Yuk bilan 780 mil."
  }
 ]
